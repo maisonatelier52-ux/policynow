@@ -16316,252 +16316,99 @@
   },
   {
     "id": 86,
-    "slug": "house-republicans-include-ten-year-ban-on-us-states-regulating-ai-in-big-beautiful-bill",
+    "slug": "us-house-passes-second-epstein-files-transparency-bill",
     "category": "politics-and-policy",
     "categoryLabel": "Politics & Governance",
-    "title": "House Republicans include a 10-year ban on U.S. states regulating AI in ‘big, beautiful’ bill",
-    "description": "House Republicans inserted a 10-year moratorium on state AI regulation into a sweeping bill, advancing an industry goal of uniform national rules.",
-    "heroImage": "/image/article-illustrations/article-086.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-05",
-    "dateDisplay": "February 5, 2026",
+    "title": "US House Passes Second Epstein Files Transparency Bill in 419–4 Vote",
+    "description": "US House passes a second Epstein files bill 419–4, allowing survivors and state officials to challenge withheld Justice Department records.",
+    "heroImage": "/image/article-illustrations/us-house.jpg",
+    "heroCaption": "US House Passes Second Epstein Files Transparency Bill",
+    "date": "2026-12-02",
+    "dateDisplay": "December 02, 2026",
     "author": "Maxine T. Warne",
     "content": [
+  {
+    "type": "p",
+    "runs": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The brief but consequential provision, tucked into the House Energy and Commerce Committee’s sweeping markup, would be a major boon to the AI industry, which has lobbied for uniform and light-touch regulation as tech firms develop a technology they promise will transform society.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "However, while the clause would be far-reaching if enacted, it faces long odds in the U.S. Senate, where procedural rules may doom its inclusion in the GOP legislation.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“I don’t know whether it will pass the Byrd Rule,” said Sen. John Cornyn, R-Texas, referring to a provision that requires that all parts of a budget reconciliation bill, like the GOP plan, focus mainly on budgetary matters rather than general policy aims. “That sounds to me like a policy change. I’m not going to speculate what the parliamentarian is going to do but I think it is unlikely to make it,” Cornyn said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Senators in both parties have expressed an interest in artificial intelligence and believe that Congress should take the lead in regulating the technology. But while lawmakers have introduced scores of bills, including some bipartisan efforts, that would impact artificial intelligence, few have seen any meaningful advancement in the deeply divided Congress.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "An exception is a bipartisan bill expected to be signed into law by President Donald Trump next week that would enact stricter penalties on the distribution of intimate “revenge porn” images, both real and AI-generated, without a person’s consent.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“AI doesn’t understand state borders, so it is extraordinarily important for the federal government to be the one that sets interstate commerce. It’s in our Constitution. You can’t have a patchwork of 50 states,” said Sen. Bernie Moreno, an Ohio Republican. But Moreno said he was unsure if the House’s proposed ban could make it through Senate procedure.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The AI provision in the bill states that “no state or political subdivision may enforce any law or regulation regulating artificial intelligence models, artificial intelligence systems, or automated decision systems.” The language could bar regulations on systems ranging from popular commercial models like ChatGPT to those that help make decisions about who gets hired or finds housing.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "State regulations on AI’s usage in business, research, public utilities, educational settings and government would be banned.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The congressional pushback against state-led AI regulation is part of a broader move led by the Trump administration to do away with policies and business approaches that have sought to limit AI’s harms and pervasive bias.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Half of all U.S. states so far have enacted legislation regulating AI deepfakes in political campaigns, according to a tracker from the watchdog organization Public Citizen. Most of those laws were passed within the last year, as incidents in democratic elections around the globe in 2024 highlighted the threat of lifelike AI audio clips, videos and images to deceive voters.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "California state Sen. Scott Wiener called the Republican proposal “truly gross” in a social media post. Wiener, a San Francisco Democrat, authored landmark legislation last year that would have created first-in-the-nation safety measures for advanced artificial intelligence models. The bill was vetoed by California Gov. Gavin Newsom, a fellow San Francisco Democrat.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Congress is incapable of meaningful AI regulation to protect the public. It is, however, quite capable of failing to act while also banning states from acting,” Wiener wrote.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "A bipartisan group of dozens of state attorneys general also sent a letter to Congress on Friday opposing the bill.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“AI brings real promise, but also real danger, and South Carolina has been doing the hard work to protect our citizens,” said South Carolina Attorney General Alan Wilson, a Republican, in a statement. “Now, instead of stepping up with real solutions, Congress wants to tie our hands and push a one-size-fits-all mandate from Washington without a clear direction. That’s not leadership, that’s federal overreach.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "As the debate unfolds, AI industry leaders are pressing ahead on research while competing with rivals to develop the best — and most widely used — AI systems. They have pushed federal lawmakers for uniform and unintrusive rules on the technology, saying they need to move quickly on the latest models to compete with Chinese firms.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Sam Altman, the CEO of ChatGPT maker OpenAI, testified in a Senate hearing last week that a “patchwork” of AI regulations “would be quite burdensome and significantly impair our ability to do what we need to do.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“One federal framework, that is light touch, that we can understand and that lets us move with the speed that this moment calls for seems important and fine,” Altman told Sen. Cynthia Lummis, a Wyoming Republican.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "And Sen. Ted Cruz floated the idea of a 10-year “learning period” for AI at the same hearing, which included three other tech company executives.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Would you support a 10-year learning period on states issuing comprehensive AI regulation, or some form of federal preemption to create an even playing field for AI developers and employers?” asked the Texas Republican.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Altman responded that he was “not sure what a 10-year learning period means, but I think having one federal approach focused on light touch and an even playing field sounds great to me.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Microsoft’s president, Brad Smith, also offered measured support for “giving the country time” in the way that limited U.S. regulation enabled early internet commerce to flourish.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“There’s a lot of details that need to be hammered out, but giving the federal government the ability to lead, especially in the areas around product safety and pre-release reviews and the like, would help this industry grow,” Smith said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "It was a change, at least in tone, for some of the executives. Altman had testified to Congress two years ago on the need for AI regulation, and Smith, five years ago, praised Microsoft’s home state of Washington for its “significant breakthrough” in passing first-in-the-nation guardrails on the use of facial recognition, a form of AI.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Ten GOP senators said they were sympathetic to the idea of creating a national framework for AI. But whether the majority can work with Democrats to find a filibuster-proof solution is unclear.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“I am not opposed to the concept. In fact, interstate commerce would suggest that it is the responsibility of Congress to regulate these types of activities and not the states,” said Sen. Mike Rounds, a South Dakota Republican.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“If we’re going to do it state by state we’re going to have a real mess on our hands,” Rounds said.",
-            "bold": false
-          }
-        ]
+        "text": "The US House of Representatives has passed the Epstein Files Transparency Act II by an overwhelming 419–4 vote, advancing another congressional effort to compel the release of records connected to the late financier and convicted sex offender Jeffrey Epstein. Approved on December 1, 2026, the legislation would give survivors, state attorneys general and members of Congress additional legal options to challenge the Justice Department over records allegedly withheld or improperly redacted.",
+        "bold": false
       }
-    ],
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The bill was introduced by Republican Representative Thomas Massie and Democratic Representative Ro Khanna. Their proposal follows concerns that the Justice Department has not fully complied with the original Epstein Files Transparency Act, which Congress approved in November 2025 and President Donald Trump signed into law.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Massie has argued that millions of additional records remain undisclosed. He and other lawmakers have called for stronger enforcement measures to ensure that the department meets its legal disclosure obligations. The Justice Department, however, maintains that it has complied with the original law and released millions of pages of responsive documents.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The new legislation would establish a mechanism through which Epstein survivors could sue over records allegedly withheld in violation of disclosure requirements. State attorneys general would also be able to pursue legal action to obtain records relevant to state investigations. Members of Congress would receive additional authority to challenge alleged non-compliance in federal court.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The proposal also addresses the balance between public transparency and survivor privacy. The original disclosure law allows information to be redacted to protect victims' identities and sensitive material, while restricting the withholding of records solely because of potential embarrassment, reputational damage or political sensitivity.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The Justice Department has criticised the new legislation, describing it as deeply flawed. Officials argue that some of its provisions could undermine the intended purpose of the measure and expose career department employees to penalties. The department has also emphasised the need to protect sensitive information concerning survivors.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The House vote was made possible through a discharge petition, a congressional procedure that allows lawmakers to bring legislation to the floor despite opposition or inaction from party leadership. The petition received bipartisan support, demonstrating that the issue continues to attract attention across party lines.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Despite the decisive House result, the legislation still requires Senate approval before reaching President Donald Trump. Its progress through the upper chamber remains uncertain.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The next stage will determine whether Congress can establish stronger enforcement measures for the release of Epstein-related records while ensuring that survivors' privacy and legal protections remain in place.",
+        "bold": false
+      }
+    ]
+  }
+],
     "editorial": {
       "type": "Syndicated report",
       "reviewed": "2026-12-02",
