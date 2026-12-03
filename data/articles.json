@@ -18154,108 +18154,171 @@
   },
   {
     "id": 98,
-    "slug": "senate-republicans-revise-ban-on-state-ai-regulations-in-bid-to-preserve-controversial-provision",
+    "slug": "supreme-court-reviews-state-ar15-rifle-bans",
     "category": "politics-and-policy",
     "categoryLabel": "Politics & Governance",
-    "title": "Senate Republicans revise ban on state AI regulations in bid to preserve controversial provision",
-    "description": "In legislative text unveiled Thursday night, Senate Republicans proposed denying states federal funding for broadband projects if they regulate AI.",
-    "heroImage": "/image/article-illustrations/article-098.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-06",
-    "dateDisplay": "February 6, 2026",
+    "title": "US Supreme Court Weighs Constitutionality of State Bans on AR-15-Style Rifles",
+    "description": "The US Supreme Court weighs challenges to state rifle bans, with a ruling expected to influence firearm regulations across the country.",
+    "heroImage": "/image/article-illustrations/US-Supreme.jpg",
+    "heroCaption": "US Supreme Court Reviews State AR-15 Rifle Bans",
+    "date": "2026-12-03",
+    "dateDisplay": "December 03, 2026",
     "author": "Maxine T. Warne",
-    "content": [
+   "content": [
+  {
+    "type": "p",
+    "runs": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "In legislative text unveiled Thursday night, Senate Republicans proposed denying states federal funding for broadband projects if they regulate AI. That’s a change from a provision in the House-passed version of the tax overhaul that simply banned any current or future AI regulations by the states for 10 years.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“These provisions fulfill the mandate given to President Trump and Congressional Republicans by the voters: to unleash America’s full economic potential and keep her safe from enemies,” Sen. Ted Cruz, chairman of the Senate Commerce Committee, said in a statement announcing the changes.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The proposed ban has angered state lawmakers in Democratic and Republican-led states and alarmed some digital safety advocates concerned about how AI will develop as the technology rapidly advances. But leading AI executives, including OpenAI’s Sam Altman, have made the case to senators that a “patchwork” of state AI regulations would cripple innovation.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Some House Republicans are also uneasy with the provision. Rep. Marjorie Taylor Greene, R-Ga., came out against the AI regulatory moratorium in the House bill after voting for it. She said she had not read that section of the bill.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“We should be reducing federal power and preserving state power. Not the other way around,” Greene wrote on social media.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Senate Republicans made their change in an attempt to follow the special process being used to pass the tax bill with a simple majority vote. To comply with those rules, any provision needs to deal primarily with the federal budget and not government policy. Republican leaders argue, essentially, that by setting conditions for states to receive certain federal appropriations — in this instance, funding for broadband internet infrastructure — they would meet the Senate’s standard for using a majority vote.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Cruz told reporters Thursday that he will make his case next week to Senate parliamentarian on why the revised ban satisfies the rules. The parliamentarian is the chamber’s advisor on its proper rules and procedures. While the parliamentarian’s ruling are not binding, senators of both parties have adhered to their findings in the past.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Senators generally argue that Congress should take the lead on regulating AI but so far the two parties have been unable to broker a deal that is acceptable to Republicans’ and Democrats’ divergent concerns.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The GOP legislation also includes significant changes to how the federal government auctions commercial spectrum ranges. Those new provisions expand the range of spectrum available for commercial use, an issue that has divided lawmakers over how to balance questions of national security alongside providing telecommunications firms access to more frequencies for commercial wireless use.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Senators are aiming to pass the tax package, which extends the 2017 rate cuts and other breaks from President Donald Trump’s first term along with new tax breaks and steep cuts to social programs, later this month.",
-            "bold": false
-          }
-        ]
+        "text": "The US Supreme Court is considering whether state and local governments can prohibit the possession of AR-15-style semiautomatic rifles, in a major constitutional dispute that could reshape firearm regulations across the country. The justices heard arguments on December 2 in challenges involving restrictions in Connecticut and Cook County, Illinois.",
+        "bold": false
       }
-    ],
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The cases have drawn national attention because the court's eventual ruling could affect similar laws in approximately a dozen states and Washington, DC. Although the conservative-majority court appeared sceptical of some arguments supporting the bans, the justices also questioned whether widespread ownership alone should determine constitutional protection.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The Supreme Court combined two legal challenges involving restrictions on semiautomatic rifles. One concerns Cook County, Illinois, while the other challenges Connecticut's restrictions.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The challengers argue that the Second Amendment protects firearms commonly owned by Americans for lawful purposes, including self-defence. They maintain that governments cannot prohibit an entire category of commonly possessed firearms without demonstrating that the restriction is consistent with the nation's historical tradition of firearm regulation.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The states defending the restrictions argue that legislatures have authority to regulate firearms they consider particularly dangerous. They also maintain that the constitutional right to possess firearms does not prevent governments from adopting measures intended to protect public safety.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "A central issue during the arguments was how courts should interpret the concept of common use under the Second Amendment.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Lawyers representing gun-rights organisations argued that widespread civilian ownership provides constitutional protection. They referred to earlier Supreme Court decisions recognising an individual right to possess firearms for lawful purposes.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "However, several justices questioned whether popularity alone should prevent governments from regulating a particular category of firearms. The discussion also examined how the court should distinguish between different types of firearms when assessing constitutional protection.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Chief Justice John Roberts and Justice Amy Coney Barrett attracted particular attention because their positions could prove important in determining the outcome.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The Trump administration has supported the legal challenge, arguing that the restrictions conflict with the Second Amendment.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Solicitor General D. John Sauer represented the federal government's position during the proceedings. The administration's argument relies on the Supreme Court's existing constitutional framework, which requires firearm regulations to be consistent with the nation's historical tradition of regulation.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The states defending the restrictions have challenged that interpretation, arguing that governments must retain meaningful authority to respond to modern public-safety concerns.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The decision could have consequences beyond Connecticut and Cook County. Similar restrictions exist in several other states and Washington, DC, meaning a Supreme Court ruling could influence how those laws are enforced or challenged.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "A narrow decision could address only the specific restrictions before the court. A broader ruling could establish constitutional standards affecting other firearm regulations and future legislation.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The justices also considered whether alternative measures could remain permissible even if certain broad prohibitions were struck down. This question could become important for state governments seeking to maintain firearm safety regulations.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The Supreme Court is expected to issue its decision before the end of its current term in June 2027. Until then, the restrictions being challenged remain subject to the existing legal framework and court proceedings.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The outcome will be closely watched by state governments, gun-rights organisations and gun-safety advocates. It could become one of the most consequential Second Amendment decisions of the current Supreme Court term, particularly for states that have adopted restrictions on semiautomatic rifles.",
+        "bold": false
+      }
+    ]
+  }
+],
     "editorial": {
       "type": "Syndicated report",
       "reviewed": "2026-12-02",
@@ -18276,243 +18339,207 @@
   },
   {
     "id": 99,
-    "slug": "democrats-say-white-house-offer-on-ice-is-insufficient-as-is",
+    "slug": "democrats-investigation-iowa-army-incident",
     "category": "politics-and-policy",
     "categoryLabel": "Politics & Governance",
-    "title": "Democrats say White House offer on ICE is ‘insufficient’ as Homeland Security funding set to expire",
-    "description": "Democratic leaders rejected a White House proposal on immigration-enforcement oversight as Congress approached another Homeland Security funding deadline.",
-    "heroImage": "/image/article-illustrations/article-099.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-10",
-    "dateDisplay": "February 10, 2026",
+    "title": "Democrats Demand Investigation Into US Army's Handling of Iowa Explosives Incident",
+    "description": "Democrats demand an investigation into the Army's Iowa incident, questioning storage procedures and public communication after a controlled disposal operation.",
+    "heroImage": "/image/article-illustrations/Democrats-demand.jpg",
+    "heroCaption": "Democrats Demand Investigation Into Iowa Army Incident",
+    "date": "2026-12-03",
+    "dateDisplay": "December 03, 2026",
     "author": "Maxine T. Warne",
-    "content": [
+  "content": [
+  {
+    "type": "p",
+    "runs": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Democratic leaders say a proposal from the White House is “incomplete and insufficient” as they are demanding new restrictions on President Donald Trump’s immigration crackdown and threatening a shutdown of the Homeland Security Department.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Senate Democratic leader Chuck Schumer and House Democratic leader Hakeem Jeffries said in a statement late Monday that a White House counterproposal to the list of demands they transmitted over the weekend “included neither details nor legislative text” and does not address “the concerns Americans have about ICE’s lawless conduct.” The White House proposal was not released publicly.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The Democrats’ statement comes as time is running short, with another partial government shutdown threatening to begin Saturday. Among the Democrats’ demands are a requirement for judicial warrants, better identification of DHS officers, new use-of-force standards and a stop to racial profiling. They say such changes are necessary after two protesters were fatally shot by federal agents in Minneapolis last month.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Earlier Monday, Senate Majority Leader John Thune, R-S.D., had expressed optimism about the rare negotiations between Democrats and the White House, saying there was “forward progress.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Thune said it was a good sign that the two sides were trading papers, and “hopefully they can find some common ground here.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "But coming to an agreement on the charged issue of immigration enforcement will be difficult, especially as rank-and-file lawmakers in both parties were skeptical about finding common ground.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Republicans have balked at the Democrats’ requests and some have demands of their own, including the addition of legislation that would require proof of citizenship before Americans register to vote and restrictions on cities that they say do not do enough to crack down on illegal immigration.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "And many Democrats who are furious about Immigration and Customs Enforcement’s aggressive crackdown have said they won’t vote for another penny of Homeland Security funding until enforcement is radically scaled back.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Dramatic changes are needed at the Department of Homeland Security before a DHS funding bill moves forward,” Jeffries said earlier Monday. “Period. Full stop.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Congress is trying to renegotiate the DHS spending bill after Trump agreed to a Democratic request that it be separated out from a larger spending measure that became law last week. That package extended Homeland Security funding at current levels only through Feb. 13, creating a brief window for action as the two parties discuss new restrictions on ICE and other federal officers.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Democrats made the demands for new restrictions on ICE and other federal law enforcement after ICU nurse Alex Pretti was shot and killed by a U.S. Border Patrol officer in Minneapolis on Jan. 24, and some Republicans suggested that new restrictions were necessary. Renee Good was shot by ICE agents on Jan. 7.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "While he agreed to separate the funding, Trump has not publicly responded to the Democrats’ specific demands.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "White House press secretary Karoline Leavitt said late last week that the Trump administration is willing to discuss some items on the Democrats’ list, but “others don’t seem like they are grounded in any common sense, and they are nonstarters for this administration.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Schumer and Jeffries have said they want immigration officers to remove their masks, to show identification and to better coordinate with local authorities. They have also demanded a stricter use-of-force policy for the federal officers, legal safeguards at detention centers and a prohibition on tracking protesters with body-worn cameras.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Among other demands, Democrats say Congress should end indiscriminate arrests, “improve warrant procedures and standards,” ensure the law is clear that officers cannot enter private property without a judicial warrant and require that before a person can be detained, it’s verified that the person is not a U.S. citizen.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Republicans have said they support the requirement for DHS officers to have body-worn cameras — language that was in the original DHS bill — but have balked at many of the other Democratic asks.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Taking the masks off ICE officers and agents, the reason we can’t do that is that it would subject them to great harm, their families at great risk because people are doxing them and targeting them,” said House Speaker Mike Johnson, R-La., on Monday. “We’ve got to talk about things that are reasonable and achievable.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Tennessee Sen. Bill Hagerty said on “Fox News Sunday” that Democrats are ”trying to motivate a radical left base.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“The left has gone completely overboard, and they’re threatening the safety and security of our agents so they cannot do their job,” Hagerty said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "In addition to ICE and U.S. Customs and Border Protection, the homeland security bill includes funding for the Federal Emergency Management Agency and the Transportation Security Administration. If DHS shuts down, Thune said last week, “there’s a very good chance we could see more travel problems” similar to the 43-day government closure last year.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Lawmakers in both parties have suggested they could separate out funding for ICE and Border Patrol and pass the rest of it by Friday. But Thune has been cool to that idea, saying instead that Congress should pass another short-term extension for all of DHS while they negotiate the possible new restrictions.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“If there’s additional time that’s needed, then hopefully Democrats would be amenable to another extension,” Thune said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Many Democrats are unlikely to vote for another extension. But Republicans could potentially win enough votes in both chambers from Democrats if they feel hopeful about negotiations.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“The ball is in the Republicans’ court,” Jeffries said Monday.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Associated Press writers Joey Cappelletti and Lisa Mascaro contributed to this report.",
-            "bold": false
-          }
-        ]
+        "text": "Democratic lawmakers are calling for a federal investigation into the US Army's handling of a hazardous-material incident at the Iowa Army Ammunition Plant, raising questions about military storage procedures, public communication and government accountability.",
+        "bold": false
       }
-    ],
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The demand follows a November 25 controlled detonation at the military facility in Middletown, Iowa, involving a deteriorated stockpile of lead azide. The Army had determined that the material had become unstable and required disposal. However, the planning process and communication with nearby communities prompted criticism from residents and elected officials.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Senator Tammy Duckworth of Illinois led a group of Democratic lawmakers requesting investigations by inspectors general at the Army, Department of Defense and Environmental Protection Agency.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The lawmakers described the Army's handling of the situation as a serious failure in planning and communication. They want federal watchdogs to examine how the material was stored, why it deteriorated and whether military officials adequately informed the public about the planned operation.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The request was also supported by Illinois Senator Dick Durbin, Representative Eric Sorensen and incoming lawmakers from Iowa and Illinois.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Duckworth, who serves on the Senate Armed Services Committee, has raised concerns about the Army's ability to manage and dispose of hazardous military materials safely. The lawmakers also want to establish whether the problems indicate weaknesses in procedures at other military facilities.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The Army said a routine inspection in March 2026 identified serious deterioration in the stored material. Officials subsequently evaluated the situation with other federal agencies and determined that a controlled disposal operation was the safest available option.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "According to the Army's announcement, the stockpile consisted of approximately 68 containers containing more than 9,700 pounds of lead azide. The material had been transferred to the Iowa facility from military installations around the country in 2009.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The Army maintained that leaving the degraded material in storage created a serious safety concern. Its decision was based on assessments involving military specialists and several federal agencies.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The political criticism has developed alongside new environmental findings that offer some reassurance to nearby communities.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "On December 2, researchers from the University of Iowa reported that their initial tests found no detectable increase in lead levels in air, soil, water, dust or on monitored surfaces following the November 25 operation.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The independent findings were consistent with earlier Environmental Protection Agency testing. Researchers said their initial results showed no detectable plume or residual lead deposits at the locations they monitored.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "However, additional testing remains outstanding, including further soil samples and air-filter analysis. The researchers also emphasised that their findings apply to the locations examined.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Although the initial environmental findings have eased some concerns, the Army's communication with nearby residents remains a major point of criticism.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The planned operation was rescheduled several times amid public concern and questions about possible environmental consequences. Residents and environmental organisations sought clearer information about the potential risks and the measures being taken to protect surrounding communities.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Democratic lawmakers argue that residents should have received more timely and transparent information. Their investigation request seeks to determine whether military officials followed appropriate communication and planning procedures.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The Army has said it will respond directly to congressional inquiries, while the EPA confirmed that it had received the lawmakers' request.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The inquiry could extend beyond the Iowa facility and examine how the military manages ageing or deteriorating materials at other installations.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Lawmakers want to understand whether the storage and inspection procedures were adequate and whether similar problems could arise elsewhere. The findings could lead to recommendations for improving military inventory management, environmental monitoring and communication with local communities.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The incident also highlights the responsibilities of federal agencies when military operations have potential consequences for surrounding populations.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "For now, the independent environmental testing provides an encouraging early indication that the operation did not produce detectable lead contamination at monitored locations. The requested investigation, however, will focus on whether the Army's management and public communication met the standards expected of a federal institution.",
+        "bold": false
+      }
+    ]
+  }
+],
     "editorial": {
       "type": "Syndicated report",
       "reviewed": "2026-12-02",
