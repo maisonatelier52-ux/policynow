@@ -194,7 +194,7 @@ export default async function CategoryPage({ params }) {
       />
       <div className="mx-6 border-b border-gray-300 pb-5 lg:mx-12">
       <div className="mb-5">
-        <h1 className="mt-16 text-[20px] font-semibold uppercase">{label}</h1>
+        <h1 className="mt-8 text-[20px] font-semibold uppercase">{label}</h1>
         <div className="mt-2.5 border-t border-black" />
       </div>
 
@@ -206,7 +206,7 @@ export default async function CategoryPage({ params }) {
         <div className="grid grid-cols-1 gap-5 md:grid-cols-[3fr_1fr_1fr]">
           {lead && (
             <div>
-              <img alt={lead.title} className="w-full object-cover" src={lead.heroImage} />
+              <img alt={lead.title} className="w-full h-[350px] object-cover" src={lead.heroImage} />
               <h2 className="my-2.5 text-[23px] font-semibold text-[#161616]">
                 <Link href={`/${lead.category}/${lead.slug}`} title={lead.title} className="hover:underline">
                   {lead.title}
