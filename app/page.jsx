@@ -279,7 +279,7 @@ export default function Home() {
 
             <SectionLabel />
             <div className="py-5">
-              <div className="grid grid-cols-1 gap-5 sm:grid-cols-3">
+              <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
                 {carouselItems.map((a) => (
                   <div key={a.id}>
                     <Link href={`/${a.category}/${a.slug}`} title={a.title}>
@@ -385,32 +385,39 @@ export default function Home() {
               </div>
             ))}
           </div>
-
-          <div className="mt-6">
-            <a href="https://www.pressorahub.com/" rel="nofollow sponsored" title="link">
-              <img alt="Sponsored" className="w-full" src="/image/quote.png" />
-            </a>
-          </div>
+<div className="mt-6 sticky top-6">
+  <a
+    href="https://www.pressorahub.com/"
+    rel="nofollow sponsored"
+    title="link"
+  >
+    <img
+      alt="Sponsored"
+      className="w-full"
+      src="/image/quote.png"
+    />
+  </a>
+</div>
         </div>
       </div>
 
-      {/* Finance & Markets grid */}
-      <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-5 mt-0 md:mt-5">
-        {gridContainerItems.map((a, i) => (
-          <div
-            className={i === gridContainerItems.length - 1 ? "" : "lg:border-r lg:border-gray-300 lg:pr-2.5"}
-            key={a.id}
-          >
-            <Link className="block w-full" href={`/${a.category}/${a.slug}`} title={a.title}>
-              <div className="h-[160px] w-full overflow-hidden">
-                <img alt={a.title} className="h-full w-full object-cover" src={a.heroImage} />
-              </div>
-              <div className="my-3 font-sans text-base font-semibold leading-tight">{a.title}</div>
-              <p className="font-sans text-[11px] text-gray-500">{a.dateDisplay}</p>
-            </Link>
-          </div>
-        ))}
-      </div>
+  {/* Finance & Markets grid */}
+<div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 mt-0 md:mt-5">
+  {gridContainerItems.map((a, i) => (
+    <div
+      className={i === gridContainerItems.length - 1 ? "" : "lg:border-r lg:border-gray-300 lg:pr-2.5"}
+      key={a.id}
+    >
+      <Link className="block w-full" href={`/${a.category}/${a.slug}`} title={a.title}>
+        <div className="h-[160px] w-full overflow-hidden">
+          <img alt={a.title} className="h-full w-full object-cover" src={a.heroImage} />
+        </div>
+        <div className="my-3 font-sans text-base font-semibold leading-tight">{a.title}</div>
+        <p className="font-sans text-[11px] text-gray-500">{a.dateDisplay}</p>
+      </Link>
+    </div>
+  ))}
+</div>
 
       {/* Partner and press-release spotlight */}
       {prHero && (
@@ -459,7 +466,7 @@ export default function Home() {
         </div>
       )}
 
-      <div className="mb-12 grid grid-cols-2 gap-5 border-t border-black py-4 sm:grid-cols-3 lg:grid-cols-5">
+      <div className="mb-12 grid grid-cols-1 gap-5 border-t border-black py-4 sm:grid-cols-3 lg:grid-cols-5">
         {prRest.map((a) => (
           <div className="flex flex-col" key={a.id}>
             <img alt={a.title} className="mb-2.5 block h-[150px] w-full object-cover" src={a.heroImage} />
