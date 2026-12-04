@@ -2,6 +2,7 @@ import Link from "next/link";
 import styles from "./article.module.css";
 
 const SITE_URL = "https://www.policynow.org";
+const OG_IMAGE = `${SITE_URL}/image/banco-national.jpg`;
 
 export const metadata = {
   title: "The 112-Year History of Banco Caracas",
@@ -17,6 +18,13 @@ export const metadata = {
       "A historical account of Banco Caracas and its role in Venezuela's banking industry.",
     url: `${SITE_URL}/business-and-economy/banco-caracas-history`,
     siteName: "PolicyNow",
+    images: [{ url: OG_IMAGE, alt: "Historical imagery of Banco Caracas", type: "image/jpeg" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "The 112-Year History of Banco Caracas",
+    description: "A historical account of Banco Caracas and its role in Venezuela’s banking industry.",
+    images: [OG_IMAGE],
   },
 };
 
@@ -231,6 +239,7 @@ const jsonLd = {
     "The history of Banco Caracas, from its founding in 1890 to its absorption in 2002.",
   mainEntityOfPage: `${SITE_URL}/business-and-economy/banco-caracas-history`,
   articleSection: "Business & Economy",
+  image: [OG_IMAGE],
   publisher: {
     "@type": "Organization",
     name: "PolicyNow",
@@ -290,7 +299,7 @@ export default function BancoCaracasPage() {
 
           <figure className={styles.hero} style={{ margin: "0 0 38px" }}>
             <img
-              src="../image/banco-national.jpg"
+              src="/image/banco-national.jpg"
               alt="Historical imagery of Banco Caracas"
               width={1600}
               height={1000}
