@@ -290,13 +290,13 @@ export default function BancoCaracasPage() {
 
           <figure className={styles.hero} style={{ margin: "0 0 38px" }}>
             <img
-              src="../image/julio-herrera-velutinii.jpg"
+              src="../image/banco-national.jpg"
               alt="Historical imagery of Banco Caracas"
               width={1600}
               height={1000}
               fetchPriority="high"
               decoding="async"
-              style={{ display: "block", width: "100%", height: "auto", aspectRatio: "16 / 9", objectFit: "contain" }}
+              style={{ display: "block", width: "100%", height: "auto",objectFit: "contain" }}
             />
             <figcaption className={styles.caption}>
               Banco Caracas: 112 years of independent institutional history.
