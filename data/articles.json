@@ -20491,324 +20491,171 @@
   },
   {
     "id": 109,
-    "slug": "takeaways-tuesday-primaries-massie-loss-trump-gop-power",
+    "slug": "democrats-challenge-trump-contractor-order",
     "category": "politics-and-policy",
     "categoryLabel": "Politics & Governance",
-    "title": "Takeaways from Tuesday’s primaries: Massie’s loss leaves no doubt about Trump’s power over the GOP",
-    "description": "President Donald Trump won another success Tuesday, defeating a Republican challenger and ousting Rep.",
-    "heroImage": "/image/article-illustrations/article-109.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-05-20",
-    "dateDisplay": "May 20, 2026",
+    "title": "Democrats Accuse White House of Witness Intimidation as Congressional Investigations Loom",
+    "description": "Democrats challenge Trump's contractor order, arguing it could discourage cooperation with congressional investigations.",
+    "heroImage": "/image/article-illustrations/Democrats-Accuse.jpg",
+    "heroCaption": "Democrats Challenge Trump Contractor Order",
+    "date": "2026-12-05",
+    "dateDisplay": "December 5, 2026",
     "author": "Maxine T. Warne",
-    "content": [
+   "content": [
+  {
+    "type": "p",
+    "runs": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "President Donald Trump won another success Tuesday, defeating a Republican challenger and ousting Rep. Thomas Massie in the Kentucky primary, eliminating one of his most vocal critics on Capitol Hill.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Massie has been a particularly thorny problem for Trump. He fought to release the Jeffrey Epstein files, opposed the war with Iran and voted against Trump’s key tax legislation last year. He lost to Trump-backed competitor Ed Gallrein in the most costly U.S. House primary ever.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump has had a string of triumphs this primary season, but this one possibly sends an even louder message to the president’s Republican detractors. In his deep-red Kentucky district, Massie was entrenched before his battle with Trump escalated, ending a congressional career that began in 2012.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "But Massie will be in Congress until his term ends in January, and with no Republican contest on the horizon he now has a freer hand than ever to attack Trump.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Massie’s defeat is another reminder that Republicans give their lawmakers almost no room to defy Trump, who is in a vengeful mood and has persuaded his people to beat his enemies again and again.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Here’s what to know from primaries in Alabama, Georgia, Idaho, Kentucky, Oregon and Pennsylvania.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump’s endorsement still reigns supreme Gallrein got a lift from heavy expenditure from AIPAC and pro-Israel groups, which made up roughly half of the money that benefited his candidacy, according to AdImpact.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Ad spending in the 2026 Kentucky 4th Congressional District Republican Primary Pro-Israel groups played major part in supporting campaign versus Massie",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "But there is no question Trump was the major reason. He has proved repeatedly that Republican primary voters will do what he tells them to, even if his popularity with the larger audience has declined.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Republican Sen. Bill Cassidy of Louisiana couldn’t get a runoff Saturday before Massie’s defeat, unable to restore his connection with Trump five years after he voted to convict him during his second impeachment trial. Earlier this month, Trump knocked off five of seven Indiana Republicans he targeted for voting against his redistricting plan.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump also flexed his influence elsewhere Tuesday.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump backed Lt. Gov. Burt Jones in a surprisingly nasty contest for the Republican nominee for governor in Georgia. Jones, who has a rich Georgia family, has committed $19 million to his campaign. But healthcare millionaire Rick Jackson has thrown more than $83 million of his fortune into the contest. Jones and Jackson will square off in a runoff on June 16, a level of disproportionate spending that rarely tests the power of a Trump endorsement.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump sat out the Georgia Senate election, leaving a huge field of aspirants to duke it out for the chance to face Democratic Sen. Jon Ossoff, who is running unopposed for his party’s nomination. But in Alabama, Trump backed Rep. Barry Moore for the Senate seat that Tommy Tuberville is leaving to seek for governor.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "But on Tuesday, Trump, who has been on the sidelines of a Senate runoff in Texas that’s happening next week, endorsed Attorney General Ken Paxton over incumbent Sen. John Cornyn.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Pennsylvania primaries: Shapiro wins Trump had a good night on the Republican side but Democratic Gov. Josh Shapiro displayed some political muscle of his own.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Shapiro, who has been mentioned as a possible successor to Trump in the White House, endorsed four Democrats running for Congress, three in disputed primaries. And all four won their primaries.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "His endorsements include Scranton Mayor Paige Cognetti, Bob Brooks, the president of the state firefighters’ union, Bucks County Commissioner Bob Harvie and Janelle Stelson, a former television news personality who barely lost two years ago.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "In some instances, the threshold was low — Cognetti ran unopposed — but Shapiro displayed no sign of weakness as he plows ahead toward a November reelection in swing-state Pennsylvania expected to catapult him into the 2028 presidential campaign.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "And if the four Democrats he nominated Tuesday succeed this November in winning Republican seats, Shapiro could have an even better story to tell.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "On election night Eugene DePasquale, leader of Pennsylvania’s Democratic Party, told a throng that no one is more dedicated in flipping seats and “taking back the country” than Shapiro.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump opponents found themselves politically homeless in GeorgiaGeorgia offered a case study of how terrible it can get for Republicans who reject Trump— especially those who push back on his phony charges of election fraud.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Only a handful of Republicans — including Secretary of State Brad Raffensperger and former Lt. Gov. Geoff Duncan — denounced Trump’s effort to overturn his 2020 defeat. On Tuesday, Raffensperger and Duncan were on the ballot for governor — Raffensperger as a Republican and Duncan as a Democrat.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Both went down hard.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Raffensperger has spent millions of his own dollars trying to reintroduce himself to Republicans by reminding them of his long history in conservative politics before defying Trump. Duncan also sought to reassure Democratic voters that he could be trusted after reversing his previous opposition to abortion rights, gun control and expanding the state’s Medicaid program.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "It did not work.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The president has continued to lie, saying he lost the 2020 election because of fraud, and he has stoked bogus worries about the impending November midterm elections.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "But the results for Raffensperger and Duncan could be a reminder to Republicans of the perils of pushing back.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Jackson and Jones, the two frontrunners in the GOP contest for governor, have both questioned or contradicted the results of the 2020 election. In fact, Jackson even sponsored a campaign ad in the weeks before the race slamming Raffensperger for resisting Trump’s attempt to overturn 2020.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Alabama votes invalidated More than 100,000 people voted in four of Alabama’s seven congressional districts and those votes may not count.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "That’s because last week Republican Gov. Kay Ivey attempted to push out the primaries to Aug. 11, emboldened by the recent U.S. Supreme Court ruling that gutted the Voting Rights Act. Now Republicans in Alabama, South Carolina, Louisiana and Tennessee are racing to redraw congressional lines to reduce the number of majority-Black U.S. House districts and maximize their political advantage.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Rep. David Scott’s death a reminder of Democratic gerontocracy The late Rep. David Scott, D-Ga., was the fourth Democrat to die in Congress this term, adding to a growing discontent on the left about the party’s aging leadership. Scott was 80 when he died and was pursuing a 13th term.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Scott is one of five names on the Democratic primary ballot, but votes for him won't count.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "State Rep. Jasmine Clark won the nomination on Tuesday night and is very guaranteed to win the general election in a district that is strongly Democratic.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "All around the country, young Democrats are taking on their elders in primaries. Some have fallen short, but the campaigns have tapped into a rage that an aging generation of lawmakers has been unable or unwilling to express in a bare-knuckle opposition to Trump.",
-            "bold": false
-          }
-        ]
+        "text": "Democratic lawmakers preparing to take control of Congress have accused the White House of attempting to intimidate potential witnesses in upcoming congressional investigations. The dispute is escalating as incoming committee leaders prepare to examine actions taken by President Donald Trump’s administration and challenge its use of executive privilege.",
+        "bold": false
       }
-    ],
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The confrontation could become an early test of the relationship between the White House and the Democratic-controlled Congress when the new legislative session begins in January 2027.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The dispute centres on an executive order signed by Trump on November 20. It requires federal contractors and subcontractors to coordinate with the White House and relevant government agencies before responding to congressional oversight requests.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The order also warns that contractors could face cancellation of existing agreements or suspension from future government work if they fail to follow its requirements.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Democrats argue that the policy could discourage private companies and their employees from sharing information with Congress, particularly when investigations involve government spending, business relationships or possible conflicts of interest.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Representative Jamie Raskin, expected to lead the House Judiciary Committee, and Senator Richard Blumenthal, expected to chair a key Senate investigative panel, sent a letter to Trump, Commerce Secretary Howard Lutnick and Attorney General Todd Blanche on December 4.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "They argued that threatening federal contractors with economic consequences for cooperating with congressional investigations could constitute witness intimidation or retaliation. Their letter cited the Racketeer Influenced and Corrupt Organizations Act, commonly known as RICO, and said affected parties could seek legal remedies.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The lawmakers demanded that the administration withdraw the order, remove the threats against contractors and preserve documents, emails and other communications concerning potential congressional testimony. These are allegations and legal arguments made by the lawmakers, not a court finding that the administration violated RICO.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The White House dismissed the Democrats' letter as a political stunt. An administration official argued that Democrats themselves had threatened officials with investigations and subpoenas.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The administration has defended the executive order as an effort to protect executive-branch privileges from what it considers congressional overreach. Its position is that federal contractors should not disclose protected government information without appropriate coordination.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The disagreement raises a constitutional question about the balance between executive privilege and Congress's authority to investigate federal agencies and government spending.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Democrats have indicated that private contractors could provide information relevant to investigations involving federal spending and companies connected to Trump's family, political allies and administration officials.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Potential areas of scrutiny include government contracts and business relationships involving the Trump Organization, Cantor Fitzgerald, NVIDIA and other companies identified in the lawmakers' letter.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Democrats believe information held by outside contractors could help establish how government decisions and private-sector interests interact. The administration's order could make that information more difficult for congressional investigators to obtain.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The incoming Democratic committee leaders are expected to expand congressional oversight after taking control of both chambers in January 2027. They may seek testimony from federal contractors and request records connected to government contracts and administration decisions.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The administration could continue defending its executive order, potentially leading to legal challenges over the limits of executive privilege and congressional investigative authority.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The dispute is likely to become an early confrontation between the White House and the incoming Democratic Congress, with its outcome potentially affecting how federal contractors respond to congressional investigations.",
+        "bold": false
+      }
+    ]
+  }
+],
     "editorial": {
       "type": "Syndicated report",
       "reviewed": "2026-12-04",
@@ -20829,225 +20676,144 @@
   },
   {
     "id": 110,
-    "slug": "from-tech-podcasts-to-policy-trumps-new-ai-plan-leans-heavily-on-silicon-valley-industry-ideas",
+    "slug": "trump-names-mike-waltz-white-house-press-secretary",
     "category": "politics-and-policy",
     "categoryLabel": "Politics & Governance",
-    "title": "From tech podcasts to policy: Trump’s new AI plan leans heavily on Silicon Valley industry ideas",
-    "description": "The “AI Action Plan” embraces many of the ideas voiced by tech industry lobbyists and the Silicon Valley investors who backed Trump’s election campaign last year.",
-    "heroImage": "/image/article-illustrations/article-110.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-06",
-    "dateDisplay": "February 6, 2026",
+    "title": "Trump Names Mike Waltz as Next White House Press Secretary",
+    "description": "Trump appoints UN Ambassador Mike Waltz as White House press secretary from January 1, 2027, leaving his UN successor yet to be named.",
+    "heroImage": "/image/article-illustrations/Trump.jpg",
+    "heroCaption": "Trump Names Mike Waltz as White House Press Secretary",
+    "date": "2026-12-05",
+    "dateDisplay": "December 5, 2026",
     "author": "Maxine T. Warne",
-    "content": [
+   "content": [
+  {
+    "type": "p",
+    "runs": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The “AI Action Plan” embraces many of the ideas voiced by tech industry lobbyists and the Silicon Valley investors who backed Trump’s election campaign last year.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“America must once again be a country where innovators are rewarded with a green light, not strangled with red tape,” Trump said at an unveiling event that was co-hosted by the bipartisan Hill and Valley Forum and the “All-In” podcast, a business and technology show hosted by four tech investors and entrepreneurs, which includes Trump’s AI czar, David Sacks.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The plan includes some familiar tech lobby pitches. That includes accelerating the sale of AI technology abroad and making it easier to construct the energy-hungry data center buildings that are needed to form and run AI products. It also includes some AI culture war preoccupations of the circle of venture capitalists who endorsed Trump last year.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump signed three executive orders Wednesday to deliver on the plan. They seek to fast-track permitting of AI construction projects, expand U.S. tech exports and get rid of “woke” in AI.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump had given his tech advisers six months to come up with new AI policies after revoking President Joe Biden’s signature AI guardrails on his first day in office. The plan prioritizes AI innovation and adoption, urging the removal of any barriers that could slow down adoption across industries and government. The nation’s policy, Trump said, will be to do “whatever it takes to lead the world in artificial intelligence.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Yet it also seeks to guide the industry’s growth to address a longtime rallying point for the tech industry’s loudest Trump backers: countering the liberal bias they see in AI chatbots such as ChatGPT or Google’s Gemini.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump’s plan aims to block the government from contracting with tech companies unless they “ensure that their systems are objective and free from top-down ideological bias.” The plan says the nation’s leading AI models should protect free speech and be “founded on American values,” though it doesn’t define which values those should include.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Sacks, a former PayPal executive and now Trump’s top AI adviser, has been criticizing “woke AI” for more than a year, fueled by Google’s February 2024 rollout of an AI image generator. When asked to show an American Founding Father, it created pictures of Black, Asian, and Native American men.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Google quickly fixed its tool, but the “Black George Washington” moment remained a parable for the problem of AI’s perceived political bias, taken up by X owner Elon Musk, venture capitalist Marc Andreessen, Vice President JD Vance and Republican lawmakers.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Chief among the plan’s goals is to speed up permitting and loosen environmental regulation to accelerate construction on new data centers and factories. It condemns “radical climate dogma” and recommends lifting environmental restrictions, including clean air and water laws.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump has previously paired AI’s need for huge amounts of electricity with his own push to tap into U.S. energy sources, including gas, coal and nuclear.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“We will be adding at least as much electric capacity as China,” Trump said at the Wednesday event. “Every company will be given the right to build their own power plant.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Many tech giants are already well on their way toward building new data centers in the U.S. and around the world. OpenAI announced this week that it has switched on the first phase of a massive data center complex in Abilene, Texas, part of an Oracle-backed project known as Stargate that Trump promoted earlier this year. Amazon, Microsoft, Meta and xAI also have major projects underway.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The tech industry has pushed for easier permitting rules to get its computing facilities connected to power, but the AI building boom has also contributed to spiking demand for fossil fuel production, which contributes to global warming.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "United Nations Secretary-General Antonio Guterres on Tuesday called on the world’s major tech firms to power data centers completely with renewables by 2030.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The plan includes a strategy to disincentivize states from aggressively regulating AI technology, calling on federal agencies not to provide funding to states with burdensome regulations.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“We need one common sense federal standard that supersedes all states, supersedes everybody,” Trump said, “so you don’t end up in litigation with 43 states at one time.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "There are sharp debates on how to regulate AI, even among the influential venture capitalists who have been debating it on their favorite medium: the podcast.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "While some Trump backers, particularly Andreessen, have advocated an “accelerationist” approach that aims to speed up AI advancement with minimal regulation, Sacks has described himself as taking a middle road of techno-realism.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Technology is going to happen. Trying to stop it is like ordering the tides to stop. If we don’t do it, somebody else will,” Sacks said on the “All-In” podcast.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "On Tuesday, more than 100 groups, including labor unions, parent groups, environmental justice organizations and privacy advocates, signed a resolution opposing Trump’s embrace of industry-driven AI policy and calling for a “People’s AI Action Plan” that would “deliver first and foremost for the American people.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "J.B. Branch, Big Tech accountability advocate at the watchdog group Public Citizen, which signed the resolution, called the plan a “sellout.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Under this plan, tech giants get sweetheart deals while everyday Americans will see their electricity bills rise to subsidize discounted power for massive AI data centers,” Branch said in a statement Wednesday. “Americans deserve an AI future rooted in safety, fairness, and accountability — not a handout to billionaires.”",
-            "bold": false
-          }
-        ]
+        "text": "US President Donald Trump has appointed United Nations Ambassador Mike Waltz as the next White House press secretary, bringing the former national security adviser back into a prominent role inside the administration. Waltz is scheduled to begin the position on January 1, 2027, while Trump has said that his replacement at the United Nations will be announced separately.",
+        "bold": false
       }
-    ],
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The appointment places Waltz in charge of one of the administration’s most visible communication roles. As press secretary, he will be responsible for presenting the president’s positions, responding to questions from journalists and communicating White House decisions to the public.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Trump announced the appointment in a social media post late on December 4. He praised Waltz’s work at the United Nations and described him as a trusted member of his administration.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The president also credited Waltz and his team with advancing reforms at the international organisation and reducing its budget. Those statements reflect the administration’s assessment of Waltz’s performance; the precise financial impact of the claimed reductions was not independently established in the announcement.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Waltz will remain the US ambassador to the United Nations until the transition to his new position. Trump has not yet identified who will take over the diplomatic post.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Waltz previously served as Trump's national security adviser after the president began his second term in January 2025. Before joining the administration, he represented Florida in the US House of Representatives from 2019 to 2025.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "A retired US Army officer and former Green Beret, Waltz has experience in military affairs, national security and congressional politics. His background has included public appearances and television interviews, although he has not held a traditional senior communications or journalism position.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "His earlier national security role ended following the Signal messaging controversy in 2025. Waltz inadvertently added The Atlantic editor-in-chief Jeffrey Goldberg to a private group chat in which senior administration officials discussed sensitive military matters. Trump subsequently moved him to the United Nations ambassador position rather than removing him entirely from the administration.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The appointment follows several changes in the White House communications team. Karoline Leavitt left the press secretary position in August 2026. Katie Zacharia later took over but left the role after only five days, according to media reports.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Since then, Trump has frequently answered questions himself, while other senior administration officials have also appeared before reporters. Waltz’s appointment is expected to give the White House a more established spokesperson as it manages communication around domestic and international policy.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Waltz will take over the position as the administration faces continuing questions about its foreign policy, including the conflict involving Iran and Russia’s war in Ukraine. The White House will also face increased scrutiny from congressional Democrats, who are preparing investigations after the new legislative session begins in January 2027.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "His experience in Congress, the military and diplomatic service could shape how he handles questions from the White House press corps. However, the press secretary role requires a different set of responsibilities, including managing daily briefings, coordinating administration messaging and responding to political criticism.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The appointment also signals that Trump continues to rely on officials who have held senior positions in his administration, even after earlier controversies. Waltz’s return to the White House will be closely watched as he moves from representing US policy at the United Nations to speaking directly for the president.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "For now, the administration has confirmed January 1 as the start date, but has not announced Waltz’s successor at the United Nations.",
+        "bold": false
+      }
+    ]
+  }
+],
     "editorial": {
       "type": "Syndicated report",
       "reviewed": "2026-12-04",
@@ -21393,171 +21159,180 @@
   },
   {
     "id": 113,
-    "slug": "kevin-hern-wins-oklahoma-gop-senate-race-heads-to-runoff",
+    "slug": "us-senators-government-shutdown-deal",
     "category": "politics-and-policy",
     "categoryLabel": "Politics & Governance",
-    "title": "Rep. Kevin Hern wins Oklahoma GOP nomination for U.S. Senate; governor’s race heads to runoff",
-    "description": "Rep. Kevin Hern won Oklahoma’s Republican U.S. Senate nomination outright, while the party’s gubernatorial contest advanced to a runoff.",
-    "heroImage": "/image/article-illustrations/article-113.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-06-17",
-    "dateDisplay": "June 17, 2026",
+    "title": "US Senators Explore Deal to Prevent December Government Shutdown Amid Iran War Dispute",
+    "description": "US senators explore a bipartisan funding deal to avert a December shutdown amid disagreements over restrictions on Iran war operations.",
+    "heroImage": "/image/article-illustrations/US-Senators.jpg",
+    "heroCaption": "US Senators Seek Deal to Avoid December Shutdown",
+    "date": "2026-12-05",
+    "dateDisplay": "December 5, 2026",
     "author": "Maxine T. Warne",
-    "content": [
+  "content": [
+  {
+    "type": "p",
+    "runs": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "U.S. Rep. Kevin Hern handily won Oklahoma’s Republican nomination for U.S. Senate on Tuesday, while the fight for a new governor kicked started in the highly conservative state, with Republicans Gentner Drummond and Mark Mazzei moving on to a runoff.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Both Hern and Mazzei had his backing in the primary, testing President Donald Trump’s standing as kingmaker of the Republican Party once again, as they sought to win open fights for two of Oklahoma’s biggest posts. With nearly all votes reported, Attorney General Drummond held a slim lead over Mazzei, a former state lawmaker.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Republicans were choosing their chosen successor to outgoing Republican Gov. Kevin Stitt and a candidate for the Senate seat last held by Homeland Security Secretary Markwayne Mullin in the primary. Democrats have not won an Oklahoma Senate seat since 1990.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump backed Hern even before Mullin was approved as a successor for fired Homeland Security Secretary Kristi Noem, and Hern’s biggest possible GOP competitors sat on the sidelines of the Senate race. Hern won over 50% of the primary vote, avoiding a runoff.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“I’ve been in the House and worked on trade and energy, and so I have experience,” he told reporters after a strong win, striking a relatively bipartisan tone. He promised to be a “voice for conservative principles and Oklahoma ideologies” in the Senate and that he already has contacts with senators.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“We’ve got a lot of friends in a lot of different states, blue states even,” Hern remarked.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump endorsed Mazzei last month in a wild contest that also includes other heavyweights such as former Oklahoma House Speaker Charles McCall and Chip Keating, a former state public safety director and son of a two-term governor.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "At his watch party, Drummond told reporters he thought a runoff would follow Trump’s endorsement of Mazzei, and wondered whether Trump may change his mind, saying “who knows?”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Mr. Mazzei did get a bump, but now he's got to earn the rest,\" Drummond said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "On his Truth Social platform on Monday, Trump re-endorsed Mazzei. 'Wow,' is all I can say,\" Mazzei told supporters on Tuesday night.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Nobody thought this was possible,” he continued, “when we started this adventure 18 months ago. The political insiders declared we had no shot. “We started at zero, but who in here really had faith we could get the job done and get into the runoff? You did.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Mazzei also poured his own money into his campaign – close to $10.9 million, or roughly 95% of the $11.5 million he raised, according to campaign finance disclosures. Drummond spent $2.5 million of his own money toward raising around $7.2 million. Together, Drummond, Mazzei, Keating and McCall invested $22.5 million of their own money into their campaigns, or 72% of their combined haul of more than $31 million.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The winner of the GOP runoff will face the Democratic nominee, Oklahoma House Minority Leader Cyndi Munson, who cruised to victory in Tuesday’s primary.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Two of Oklahoma’s marquee elections are sparking a political free-for-all in the heavily Republican state. Stitt named Republican energy executive Alan Armstrong to fill Mullin’s Senate seat for this year, but state law prevented him from running for a full term.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Hern will face the winner of a Democratic runoff in November between nurse and community activist N’Kiyla Thomas and attorney and priest Jim Priest.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Stitt is concluding his second four-year term and is not eligible to serve a third under the state constitution, leaving the governor’s race open. Trump has appeared to want him gone.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump’s ire was drawn earlier this year by Stitt, who heads the National Governors Association after a dispute over invitations to White House events at the group’s annual convention. The backlash led Trump to criticize Stitt on social media as a “RINO” — Republican in Name Only.",
-            "bold": false
-          }
-        ]
+        "text": "US senators from both parties are exploring a bipartisan agreement to prevent a partial government shutdown before federal funding expires on December 11. Negotiations have gained momentum as Republicans show greater openness to Democratic demands for restrictions on funding related to President Donald Trump’s military campaign against Iran.",
+        "bold": false
       }
-    ],
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The discussions could produce a wider spending agreement covering federal agencies, defence programmes and agricultural priorities. However, lawmakers still need to settle disagreements over how much authority the president should have to continue offensive military operations.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Federal funding for several government agencies is due to expire on December 11. Without an agreement, parts of the federal government could face another shutdown during the holiday season.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The negotiations involve Republicans and Democrats in the Senate, who are considering a legislative package that could keep agencies operating while addressing other policy priorities.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Senator Chris Coons, a Democrat serving on the Senate Appropriations Committee, said he was optimistic about reaching an agreement and indicated that his party did not want another shutdown.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Senate Majority Leader John Thune has also expressed interest in moving negotiations forward, saying legislative text would need to emerge before Monday to keep the process on schedule.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "One of the most difficult issues is Democratic pressure to limit funding for offensive military operations against Iran. Democrats have discussed requesting a vote to end offensive operations and restricting military funding to defensive systems, including interceptors and counter-drone equipment.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The disagreement reflects wider concerns about the cost and direction of the conflict. Democrats have argued that Congress should exercise greater oversight of the administration's military decisions.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Republicans have indicated that some restrictions could be considered as part of a broader agreement to keep the government open. However, the details of any proposed limitations remain unresolved.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Senate Majority Leader John Thune has signalled that Republicans are willing to examine possible compromises if they help secure a funding agreement.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Republican Senator Kevin Cramer suggested that avoiding a government shutdown could justify accepting certain restrictions. However, he also indicated that limitations written into legislation might still leave the president with considerable room to act.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "This highlights the difficulty of negotiating language that satisfies Democrats seeking stronger congressional oversight while preserving the administration's ability to respond to developments in the Middle East.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The negotiations could extend beyond the Iran conflict. Senators are also discussing measures that would address longstanding needs in agriculture and defence.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "A broader bipartisan package could allow lawmakers to resolve several outstanding spending issues together rather than pass separate measures under a tight deadline.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "However, reaching an agreement will require both parties to settle the details and move legislation through the Senate and House before the funding deadline.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Senators are working toward producing legislative language ahead of the December 11 deadline. A procedural vote on a House bill is expected to help establish a path for negotiations.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "If an agreement is reached, Congress could avoid a partial shutdown and provide funding for affected federal agencies. If negotiations fail, lawmakers may need another short-term funding measure or face disruptions to government operations.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The dispute over Iran funding remains a major test of bipartisan cooperation and congressional oversight of presidential military authority.",
+        "bold": false
+      }
+    ]
+  }
+],
     "editorial": {
       "type": "Syndicated report",
       "reviewed": "2026-12-04",
