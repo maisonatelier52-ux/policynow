@@ -4459,99 +4459,144 @@
   },
   {
     "id": 23,
-    "slug": "a-top-federal-reserve-official-says-dour-jobs-data-backs-the-case-for-three-rate-cuts",
+    "slug": "hershey-acquire-built-brands-2-8-billion-deal",
     "category": "business-and-economy",
     "categoryLabel": "Business & Economy",
-    "title": "Fed official says weak jobs data support three rate cuts",
-    "description": "Michelle Bowman was one of two Fed officials who voted a week and a half ago in favor of cutting interest rates.",
-    "heroImage": "/image/article-illustrations/article-023.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-06",
-    "dateDisplay": "February 6, 2026",
+    "title": "Hershey Agrees to Buy Protein-Bar Maker BUILT Brands in $2.8 Billion Deal",
+    "description": "Hershey agrees to acquire BUILT Brands for $2.8 billion, expanding its protein-snack business. The deal is expected to close in early 2027.",
+    "heroImage": "/image/article-illustrations/Hershey-Agrees.jpg",
+    "heroCaption": "Hershey to Acquire BUILT Brands in $2.8 Billion Deal",
+    "date": "2026-12-06",
+    "dateDisplay": "December 6, 2026",
     "author": "Maxine T. Warne",
-    "content": [
+   "content": [
+  {
+    "type": "p",
+    "runs": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Michelle Bowman was one of two Fed officials who voted a week and a half ago in favor of cutting interest rates. Such a move could help boost the economy by making it cheaper for people to borrow money to buy a house or a car, but it could also threaten to push inflation higher.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Bowman and a fellow dissenter lost out after nine other Fed officials voted to keep interest rates steady, as the Fed has been doing all year. The Fed’s chair, Jerome Powell, has been adamant that he wants to wait for more data about how President Donald Trump’s tariffs are affecting inflation before the Fed makes its next move.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "At a speech during a bankers’ conference in Colorado on Saturday, Bowman said that “the latest labor market data reinforce my view” that the Fed should cut interest rates three times this year. The Fed has only three meetings left on the schedule in 2025.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The jobs report that arrived last week, only a couple of days after the Fed voted on interest rates, showed that employers hired far fewer workers last month than economists expected. It also said that hiring in prior months was much lower than initially thought.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "On inflation, meanwhile, Bowman said she is getting more confident that Trump’s tariffs “will not present a persistent shock to inflation” and sees it moving closer to the Fed’s 2% target. Inflation has come down substantially since hitting a peak above 9% after the pandemic, but it has been stubbornly remaining above 2%.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The Fed’s job is to keep the job market strong, while keeping a lid on inflation. Its challenge is that it has one main tool to affect both those areas, and helping one by moving interest rates up or down often means hurting the other.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "A fear is that Trump’s tariffs could box in the Federal Reserve by sticking the economy in a worst-case scenario called “stagflation,” where the economy stagnates but inflation is high. The Fed has no good tool to fix that, and it would likely have to prioritize either the job market or inflation before helping the other.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "On Wall Street, expectations are that the Fed will have to cut interest rates at its next meeting in September after the U.S. jobs report came in so much below economists’ expectations.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump has been calling angrily for lower interest rates, often personally insulting Powell while doing so. He has the opportunity to add another person to the Fed’s board of governors after an appointee of former President Joe Biden stepped down recently.",
-            "bold": false
-          }
-        ]
+        "text": "The Hershey Company has agreed to acquire protein-snack producer BUILT Brands in a deal valued at $2.8 billion, marking a major expansion of the confectionery company's business beyond traditional chocolate and sweets. The agreement, announced on December 3, also includes up to $400 million in additional payments tied to specified performance milestones.",
+        "bold": false
       }
-    ],
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The acquisition is intended to strengthen Hershey's position in the growing US protein-snack market. BUILT makes protein bars and protein puffs, products that complement Hershey's existing ONE and FULFIL brands.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Under the agreement, Hershey will pay $2.8 billion for BUILT Brands, with the possibility of up to another $400 million in contingent consideration if agreed financial and non-financial milestones are achieved.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Hershey estimates that anticipated tax benefits could be worth approximately $500 million in present value. The company said the transaction is valued at around $2.3 billion after accounting for those estimated tax benefits.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The acquisition is expected to be funded through available cash and short-term borrowings, with longer-term financing decisions to be made later. Hershey does not expect the transaction to change its corporate credit rating and aims to return to its target leverage level within 24 months of closing.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Founded in 2018 and headquartered in American Fork, Utah, BUILT Brands has developed a business around protein bars and protein-based snacks. The company is known for products designed to combine nutritional positioning with distinctive flavours and textures.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Hershey expects BUILT to generate approximately $500 million in net sales during 2026, representing annual growth of around 17%. The company also brings its own manufacturing capabilities, product formulation expertise and direct-to-consumer sales operations. Approximately 15% of its sales come from e-commerce and direct customer channels, according to Hershey.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Following completion of the acquisition, BUILT is initially expected to operate independently under its existing management team, led by founder and chief executive Nick Greer.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The deal reflects Hershey's strategy to expand into categories beyond traditional confectionery. Its existing portfolio includes ONE and FULFIL protein bars, along with chocolate, sweets and salty-snack brands.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Hershey said the acquisition would add a leading protein-bar brand to its portfolio and create a stronger platform in functional snacking. The company expects the combined businesses to benefit from its retail distribution network, marketing resources and supply-chain capabilities.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Reuters reported that the acquisition could increase Hershey's share of the US protein-bar market from approximately 2.3% to 11.7%, based on company presentation figures. This would give the company a significantly larger position in a category that has attracted growing interest from food manufacturers.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The transaction is expected to close during the first quarter of 2027, subject to regulatory approval and other customary closing conditions. Both companies must satisfy the requirements set out in the merger agreement before the acquisition can be completed.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Hershey expects the deal to contribute positively to reported and adjusted earnings per share in the first year after closing. It also anticipates immediate benefits to adjusted EBITDA growth and margins, although these are company projections rather than guaranteed outcomes.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The acquisition represents another step in Hershey's effort to diversify its business as consumer preferences evolve. By combining its established retail reach with BUILT's protein-focused products, Hershey is seeking to compete more strongly in the expanding market for functional snacks.",
+        "bold": false
+      }
+    ]
+  }
+],
     "editorial": {
       "type": "Syndicated report",
       "reviewed": "2026-12-05",
@@ -4572,144 +4617,162 @@
   },
   {
     "id": 24,
-    "slug": "paypals-online-checkout-business-under-pressure-from-rivals",
+    "slug": "nasdaq-nyse-arca-23-hour-stock-trading",
     "category": "business-and-economy",
     "categoryLabel": "Business & Economy",
-    "title": "PayPal’s online checkout empire is under siege as rivals squeeze its core business",
-    "description": "PayPal’s core branded-checkout business is growing slowly as digital wallets and rival payment providers compete for merchants and consumers.",
-    "heroImage": "/image/article-illustrations/article-024.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-05-27",
-    "dateDisplay": "May 27, 2026",
+    "title": "Nasdaq and NYSE Arca Launch 23-Hour Stock Trading as Wall Street Expands Market Access",
+    "description": "Nasdaq and NYSE Arca introduce 23-hour stock trading, expanding overnight access to US equities from December 6, 2026.",
+    "heroImage": "/image/article-illustrations/Nasdaq.jpg",
+    "heroCaption": "Nasdaq and NYSE Arca introduce 23-hour stock trading, expanding overnight access to US equities from December 6, 2026.",
+    "date": "2026-12-06",
+    "dateDisplay": "December 6, 2026",
     "author": "Maxine T. Warne",
-    "content": [
+   "content": [
+  {
+    "type": "p",
+    "runs": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "PayPal invented online checkout. Now, three decades on, it’s fighting to hold its ground.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The legendary online payments corporation is facing its largest threat in over 3 decades of existence. The core business of customers using the app to checkout when shopping online is hardly increasing, and new management has bluntly warned investors that “significant changes” are needed to fix the company’s difficulties.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "PayPal has been one of the biggest success stories of the original dot-com era, but its territory has been steadily conquered by new and existing competitors, especially Apple, Shopify, the buy now, pay later companies like Affirm and Klarna, and peer-to-peer money transfer services like Cash App and Zelle, especially in the past five years.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "That’s why PayPal stock is down roughly 40% in the previous 12 months. The stock soared during the pandemic as millions of Americans started shopping online for groceries and other essentials, but has fallen roughly 80% in five years as investors worried that PayPal missed an opportunity to capitalize on its name recognition and dominance in online payments and let its competitors steal market share that will be hard to regain.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "PayPal did warn investors that profits in 2026 would be lower from the year before, but that’s not what has investors worried. The issues are primarily on how can PayPal expand and sustain its market with additional competitors.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "PayPal’s branded checkout, its most profitable division by margin, gained merely 2% in the first quarter earnings report. The 2% growth in one of the fastest expanding industries sent alarm bells ringing among investors and shares plunged nearly 8% despite a slowdown in its European division and other discretionary purchases.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "PayPal’s commercial challenges have led to some drastic changes at the top of the corporation. In February, the board dismissed CEO Alex Chriss and appointed Enrique Lores, former president and CEO of HP Inc. and a PayPal board member, as his successor. The strategy also includes reorganization into three divisions and an increased focus on artificial intelligence, Lores said. “I think we’ll be able to give you an update on the company’s turnaround plan in a few months,” he told investors at May’s shareholder meeting.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Apple and its Apple Pay service has been the biggest challenge to PayPal’s dominance. Apple launched its Apple Pay service in 2014, which allows Apple users to have their virtual credit and debit cards on their devices for online payments. The business also rolled out tap-to-pay technology for iPhones and the Apple Watch, letting Apple consumers pay for things in person at stores.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Analysts say that while PayPal has entrenched itself as a checkout button on innumerable merchant websites, the checkout button is becoming less useful when a client can store their payment information on their phone and pay with a fingerprint or a scan of their face.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "It’s made customers go elsewhere from PayPal as a default payment method. PayPal held a market share of around 9% of e-commerce in the U.S. and worldwide in 2019, and Apple Pay was at 3%, according to analysts at UBS. Apple has already overtaken PayPal as the leading checkout option, six years later, and its market share is projected to increase as Apple expands Apple Pay to non-iOS customers.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "And then there’s the rise of buy now, pay later companies like Klarna and Affirm. PayPal currently offers purchase now, pay later offerings, like its pay-in-four plan and longer-term monthly payment plans, but it trails behind its key competitors, including Affirm, launched by one of PayPal’s founders, Max Levchin.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "PayPal has struggled to evolve beyond a desktop-based payment method, said Sanjay Sakhrani, an analyst who follows credit cards and payment systems at investment bank Keefe Bruyette & Woods.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Investors are worried that if the branded checkout business continues to lag behind its competitors, it might mean additional problems for PayPal down the road. Wall Street analysts have speculated whether Venmo or Braintree could be separated from the firm, noting that Lores was previously responsible for splitting HP into two independent companies.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Earlier this year, PayPal’s shares momentarily spiked on rumors— which were unconfirmed— that payments provider Stripe was considering buying all or parts of PayPal.",
-            "bold": false
-          }
-        ]
+        "text": "Major US stock exchanges are beginning a significant change to their trading schedules, allowing equities to trade for 23 hours a day, five days a week. Nasdaq and NYSE Arca are introducing new overnight sessions starting Sunday, December 6, 2026, giving investors more opportunities to trade US-listed stocks outside traditional market hours.",
+        "bold": false
       }
-    ],
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The move, commonly called 23/5 trading, is designed to make US equity markets more accessible to investors in different time zones. It also allows market participants to respond more quickly to company announcements, economic developments and international events that occur while the regular US market is closed.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Under the new schedule, Nasdaq and NYSE Arca will introduce an overnight session running from 9:00 pm to 4:00 am Eastern Time. This will operate alongside existing pre-market, regular and after-hours sessions.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The overall trading week will run from Sunday at 9:00 pm ET until Friday at 8:00 pm ET, with a one-hour daily pause from 8:00 pm to 9:00 pm ET, Monday through Thursday. The break is intended to give exchanges and market participants time for system maintenance, trade processing and corporate-action procedures.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "NYSE Arca will use four separate sessions: Overnight from 9:00 pm to 4:00 am ET, Early from 4:00 am to 9:30 am ET, Core from 9:30 am to 4:00 pm ET, and Late from 4:00 pm to 8:00 pm ET.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Nasdaq will also add the overnight session while retaining its existing daytime and extended-hours structure.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The expansion does not mean that every exchange operated by the New York Stock Exchange is moving to a 23-hour schedule. The change applies to NYSE Arca, its electronic exchange, while the main New York Stock Exchange's regular trading hours remain unchanged.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "However, stocks listed on the main NYSE may be eligible to trade overnight through NYSE Arca and other participating trading venues, subject to broker access and applicable trading rules.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The expanded schedule is intended to make US stocks more accessible to investors outside North America, particularly those in Asia and Europe. Investors in different time zones will have more opportunities to respond to US corporate announcements and global developments without waiting for the regular New York session.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Nasdaq has described the change as a way to support global investor demand and broaden access to US equities. The move also reflects increasing competition among exchanges and brokerage platforms for international trading activity.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Despite the potential benefits, the extended schedule raises questions about trading liquidity and market stability. Overnight trading generally attracts fewer participants than the regular US session, which can result in wider bid-ask spreads and larger price movements.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Reuters reported that overnight trading represented approximately 0.9% of average daily US share volume in recent Securities and Exchange Commission data. Some major banks and institutional investors have also expressed reservations about immediately participating in the new sessions.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "To manage some of these risks, exchanges are introducing market safeguards. Overnight trading will use restrictions on certain order types, including requirements for limit orders, alongside price protections designed to reduce the impact of unusually large price movements.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The introduction of 23/5 trading represents a major development in the structure of US equity markets. It brings regulated exchange-based overnight trading closer to the around-the-clock access already offered through some alternative trading systems and brokerage platforms.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The expansion does not guarantee that investors will see the same trading activity or liquidity throughout the day. Traditional US market hours are expected to remain important for price discovery, while the overnight sessions will develop as exchanges, brokers and institutional investors assess demand.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "For Nasdaq, NYSE Arca and the wider financial industry, the launch is an important test of whether global demand can support a longer trading day. Its success will depend on investor participation, reliable market operations and the ability to maintain fair and orderly trading conditions.",
+        "bold": false
+      }
+    ]
+  }
+],
     "editorial": {
       "type": "Syndicated report",
       "reviewed": "2026-12-05",
@@ -4879,207 +4942,162 @@
   },
   {
     "id": 26,
-    "slug": "us-stocks-jump-as-employers-cut-23000-jobs-rate-hikes-wait",
+    "slug": "coca-cola-hbc-completes-africa-acquisition",
     "category": "business-and-economy",
     "categoryLabel": "Business & Economy",
-    "title": "U.S. stocks jump as employers unexpectedly cut 23,000 jobs, raising hopes that rate hikes can wait",
-    "description": "Stocks on Wall Street gained Friday and Treasury costs declined after the government said companies unexpectedly cut 23,000 jobs last month.",
+    "title": "Coca-Cola HBC Completes $2.6 Billion Acquisition of African Bottling Business",
+    "description": "Coca-Cola HBC completes its $2.6 billion acquisition of a 75% stake in Coca-Cola Beverages Africa, expanding its presence across 14 markets.",
     "heroImage": "/image/article-illustrations/article-026.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-08-08",
-    "dateDisplay": "August 8, 2026",
+    "heroCaption": "Coca-Cola HBC Completes $2.6 Billion Africa Deal.",
+    "date": "2026-12-06",
+    "dateDisplay": "December 6, 2026",
     "author": "Maxine T. Warne",
-    "content": [
+   "content": [
+  {
+    "type": "p",
+    "runs": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Stocks on Wall Street gained Friday and Treasury costs declined after the government said companies unexpectedly cut 23,000 jobs last month.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "All major indices posted a second straight week of advances, with several setting new records. It is a good start to August after a number of poor months.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The S&P 500 climbed 47.68 points, or 0.6%, to 7,757.64. That surpassed its previous all-time high of 3,731. The benchmark index has been making a record run throughout the year.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The Dow Jones Industrial Average added 151.83 points, or 0.3%, to 54,036.93. That was just short of the record it established on Wednesday. The Nasdaq composite gained 342.26 points, or 1.3 percent, to 26,690.62.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Big cap tech stocks did a lot of the heavy lifting for the broader market. They often carry the heaviest weights that decide the direction of the market. Nvidia climbed 2.3% and Broadcom advanced 1.7%.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The bond market responded more vigorously to the weaker signal on the jobs market, which can be regarded as giving the Federal Reserve more time before raising interest rates to battle inflation.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The 10-year Treasury yield dipped to 4.64% from 4.67% earlier before the jobs report. It was down as low as 4.60% before it bounced a bit.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The two-year Treasury yield, a better gage of expectations for Fed action on interest rates, dipped to 4.20% from 4.22% before the announcement. It fell to 4.15% and then crept back up.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“The stock market will likely cheer the dovish implications of the report, but investors should be wary of the future growth potential of an economy where less people are working,” Peter Graf, chief investment officer at Amova Asset Management Americas, wrote in a research note.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Overall, the study casts a gloomier outlook on the jobs market, which has been a brighter spot in the economy amid rising inflation and concerns about household spending. It also includes a change to the data for June and May that slashed a total 103,000 jobs from payrolls for those months.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Eyes on Fed's next move. The Fed has kept interest rates constant as inflation concerns have mounted due to rising oil prices from the U.S. conflict with Iran. Wall Street expecting at least one rate hike by year end, projection changes for next meeting Expectations for a rate cut in September have slipped to 42% from 55% on Thursday and 67% a week earlier, CME FedWatch said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "A worse jobs market might make things more difficult for the Fed, which needs to walk a tightrope between encouraging job growth and battling inflation. Higher interest rates can cool inflation by slowing down the economy. However, a weaker jobs market could become more fragile with higher interest rates as businesses could be unable to grow when borrowing costs more.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Interest rates lower can help spur investments, which is why businesses, and Wall Street, want them. This may help the labor market ease but also increase already stubborn inflation.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Next week, Wall Street will get several key inflation updates. The consumer price index, or CPI, which tracks expenditures for consumers, will be widely watched. Wall Street anticipates it will show inflation in July grew at a 3.4% pace, a small slowdown from the 3.5% gain in June. Inflation has stubbornly been above 3% for much of the year.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“The disappointing payrolls print today may relieve some of the pressure on the Fed to hike at its September meeting, but next week’s inflation data will likely still be the key,” Ellen Zentner, chief economist at Morgan Stanley Wealth Management, said in a research note.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The earnings story The jobs report arrives after a week dominated by business results and worries about the ongoing U.S. confrontation with Iran.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Corporate earnings are on track for their best gain since 2021 for the second quarter. Analysts estimate a 50% jump in profits overall, with over 90% of companies in the S&P 500 having reported. That has eased some Wall Street concerns about whether the huge gains for stocks in 2026 are justified. Those stock increases are supported by strong profitability.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Earnings were light as companies near the end of the latest round of reporting.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Airbnb soared 17.4% after the vacation-rental company said late Thursday that it beat analysts’ profit and revenue expectations for its latest quarter.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Oil prices climbed. Brent crude, the worldwide benchmark, increased 1.3% to $83.55 a barrel.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The hotter inflation has been driven by higher oil prices. At one time in the now five-month U.S. battle with Iran, prices hit $113 a barrel. That boosted the cost of gasoline and of shipping a variety of things. Both the U.S. and Iran have stated they are working on agreements that might reopen the Strait of Hormuz, thru which a fifth of the world’s oil and natural gas formerly passed.",
-            "bold": false
-          }
-        ]
+        "text": "Swiss-based beverage company Coca-Cola HBC has completed its $2.6 billion acquisition of a 75% controlling stake in Coca-Cola Beverages Africa (CCBA), expanding its operations across the continent and becoming the world's second-largest Coca-Cola bottler by volume.",
+        "bold": false
       }
-    ],
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The transaction brings together two major bottling businesses and extends Coca-Cola HBC's presence into 14 additional African markets. The combined company serves approximately 1.2 billion consumers across 43 markets in Europe and Africa and employs nearly 50,000 people.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The acquisition was completed on November 27, 2026, after the companies received the required regulatory approvals, including final merger-control clearance from Tanzania's Fair Competition Commission.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Under the agreement, Coca-Cola HBC acquired the 33.48% stake held by Gutsche Family Investments and 41.52% of Coca-Cola Company's existing 66.52% interest in CCBA. The Coca-Cola Company retains the remaining 25% shareholding.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "A separate option agreement gives Coca-Cola HBC the opportunity to acquire the remaining stake within six years, with the purchase option exercisable between three and five years after completion.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "CCBA is the largest Coca-Cola bottler in Africa, with operations across 14 countries. Its business includes the production, distribution and sale of beverages under brands such as Coca-Cola, Fanta and Sprite.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The acquisition gives Coca-Cola HBC a substantially larger presence in Africa, where the combined business now represents approximately two-thirds of the continent's Coca-Cola system volume and serves more than half of its population.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The expanded group plans to combine its financial resources, distribution capabilities and operational experience with CCBA's established local businesses and market knowledge.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The transaction also brings CCBA's Ethiopian operations under Coca-Cola HBC's controlling ownership. These include East Africa Bottling Share Company, one of Ethiopia's major Coca-Cola bottlers, and Ambo Mineral Water Share Company.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The Ethiopian operations include manufacturing facilities and established beverage brands with a significant presence in the local market. The transition places these businesses within a larger international bottling group, although their integration and future operational plans will develop over time.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "CCBA reported net sales revenue of approximately $3.69 billion in 2025, compared with $3.63 billion in 2024, according to financial information published by Coca-Cola HBC.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The business recorded sales volume of 1.116 billion unit cases in 2025, up from 1.102 billion the previous year. Its earnings before interest and tax (EBIT) were $259 million, compared with $267 million in 2024.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "These figures demonstrate the scale of the business Coca-Cola HBC is incorporating into its wider operations.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The acquisition is part of Coca-Cola HBC's broader strategy to expand its international bottling operations and strengthen its position in markets with long-term growth potential.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The company said it expects the transaction to be low-single-digit earnings-per-share accretive from the first full financial year after completion. It has also stated that its leverage is expected to remain within its medium-term target range.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The acquisition marks a major change in the ownership structure of Coca-Cola's African bottling network. With CCBA now under its control, Coca-Cola HBC has a larger platform for investment in manufacturing, distribution, its beverage portfolio and local workforces across the continent.",
+        "bold": false
+      }
+    ]
+  }
+],
     "editorial": {
       "type": "Syndicated report",
       "reviewed": "2026-12-05",
