@@ -7075,15 +7075,15 @@
     "description": "Valero completes its $320.5 million purchase of LyondellBasell's former Houston refinery and plans a partial restart by 2027.",
     "heroImage": "/image/article-illustrations/Valero.jpg",
     "heroCaption": "Valero Completes $320.5M Houston Refinery Deal",
-    "date": "2026-12-07",
-    "dateDisplay": "December 7, 2026",
+    "date": "2026-12-08",
+    "dateDisplay": "December 8, 2026",
     "author": "Maxine T. Warne",
-  "content": [
+ "content": [
   {
     "type": "p",
     "runs": [
       {
-        "text": "US energy company Valero Energy has completed its $320.5 million acquisition of LyondellBasell's former Houston refinery, gaining ownership of an approximately 700-acre industrial site on the Houston Ship Channel in Texas. The transaction expands Valero's refining and logistics network and creates an opportunity to bring part of the idled facility back into operation.",
+        "text": "Verizon Communications has agreed to spend approximately $8 billion on two acquisitions aimed at expanding its fiber broadband network and wireless capacity in the United States. The transactions include a proposed $6.5 billion purchase of Fidium Fiber and a separate $1.5 billion agreement to acquire spectrum licenses from Array Digital Infrastructure.",
         "bold": false
       }
     ]
@@ -7092,7 +7092,7 @@
     "type": "p",
     "runs": [
       {
-        "text": "The acquisition was completed on December 4, 2026, through Valero Refining-Texas, a wholly owned subsidiary of Valero Energy. It purchased all outstanding equity interests in LYB Houston Hub Holdings LLC from a subsidiary of LyondellBasell Industries. The acquired company indirectly owns the former refinery site, which is located next to Valero's existing Houston refinery.",
+        "text": "Fidium is expected to add approximately 2.5 million total broadband passings, including around 2 million fiber passings across 13 states. The additional coverage would bring Verizon's fiber availability to 39 states and support its medium-term goal of reaching between 40 million and 50 million fiber passings.",
         "bold": false
       }
     ]
@@ -7101,7 +7101,7 @@
     "type": "p",
     "runs": [
       {
-        "text": "Valero plans to restart approximately 165,000 barrels per day of light crude processing capacity at the facility by the end of 2027. The original refinery had a total processing capacity of approximately 268,000 barrels per day before operations were discontinued in March 2025.",
+        "text": "The acquisition includes operations in states such as Maine, New Hampshire, Vermont, Texas and California. Fidium's existing network and customer base will give Verizon a larger presence in regional broadband markets.",
         "bold": false
       }
     ]
@@ -7110,7 +7110,7 @@
     "type": "p",
     "runs": [
       {
-        "text": "The company has also identified potential opportunities for future investment in equipment capable of processing heavier crude oil. However, additional expansion plans have not yet been confirmed with a specific investment budget or completion schedule.",
+        "text": "Verizon has agreed to acquire Fidium for approximately 9.5 times its estimated 2027 EBITDA, adjusted for expected synergies and tax benefits. The transaction is expected to close in early 2028, subject to regulatory approvals and customary closing conditions.",
         "bold": false
       }
     ]
@@ -7119,7 +7119,7 @@
     "type": "p",
     "runs": [
       {
-        "text": "The acquisition is strategically important because of the site's location within the Houston Ship Channel industrial and energy corridor. Its proximity to Valero's existing refining facilities and access to transportation infrastructure could provide greater flexibility in sourcing crude oil, moving intermediate products and managing production across its Gulf Coast operations.",
+        "text": "The separate agreement with Array Digital Infrastructure involves 255 mid-band Lower C-band spectrum licenses covering nearly 32 million people across 98 markets.",
         "bold": false
       }
     ]
@@ -7128,7 +7128,7 @@
     "type": "p",
     "runs": [
       {
-        "text": "For LyondellBasell, the $320.5 million sale supports its broader portfolio transformation strategy. The chemical company has been working to concentrate on businesses and assets that offer stronger strategic alignment and long-term value creation potential. Selling the former refinery allows it to exit a non-core industrial asset and focus more closely on its chemicals and materials operations.",
+        "text": "The additional spectrum is expected to improve wireless network capacity and performance in regional markets, including Milwaukee, Oklahoma City, Tulsa, Omaha, Knoxville, Eugene and Portland, Maine.",
         "bold": false
       }
     ]
@@ -7137,7 +7137,7 @@
     "type": "p",
     "runs": [
       {
-        "text": "As part of the completed transaction, Valero assumed responsibility for ongoing site operations, environmental liabilities, pension costs and related employee obligations. LyondellBasell said the sale represents continued progress in its efforts to streamline its business portfolio.",
+        "text": "Verizon said the purchase would increase its national average low- and mid-band spectrum holdings to approximately 305 MHz. The company expects the additional licenses to support faster wireless services and improve network reliability as demand for mobile and fixed wireless connectivity grows.",
         "bold": false
       }
     ]
@@ -7146,7 +7146,43 @@
     "type": "p",
     "runs": [
       {
-        "text": "The planned restart could return additional refining capacity to the US Gulf Coast, although the facility will require operational preparation before production resumes. Valero's progress toward its end-of-2027 target will be important for investors and energy-market participants monitoring domestic refining capacity, fuel production and the company's long-term growth strategy.",
+        "text": "The agreements build on Verizon's broader investment in broadband infrastructure. The company completed its acquisition of Frontier Communications earlier in 2026, adding another major fiber network to its operations.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Chief Executive Dan Schulman said the Fidium acquisition and spectrum purchase would give Verizon greater scale in high-demand markets and strengthen its ability to offer combined home broadband and mobile services.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The strategy is designed to help Verizon compete for households and businesses that want both fixed broadband and wireless services from one provider. It also positions the company to serve enterprise and public-sector customers requiring reliable connectivity.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Both transactions remain subject to regulatory approvals and other customary closing conditions. Verizon expects the Fidium acquisition to close in early 2028, while the spectrum deal will proceed through its own approval process.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The company will then need to integrate the acquired fiber operations and deploy the additional spectrum. The results will be important in determining whether the combined investments deliver the expected improvements in broadband reach, wireless capacity and financial growth.",
         "bold": false
       }
     ]
@@ -10352,15 +10388,15 @@
   },
   {
     "id": 55,
-    "slug": "fed-likely-to-hold-rates-despite-price-pressures",
+    "slug": "verizon-eight-billion-network-expansion-deals",
     "category": "business-and-economy",
     "categoryLabel": "Business & Economy",
-    "title": "The Federal Reserve is expected to keep rates unchanged for now despite high prices",
-    "description": "Federal Reserve policymakers are getting increasingly impatient with inflation but they may not be ready to act on that aggravation — not this week, at least.",
+    "title": "Verizon Announces $8 Billion Network Expansion Deals",
+    "description": "Verizon agrees to $8 billion in deals to acquire Fidium Fiber and spectrum licenses, expanding broadband reach and wireless capacity.",
     "heroImage": "/image/article-illustrations/article-055.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-07-29",
-    "dateDisplay": "July 29, 2026",
+    "heroCaption": "Verizon Announces $8 Billion Network Expansion Deals",
+    "date": "2026-12-08",
+    "dateDisplay": "December 8, 2026",
     "author": "Maxine T. Warne",
     "content": [
       {
