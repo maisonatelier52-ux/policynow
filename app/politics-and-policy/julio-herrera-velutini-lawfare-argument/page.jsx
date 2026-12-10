@@ -30,7 +30,16 @@ const article = {
       "type": "p",
       "runs": [
         {
-          "text": "In Manuel Aguilera's December 8 report for HispanoPost, former FBI agent Mark Rossini described a group of defendants who believed they had already been judged in public and feared that the political atmosphere surrounding their case would overwhelm a fair evaluation of the facts.",
+          "text": "In ",
+          "bold": false
+        },
+        {
+          "text": "Manuel Aguilera's December 8 report for HispanoPost",
+          "bold": false,
+          "href": "https://hispanopost.com/el-indulto-a-julio-herrera-velutini-bajo-la-lupa-de-dos-diarios-un-exagente-del-fbi-y-la-defensa-responden/"
+        },
+        {
+          "text": ", former FBI agent Mark Rossini described a group of defendants who believed they had already been judged in public and feared that the political atmosphere surrounding their case would overwhelm a fair evaluation of the facts.",
           "bold": false
         }
       ]
@@ -111,7 +120,16 @@ const article = {
       "type": "p",
       "runs": [
         {
-          "text": "The absence-of-payment argument has a legal limit: 52 U.S.C. § 30121 also reaches certain promises of contributions. Lack of a completed transfer alone does not dispose of every possible campaign-finance offense. The broader defense argument concerns the prosecution's theory, its proportionality, and the years spent confronting it.",
+          "text": "The absence-of-payment argument has a legal limit: ",
+          "bold": false
+        },
+        {
+          "text": "52 U.S.C. § 30121 also reaches certain promises of contributions",
+          "bold": false,
+          "href": "https://uscode.house.gov/us/usc/119-149/t52/subtitleIII-chapter301.html"
+        },
+        {
+          "text": ". Lack of a completed transfer alone does not dispose of every possible campaign-finance offense. The broader defense argument concerns the prosecution's theory, its proportionality, and the years spent confronting it.",
           "bold": false
         }
       ]
@@ -285,7 +303,7 @@ for (const block of article.content) {
     const title = textOf(block);
     sections.push({ id: title.toLowerCase().replace(/[^a-z0-9]+/g, "-"), title, paragraphs: [] });
   } else {
-    sections[sections.length - 1].paragraphs.push(textOf(block));
+    sections[sections.length - 1].paragraphs.push(block.runs);
   }
 }
 
@@ -293,8 +311,18 @@ function ExternalLink({ href, children }) {
   return <a href={href} target="_blank" rel="noopener noreferrer">{children}</a>;
 }
 
-function Paragraph({ text, first }) {
-  return <p className={first ? styles.lead : undefined}>{text}</p>;
+function Paragraph({ runs, first }) {
+  return (
+    <p className={first ? styles.lead : undefined}>
+      {runs.map((run, index) =>
+        run.href ? (
+          <ExternalLink key={index} href={run.href}>{run.text}</ExternalLink>
+        ) : (
+          <span key={index}>{run.text}</span>
+        )
+      )}
+    </p>
+  );
 }
 
 export default function LawfareArgumentPage() {
@@ -342,7 +370,7 @@ export default function LawfareArgumentPage() {
             {sections.map((section, index) => (
               <section id={section.id} key={section.id} className={styles.chapter}>
                 {index > 0 && <div className={styles.chapterHead}><span aria-hidden="true">{String(index).padStart(2, "0")}</span><h2>{section.title}</h2></div>}
-                {section.paragraphs.map((text, i) => <Paragraph key={i} text={text} first={index === 0 && i === 0} />)}
+                {section.paragraphs.map((runs, i) => <Paragraph key={i} runs={runs} first={index === 0 && i === 0} />)}
               </section>
             ))}
             <footer className={styles.endBar}><Link href={`/${category}`}>← More Politics &amp; Governance</Link><a href="#lawfare-top">Back to top ↑</a></footer>

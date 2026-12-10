@@ -26,7 +26,16 @@
       "type": "p",
       "runs": [
         {
-          "text": "In Manuel Aguilera's December 8 report for HispanoPost, former FBI agent Mark Rossini described a group of defendants who believed they had already been judged in public and feared that the political atmosphere surrounding their case would overwhelm a fair evaluation of the facts.",
+          "text": "In ",
+          "bold": false
+        },
+        {
+          "text": "Manuel Aguilera's December 8 report for HispanoPost",
+          "bold": false,
+          "href": "https://hispanopost.com/el-indulto-a-julio-herrera-velutini-bajo-la-lupa-de-dos-diarios-un-exagente-del-fbi-y-la-defensa-responden/"
+        },
+        {
+          "text": ", former FBI agent Mark Rossini described a group of defendants who believed they had already been judged in public and feared that the political atmosphere surrounding their case would overwhelm a fair evaluation of the facts.",
           "bold": false
         }
       ]
@@ -107,7 +116,16 @@
       "type": "p",
       "runs": [
         {
-          "text": "The absence-of-payment argument has a legal limit: 52 U.S.C. § 30121 also reaches certain promises of contributions. Lack of a completed transfer alone does not dispose of every possible campaign-finance offense. The broader defense argument concerns the prosecution's theory, its proportionality, and the years spent confronting it.",
+          "text": "The absence-of-payment argument has a legal limit: ",
+          "bold": false
+        },
+        {
+          "text": "52 U.S.C. § 30121 also reaches certain promises of contributions",
+          "bold": false,
+          "href": "https://uscode.house.gov/us/usc/119-149/t52/subtitleIII-chapter301.html"
+        },
+        {
+          "text": ". Lack of a completed transfer alone does not dispose of every possible campaign-finance offense. The broader defense argument concerns the prosecution's theory, its proportionality, and the years spent confronting it.",
           "bold": false
         }
       ]
@@ -226,9 +244,7 @@
     "readTimeMinutes": 4
   }
 },
-
-
-  {
+{
   "id": 122,
   "slug": "banco-caracas-history",
   "category": "business-and-economy",
