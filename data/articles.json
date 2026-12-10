@@ -425,243 +425,153 @@
   },
   {
     "id": 3,
-    "slug": "first-major-attempts-to-regulate-ai-face-headwinds-from-all-sides",
+    "slug": "broadcom-raises-ai-chip-revenue-forecast",
     "category": "technology-and-innovation",
     "categoryLabel": "Technology",
-    "title": "First major attempts to regulate AI face headwinds from all sides",
-    "description": "State lawmakers’ first broad efforts to curb AI discrimination face competing pressure from industry groups and civil-rights advocates.",
-    "heroImage": "/image/article-illustrations/article-003.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-06",
-    "dateDisplay": "February 6, 2026",
+    "title": "Broadcom Raises AI Chip Revenue Forecast to $125 Billion",
+    "description": "Broadcom raises its fiscal 2027 AI chip revenue forecast to $125 billion as demand for custom processors exceeds supply.",
+    "heroImage": "/image/article-illustrations/Broadcom.jpg",
+    "heroCaption": "Broadcom Raises AI Chip Revenue Forecast",
+    "date": "2026-12-10",
+    "dateDisplay": "December 10, 2026",
     "author": "Joel J. Zarate",
-    "content": [
+   "content": [
+  {
+    "type": "p",
+    "runs": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Lawmakers working on these bills, in states including Colorado, Connecticut and Texas, came together Thursday to argue the case for their proposals as civil rights-oriented groups and the industry play tug-of-war with core components of the legislation.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Every bill we run is going to end the world as we know it. That’s a common thread you hear when you run policies,” Colorado’s Democratic Senate Majority Leader Robert Rodriguez said Thursday. “We’re here with a policy that’s not been done anywhere to the extent that we’ve done it, and it’s a glass ceiling we’re breaking trying to do good policy.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Organizations including labor unions and consumer advocacy groups are pulling for more transparency from companies and greater legal recourse for citizens to sue over AI discrimination. The industry is offering tentative support but digging in its heels over those accountability measures.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The group of bipartisan lawmakers caught in the middle — including those from Alaska, Georgia and Virginia — has been working on AI legislation together in the face of federal inaction. On Thursday, they highlighted their work across states and stakeholders, emphasizing the need for AI legislation and reinforcing the importance for collaboration and compromise to avoid regulatory inconsistencies across state lines. They also argued the bills are a first step that can be built on going forward.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“It’s a new frontier and in a way, a bit of a wild, wild West,” Alaska’s Republican Sen. Shelley Hughes said at the news conference. “But it is a good reminder that legislation that passed, it’s not in stone, it can be tweaked over time.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "While over 400 AI-related bills are being debated this year in statehouses nationwide, most target one industry or just a piece of the technology — such as deepfakes used in elections or to make pornographic images.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The biggest bills this team of lawmakers has put forward offer a broad framework for oversight, particularly around one of the technology’s most perverse dilemmas: AI discrimination. Examples include an AI that failed to accurately assess Black medical patients and another that downgraded women’s resumes as it filtered job applications.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Still, up to 83% of employers use algorithms to help in hiring, according to estimates from the Equal Employment Opportunity Commission.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "If nothing is done, there will almost always be bias in these AI systems, explained Suresh Venkatasubramanian, a Brown University computer and data science professor who’s teaching a class on mitigating bias in the design of these algorithms.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“You have to do something explicit to not be biased in the first place,” he said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "These proposals, mainly in Colorado and Connecticut, are complex, but the core thrust is that companies would be required to perform “impact assessments” for AI systems that play a large role in making decisions for those in the U.S. Those reports would include descriptions of how AI figures into a decision, the data collected and an analysis of the risks of discrimination, along with an explanation of the company’s safeguards.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Requiring greater access to information on the AI systems means more accountability and safety for the public. But companies worry it also raises the risk of lawsuits and the revelation of trade secrets.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "David Edmonson, of TechNet, a bipartisan network of technology CEOs and senior executives that lobbies on AI bills, said in a statement that the organization works with lawmakers to “ensure any legislation addresses AI’s risk while allowing innovation to flourish.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Under bills in Colorado and Connecticut, companies that use AI wouldn’t have to routinely submit impact assessments to the government. Instead, they would be required to disclose to the attorney general if they found discrimination — a government or independent organization wouldn’t be testing these AI systems for bias.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Labor unions and academics worry that over reliance on companies self-reporting imperils the public or government’s ability to catch AI discrimination before it’s done harm.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“It’s already hard when you have these huge companies with billions of dollars,” said Kjersten Forseth, who represents the Colorado’s AFL-CIO, a federation of labor unions that opposes Colorado’s bill. “Essentially you are giving them an extra boot to push down on a worker or consumer.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The California Chamber of Commerce opposes that state’s bill, concerned that impact assessments could be made public in litigation.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Another contentious component of the bills is who can file a lawsuit under the legislation, which the bills generally limit to state attorney generals and other public attorneys — not citizens.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "After a provision in California’s bill that allowed citizens to sue was stripped out, Workday, a finance and HR software company, endorsed the proposal. Workday argues that civil actions from citizens would leave the decisions up to judges, many of whom are not tech experts, and could result in an inconsistent approach to regulation.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Sorelle Friedler, a professor who focuses on AI bias at Haverford College, pushes back.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“That’s generally how American society asserts our rights, is by suing,” said Friedler.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Connecticut’s Democratic state Sen. James Maroney said there’s been pushback in articles that claim he and Rep. Giovanni Capriglione, R-Texas, have been “pedaling industry-written bills” despite all of the money being spent by the industry to lobby against the legislation.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Maroney pointed out one industry group, Consumer Technology Association, has taken out ads and built a website, urging lawmakers to defeat the legislation.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“I believe that we are on the right path. We’ve worked together with people from industry, from academia, from civil society,” he said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Everyone wants to feel safe, and we’re creating regulations that will allow for safe and trustworthy AI,” he added.",
-            "bold": false
-          }
-        ]
+        "text": "Broadcom has raised its forecast for artificial intelligence semiconductor revenue in fiscal 2027 to $125 billion, up from its previous estimate of $115 billion, as demand for custom AI processors continues to exceed its available supply. The announcement followed stronger-than-expected quarterly results and highlights the growing role of specialised chips in the expansion of AI infrastructure.",
+        "bold": false
       }
-    ],
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Broadcom designs custom AI processors, known as XPUs, for large technology companies and AI developers. These processors are designed for specific workloads and offer an alternative to general-purpose graphics processing units used in many AI systems.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The company also supplies networking chips that connect processors inside data centres. These components are becoming increasingly important as AI developers build larger computing systems that require high-speed communication between chips.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Chief Executive Hock Tan said demand for AI computing from major AI-model customers continued to exceed the company's ability to supply it. Broadcom expects to begin high-volume production of different custom AI processors for four major AI customers during fiscal 2027.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Broadcom reported fourth-quarter revenue of $35.44 billion, exceeding analysts' average estimate of $34.88 billion.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Revenue from AI semiconductors reached $22.3 billion, above the company's earlier forecast of $21.7 billion. Adjusted earnings were $3.91 per share, compared with the analyst estimate of $3.81.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The company also provided a stronger outlook for the next quarter. It expects first-quarter fiscal 2027 revenue of approximately $38.7 billion, above the market estimate of $37.21 billion.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Broadcom expects to increase production of its custom AI processors as technology companies seek alternatives to standard AI chips.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The company expects high-volume production of at least five next-generation XPUs for four customers in fiscal 2028. It is also working with five major AI developers on processor designs intended for deployment in 2029 and beyond.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "These long-term projects could strengthen Broadcom's position in the AI semiconductor market. Its work with Google is one example: the companies confirmed a tensor processing unit and networking supply agreement in April that extends at least through 2031.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Despite the strong forecast, Broadcom faces risks linked to its reliance on a relatively small number of large customers.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Major cloud providers and AI companies account for significant demand for its custom processors. If these customers reduce spending, change chip suppliers or delay data-centre projects, Broadcom's growth could be affected.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Competition is also increasing as semiconductor companies develop specialised processors for AI workloads. Broadcom must continue delivering competitive designs while maintaining production capacity and long-term customer relationships.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Broadcom's higher forecast highlights how demand for AI infrastructure is expanding beyond traditional graphics processors. Custom-designed chips, networking equipment and data-centre systems are becoming important parts of the industry's growth.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The company's next challenge will be converting strong demand and its growing order pipeline into sustained revenue while managing customer concentration and manufacturing constraints.",
+        "bold": false
+      }
+    ]
+  }
+],
     "editorial": {
       "type": "Syndicated report",
       "reviewed": "2026-12-09",
@@ -682,126 +592,144 @@
   },
   {
     "id": 4,
-    "slug": "u-s-civil-rights-enforcers-warn-employers-against-biased-ai",
+    "slug": "netherlands-challenges-us-chip-export-curbs",
     "category": "technology-and-innovation",
     "categoryLabel": "Technology",
-    "title": "U.S. civil rights enforcers warn employers against biased AI",
-    "description": "Federal civil-rights agencies warned that AI tools used to screen applicants or monitor workers can violate disability-discrimination laws.",
-    "heroImage": "/image/article-illustrations/article-004.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-06",
-    "dateDisplay": "February 6, 2026",
+    "title": "Netherlands Pushes Back Against US Chip Export Restrictions on ASML",
+    "description": "Netherlands opposes proposed US chip export restrictions that could affect ASML equipment sales and servicing in China.",
+    "heroImage": "/image/article-illustrations/Netherlands.jpg",
+    "heroCaption": "Netherlands Challenges US Chip Export Curbs",
+    "date": "2026-12-10",
+    "dateDisplay": "December 10, 2026",
     "author": "Joel J. Zarate",
-    "content": [
+  "content": [
+  {
+    "type": "p",
+    "runs": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The U.S. Justice Department and the Equal Employment Opportunity Commission jointly issued guidance to employers to take care before using popular algorithmic tools meant to streamline the work of evaluating employees and job prospects — but which could also potentially run afoul of the Americans with Disabilities Act.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“We are sounding an alarm regarding the dangers tied to blind reliance on AI and other technologies that we are seeing increasingly used by employers,” Assistant Attorney General Kristen Clarke of the department’s Civil Rights Division told reporters Thursday. “The use of AI is compounding the longstanding discrimination that jobseekers with disabilities face.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Among the examples given of popular work-related AI tools were resume scanners, employee monitoring software that ranks workers based on keystrokes, game-like online tests to assess job skills and video interviewing software that measures a person’s speech patterns or facial expressions.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Such technology could potentially screen out people with speech impediments, severe arthritis that slows typing or a range of other physical or mental impairments, the officials said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Tools built to automatically analyze workplace behavior can also overlook on-the-job accommodations — such as a quiet workstation for someone with post-traumatic stress disorder or more frequent breaks for a pregnancy-related disability — that enable employees to modify their work conditions to perform their jobs successfully.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Experts have long warned that AI-based recruitment tools — while often pitched as a way of eliminating human bias — can actually entrench bias if they’re taking cues from industries where racial and gender disparities are already prevalent.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The move to crack down on the harms they can bring to people with disabilities reflects a broader push by President Joe Biden’s administration to foster positive advancements in AI technology while reining in opaque and largely unregulated AI tools that are being used to make important decisions about people’s lives.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“We totally recognize that there’s enormous potential to streamline things,” said Charlotte Burrows, chair of the EEOC, which is responsible for enforcing laws against workplace discrimination. “But we cannot let these tools become a high-tech path to discrimination.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "A scholar who has researched bias in AI hiring tools said holding employers accountable for the tools they use is a “great first step,” but added that more work is needed to rein in the vendors that make these tools. Doing so would likely be a job for another agency, such as the Federal Trade Commission, said Ifeoma Ajunwa, a University of North Carolina law professor and founding director of its AI Decision-Making Research Program.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“There is now a recognition of how these tools, which are usually deployed as an anti-bias intervention, might actually result in more bias – while also obfuscating it,” Ajunwa said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "A Utah company that runs one of the best-known AI-based hiring tools – video interviewing service HireVue – said Thursday that it welcomes the new effort to educate workers, employers and vendors and highlighted its own work in studying how autistic applicants perform on its skills assessments.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“We agree with the EEOC and DOJ that employers should have accommodations for candidates with disabilities, including the ability to request an alternate path by which to be assessed,” said the statement from HireVue CEO Anthony Reynolds.",
-            "bold": false
-          }
-        ]
+        "text": "The Netherlands is challenging a proposed US law that could significantly expand restrictions on semiconductor manufacturing equipment sales to China. Dutch Trade Minister Sjoerd Sjoerdsma is travelling to Washington to oppose the proposed MATCH Act, which could affect Dutch technology company ASML, one of the world's most important suppliers of advanced chipmaking equipment.",
+        "bold": false
       }
-    ],
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The proposed MATCH Act would require US allies to align their semiconductor export controls with Washington's restrictions on China. It could also prohibit the sale or servicing of certain semiconductor manufacturing equipment in China, including older lithography machines.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The proposal goes beyond existing restrictions, which already limit China's access to some of the most advanced chipmaking technologies. If adopted, it could make it more difficult for companies in allied countries to maintain equipment already operating in Chinese semiconductor factories.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "ASML is a critical supplier to the global semiconductor industry. Its lithography systems are used by chip manufacturers to create increasingly small and complex circuit patterns on silicon wafers.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The Netherlands already restricts exports of ASML's most advanced equipment to China. The proposed US legislation could extend controls to older machines and servicing activities, potentially affecting existing customer relationships and equipment operations.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "ASML has expressed concern about unintended consequences from the proposed restrictions.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The Dutch government argues that the proposal could interfere with Europe's ability to determine its own trade and industrial policies.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Analysts estimate that the restrictions could put between €5 billion and €7 billion in Chinese sales at risk for ASML. Some of that demand might be redirected to other markets, but restrictions could still create uncertainty for suppliers and semiconductor manufacturers.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The Netherlands also warns that broader controls could disrupt international chip supply chains, increase costs and encourage China to accelerate development of its own semiconductor manufacturing equipment.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The dispute reflects growing competition between the United States and China over access to advanced semiconductor technology. Washington has increasingly used export controls to limit China's ability to develop high-performance chips and the equipment required to manufacture them.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "However, semiconductor production depends on a highly international supply chain. Equipment makers, chip designers and manufacturers operate across several countries, making coordinated export restrictions difficult to implement without affecting businesses outside China.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The proposed legislation could therefore have consequences beyond ASML, particularly for suppliers and manufacturers that depend on international equipment servicing and technology partnerships.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The Dutch government is seeking to persuade US officials and lawmakers to reconsider the proposed restrictions. The bill could reach a congressional vote during the week of December 10, 2026.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Its progress will be important for ASML, the Netherlands and the wider semiconductor industry. The final legislation, if approved, could influence equipment sales, servicing arrangements and investment decisions across the global chipmaking supply chain.",
+        "bold": false
+      }
+    ]
+  }
+],
     "editorial": {
       "type": "Syndicated report",
       "reviewed": "2026-12-09",
@@ -822,144 +750,198 @@
   },
   {
     "id": 5,
-    "slug": "massachusetts-official-warns-ai-systems-subject-to-consumer-protection-anti-bias-laws",
+    "slug": "havuja-raises-funding-photonics-testing",
     "category": "technology-and-innovation",
     "categoryLabel": "Technology",
-    "title": "Massachusetts official warns AI systems subject to consumer protection, anti-bias laws",
-    "description": "In an advisory, Attorney General Andrea Campbell pointed to what she described as the widespread increase in the use of AI and algorithmic decision-making systems by businesses, including technology focused on consumers.",
-    "heroImage": "/image/article-illustrations/article-005.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
+    "title": "Finnish Startup Havuja Raises €3 Million to Improve AI Chip Testing",
+    "description": "Finnish startup Havuja raises €3 million to scale photonics testing technology for AI data centres and advanced optical components.",
+    "heroImage": "/image/article-illustrations/Finnish-Startup.jpg",
+    "heroCaption": "Havuja Raises €3 Million for Photonics Testing",
     "date": "2026-02-06",
     "dateDisplay": "February 6, 2026",
     "author": "Joel J. Zarate",
     "content": [
+  {
+    "type": "p",
+    "runs": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "In an advisory, Attorney General Andrea Campbell pointed to what she described as the widespread increase in the use of AI and algorithmic decision-making systems by businesses, including technology focused on consumers.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The advisory is meant in part to emphasize that existing state consumer protection, anti-discrimination, and data security laws still apply to emerging technologies, including AI systems — despite the complexity of those systems — just as they would in any other context.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“There is no doubt that AI holds tremendous and exciting potential to benefit society and our commonwealth in many ways, including fostering innovation and boosting efficiencies and cost-savings in the marketplace,” Cambell said in a statement.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Yet, those benefits do not outweigh the real risk of harm that, for example, any bias and lack of transparency within AI systems, can cause our residents,” she added.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Falsely advertising the usability of AI systems, supplying an AI system that is defective, and misrepresenting the reliability or safety of an AI system are just some of the actions that could be considered unfair and deceptive under the state’s consumer protection laws, Campbell said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Misrepresenting audio or video content of a person for the purpose of deceiving another to engage in a business transaction or supply personal information as if to a trusted business partner — as in the case of deepfakes, voice cloning, or chatbots used to engage in fraud — could also violate state law, she added.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The goal, in part, is to help encourage companies to ensure that their AI products and services are free from bias before they enter the commerce stream — rather than face consequences afterward.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Regulators also say that companies should be disclosing to consumers when they are interacting with algorithms. A lack of transparency could run afoul of consumer protection laws.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Elizabeth Mahoney of the Massachusetts High Technology Council, which advocates for the state’s technology economy, said that because there might be some confusion about how state and federal rules apply to the use of AI, it’s critical to spell out state law clearly.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“We think having ground rules is important and protecting consumers and protecting data is a key component of that,” she said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Campbell acknowledges in her advisory that AI holds the potential to help accomplish great benefits for society even as it has also been shown to pose serious risks to consumers, including bias and the lack of transparency.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Developers and suppliers promise that their AI systems and technology are accurate, fair, and effective even as they also claim that AI is a “black box”, meaning that they do not know exactly how AI performs or generates results, she said in her advisory.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The advisory also notes that the state’s anti-discrimination laws prohibit AI developers, suppliers, and users from using technology that discriminates against individuals based on a legally protected characteristic — such as technology that relies on discriminatory inputs or produces discriminatory results that would violate the state’s civil rights laws, Campbell said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "AI developers, suppliers, and users also must take steps to safeguard personal data used by AI systems and comply with the state’s data breach notification requirements, she added.",
-            "bold": false
-          }
-        ]
+        "text": "Finnish deep-tech startup Havuja Solutions has raised €3 million in seed funding to expand its photonics testing technology and strengthen its presence in the United States. The funding round was led by Maki.vc and Cloudberry VC.",
+        "bold": false
       }
-    ],
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The company plans to use the investment to support its US sales expansion, scale its testing platform and meet growing demand for more efficient manufacturing processes in the photonics industry.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Havuja Solutions develops technology for testing optical components used in photonic devices. Its platform is designed to help manufacturers assess components throughout the production process, from semiconductor wafers to finished modules.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The company's Runko platform combines precision movement controls, optical measurement systems and data analysis tools. The integrated approach is intended to make testing more consistent and reduce the time required to evaluate photonic components.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Photonic chips use light rather than relying entirely on electrical signals to transmit or process information. They are increasingly important in applications that require high-speed data transmission, including artificial intelligence infrastructure and advanced communications systems.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "As demand for photonic components grows, manufacturers face the challenge of testing devices at scale while maintaining performance and reliability. Testing can become a significant part of production costs, particularly when processes require specialised equipment and substantial manual intervention.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Havuja says testing a photonic die can currently cost as much as $20 in some manufacturing processes, representing nearly one-third of total manufacturing costs. These figures reflect the company's assessment of the market and may vary across products and production environments.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The startup aims to increase testing throughput by as much as 50 times and bring the cost of testing below $1 per die. These are company targets rather than independently verified performance results.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The platform is intended to automate parts of the testing process and provide manufacturers with more detailed measurement data. Faster testing could help companies identify production issues earlier and improve the efficiency of their manufacturing operations.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Havuja Solutions was founded in 2025 in Tampere, Finland, by Lasse Lepistö, Pekka Laiho and Kimmo Jokinen. The founding team brings experience in photonics, optical measurement and technology development.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The company says its team has more than 20 years of combined experience in the field. It has also reported shipping its initial production systems to international customers as it moves from development towards commercial deployment.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Havuja has reported generating more than €1 million in revenue during 2026. The figure indicates early commercial activity, although the company has not publicly identified all of its customers or disclosed a detailed breakdown of its sales.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The startup has also said that a major US technology manufacturer selected it as a testing and calibration partner for a multiyear programme. The customer has not been publicly named.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Havuja's initial target applications include components used in augmented-reality glasses. The company sees opportunities to extend its technology into other areas as demand for optical components increases.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "One potential growth area is AI data-centre infrastructure. As artificial intelligence workloads expand, data-centre operators and equipment manufacturers are exploring optical technologies to support faster and more energy-efficient movement of data.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The company is also targeting optical input/output technologies and co-packaged optics. These approaches seek to bring optical connections closer to computing components, potentially improving bandwidth and reducing some of the limitations associated with conventional electrical connections.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Quantum computing represents a longer-term opportunity for the company. Photonic technologies can play a role in certain quantum systems, although commercial adoption and the requirements for testing such components remain at an earlier stage.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The new funding gives Havuja additional resources to develop its platform, expand its commercial reach and build relationships with manufacturers in international markets. Its planned US expansion is particularly relevant given the concentration of semiconductor and advanced technology companies in the region.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The investment also reflects growing interest from venture capital firms in specialised technologies that support the semiconductor and photonics supply chains. While much attention is directed towards chip design and AI processors, testing and manufacturing equipment remain important parts of the broader technology ecosystem.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The company's progress will depend on whether its technology can achieve its stated performance targets and gain wider adoption among semiconductor and photonics manufacturers.",
+        "bold": false
+      }
+    ]
+  }
+],
     "editorial": {
       "type": "Syndicated report",
       "reviewed": "2026-12-09",
@@ -9127,7 +9109,7 @@
       }
     ]
   },
-  {
+  { 
     "type": "p",
     "runs": [
       {
