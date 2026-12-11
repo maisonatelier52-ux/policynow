@@ -12,7 +12,7 @@ const article = {
   "title": "When the Process Becomes the Punishment: Julio Herrera Velutini’s Lawfare Argument",
   "description": "Mark Rossini’s account puts the pressure of a prolonged prosecution at the center of the debate over clemency.",
   "heroImage": "/image/julio-herrera-velutini-lawfare-illustration.jpg",
-  "heroCaption": "Editorial illustration of legal documents and a clock; not a photograph of the case.",
+  "heroCaption": "julio herrera velutini lawfare illustration",
   "date": "2026-12-10",
   "dateDisplay": "December 10, 2026",
   "author": "PolicyNow Editorial Team",
