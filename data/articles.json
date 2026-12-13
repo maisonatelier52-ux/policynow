@@ -12354,198 +12354,225 @@
   },
   {
     "id": 65,
-    "slug": "house-sends-bill-regulating-stablecoins-a-type-of-cryptocurrency-to-trump",
+    "slug": "us-stocks-rebound-oil-prices-fall",
     "category": "finance-and-markets",
     "categoryLabel": "Finance & Markets",
-    "title": "House sends bill regulating stablecoins, a type of cryptocurrency, to Trump",
-    "description": "One of the three bills, legislation to regulate a type of cryptocurrency called stablecoins, had already passed the Senate with broad bipartisan support and will now head to Trump’s desk.",
-    "heroImage": "/image/article-illustrations/article-065.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-06",
-    "dateDisplay": "February 6, 2026",
+    "title": "Global Stocks Rebound as Oil Prices Fall, but Weekly Losses Persist",
+    "description": "US stocks recovered Friday as oil prices fell and Treasury bonds gained, but major indexes still recorded weekly losses.",
+    "heroImage": "/image/article-illustrations/US-stock-market.jpg",
+    "heroCaption": "US Stocks Rebound as Oil Prices Fall",
+    "date": "2026-12-12",
+    "dateDisplay": "December 12, 2026",
     "author": "Lisa G. Hart",
-    "content": [
+   "content": [
+  {
+    "type": "p",
+    "runs": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "One of the three bills, legislation to regulate a type of cryptocurrency called stablecoins, had already passed the Senate with broad bipartisan support and will now head to Trump’s desk. The other two bills — a broader measure to create a new market structure for cryptocurrency and a bill to prohibit the Federal Reserve from issuing a new digital currency — will go to the Senate.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The stablecoin bill, passed on a 308-122 vote, sets initial guardrails and consumer protections for the cryptocurrency, which is tied to a stable asset, often the U.S. dollar, to reduce price volatility. It passed the Senate with bipartisan support in June.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Around the world, payment systems are undergoing a revolution,” said House Financial Services Chair French Hill of Arkansas as lawmakers debated the stablecoin legislation Thursday morning. Hill said the bill will “ensure American competitiveness and strong guardrails for our consumers.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "After Trump declared it “crypto week,” the bills were stalled for more than a day amid disagreements among House Republicans about how to combine the legislation. In the end, GOP leaders put the three bills for separate votes, leaving the fate of the other two bills unclear in the Senate. The internal dissent could foreshadow challenges ahead for the more sweeping crypto legislation that Trump has demanded and the industry has poured millions into advancing.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The stablecoin measure is seen by lawmakers and the industry as a step toward adding legitimacy and consumer trust to a rapidly growing sector. Treasury Secretary Scott Bessent said in June that the legislation could help that currency “grow into a $3.7 trillion market by the end of the decade.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The bill outlines requirements for stablecoin issuers, including compliance with U.S. anti-money laundering and sanctions laws, and mandates that issuers hold reserves backing the cryptocurrency. Without such a framework, Republicans on the Senate Banking Committee in a statement warned, “consumers face risks like unstable reserves or unclear operations from stablecoin issuers.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "After the votes, House Republicans strongly urged the Senate to take up the second bill, which would create a new market structure for cryptocurrency.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Rep. Bryan Steil, R-Wis., said the 294-134 vote on that legislation shows broad bipartisan support and a “massive energy” on the issue. But it is so far unclear whether the Senate would consider the House bill or try to write its own.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "That legislation aims to provide clarity for how digital assets are regulated. The bill defines what forms of cryptocurrency should be treated as commodities regulated by the Commodity Futures Trading Commission and which are securities policed by the Securities and Exchange Commission. In general, tokens associated with “mature” blockchains, like bitcoin, will be considered commodities.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The third bill, passed on a narrower 219-210 margin, prohibits the U.S. from offering what’s known as a “central bank digital currency,” which is like a government-issued form of digital cash.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The crypto industry has long complained that unclear laws have made it difficult to operate in the U.S. and that the Biden administration tried to regulate it through enforcement actions rather than transparent rulemaking. Getting this bill passed has been a top priority for the industry, which has quickly become a major power player in Washington thanks to heavy campaign donations and lobbying.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Advocates said the passage of the bills marks a key moment in cryptocurrency’s winding path toward mainstream adoption.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Patrick McHenry, the former chair of the House Financial Services Committee and now vice chair of the crypto firm Ondo Finance, said the legislation will have a “massive generational impact,” similar to the securities laws Congress passed in the 1930s that helped make Wall Street the center of the financial world. “These bills will make the United States the center of the world for digital assets,” he said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "While the bill has significant bipartisan support, it has also faced pushback from Democrats who say the legislation should address Trump’s personal financial interests in the crypto space.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“No one should be surprised that these same Republicans’ next order of business is to validate, legitimize, and endorse the Trump family’s corruption and efforts to sell the White House to the highest bidder,” said California Rep. Maxine Waters, the top Democrat on the Financial Services panel.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "A provision in the stablecoin bill bans members of Congress and their families from profiting off stablecoins. But that prohibition does not extend to the president and his family, even as Trump builds a crypto empire from the White House.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "In May, the Republican president hosted a private dinner at his golf club in Virginia with top investors in a Trump-branded meme coin. His family holds a significant stake in World Liberty Financial, a crypto project that launched its own stablecoin, USD1.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump reported earning $57.35 million from token sales at World Liberty Financial in 2024, according to a public financial disclosure released in June. A meme coin linked to him has generated an estimated $320 million in fees, though the earnings are split among multiple investors.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Some Democrats also criticized the bill for creating what they see as an overly weak regulatory framework that could pose long-term financial risks. They’ve also raised concerns that the legislation opens the door for major corporations to issue their own private cryptocurrencies.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“If this bill passes, it will allow Elon Musk and Mark Zuckerberg to issue their own money. The bill still permits Big Tech companies and other conglomerates to issue their own private currencies,” said Massachusetts Sen. Elizabeth Warren, the top Democrat on the Senate Banking Committee.",
-            "bold": false
-          }
-        ]
+        "text": "A surge in borrowing by major technology companies to finance artificial intelligence infrastructure is putting pressure on global credit markets, raising concerns about higher financing costs and competition for investor capital. The scale of AI-related bond issuance is prompting investors to reassess how much debt the technology sector may need as companies expand data centres, computing capacity and supporting infrastructure.",
+        "bold": false
       }
-    ],
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "A Reuters report published on December 11 said major technology companies, often described as hyperscalers, had issued an estimated $320 billion in bonds during 2026 to support their AI expansion. Deutsche Bank expects borrowing at a similar scale in 2027, adding to the supply of corporate debt that investors must absorb.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The expansion of artificial intelligence requires substantial investment in data centres, advanced processors, networking equipment, power supplies and cooling systems. Technology companies are competing to build the infrastructure needed to train and operate increasingly powerful AI models.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Although some companies can finance investment through existing cash flows, others are turning to debt markets to fund large capital expenditure programmes. Bond issuance allows companies to raise money from institutional investors without immediately issuing additional shares.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The growing scale of this borrowing is becoming an important consideration for credit investors, particularly as companies across other industries also need funding.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "When large technology companies issue substantial amounts of debt, investors must decide how to allocate capital across corporate bonds, government securities and other fixed-income assets.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "If demand does not keep pace with new issuance, companies may need to offer higher yields to attract buyers. This could increase financing costs not only for technology businesses but also for borrowers in sectors with weaker credit profiles.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Reuters reported that the European Central Bank expects credit conditions in the euro area to tighten and yields to rise as AI-related bond issuance potentially competes with other borrowers for investment capital.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The increase in borrowing is not affecting every technology company equally. Investors are distinguishing between established companies with diversified revenue and infrastructure developers whose ability to repay debt depends on future projects becoming operational and profitable.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The risk is particularly relevant for data-centre developers and specialised cloud-computing providers. These businesses often require substantial upfront spending on land, buildings, servers and power infrastructure, while revenue may depend on projects being completed and securing long-term customers.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "According to the Reuters report, demand for lower-rated corporate debt has weakened. Global high-yield funds tracked by LSEG Lipper recorded their longest sequence of monthly net outflows since 2023 as of November 30. Some weaker companies have consequently faced materially higher interest rates when seeking new financing.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The cost of borrowing for lower-rated US companies has also increased. Data cited in the Reuters report showed that the average spread on US high-yield bonds reached 377 basis points above benchmark borrowing costs in late November. That represented an increase of 117 basis points over three months and the highest level since April 2025.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Credit spreads measure the additional yield investors demand for taking on corporate credit risk compared with government or other benchmark debt. Wider spreads generally indicate that investors want greater compensation for the possibility of default, weaker liquidity or uncertainty about a borrower's financial position.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The concern is that higher borrowing costs could extend beyond AI infrastructure companies. Businesses with lower credit ratings may face more expensive refinancing, potentially affecting investment plans, operating costs and financial stability.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The European Central Bank's November 2026 Financial Stability Review identified growing AI-related financing needs as a source of connections between different financial-market segments.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The ECB noted that AI infrastructure investment is increasingly relying on external funding as free cash flow at major hyperscalers has weakened. It also warned that competition between AI-related corporate debt and government borrowing could affect long-term financing conditions.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The central bank highlighted the possibility that financial-market shocks could spread between technology-related assets and sovereign bond markets. A repricing of AI investments or a rise in government borrowing costs could affect the wider financing environment.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Not all investors view the borrowing expansion as equally concerning. Large technology companies with established businesses, diversified earnings and access to capital may be better positioned to manage additional debt than newer infrastructure operators.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The main issue is whether the revenue generated by AI services will eventually justify the scale of investment. If demand grows strongly and infrastructure projects deliver expected returns, companies may be able to service their borrowing. If projects are delayed or revenue falls short of expectations, more highly leveraged businesses could face refinancing pressure.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "This distinction is important because the AI financing market includes several types of borrowers, from major cloud providers to individual data-centre projects and specialised computing companies. Their credit profiles and ability to withstand higher interest rates can differ considerably.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The next phase of AI investment will be closely watched by bond investors, banks and financial regulators. The volume of new debt, the financial performance of infrastructure projects and the ability of technology companies to generate cash will help determine whether the current borrowing expansion remains sustainable.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "For the broader market, the issue is not simply how much money technology companies are raising. It is also whether the demand for capital leaves enough financing available for other businesses and governments.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "As AI infrastructure spending continues, investors are likely to place greater emphasis on borrower balance sheets, project economics and the terms attached to new debt. The development could make credit markets more selective and increase financing costs for companies that depend heavily on external borrowing.",
+        "bold": false
+      }
+    ]
+  }
+],
     "editorial": {
       "type": "Syndicated report",
       "reviewed": "2026-12-10",
@@ -12569,123 +12596,222 @@
     "slug": "treasury-recommends-exploring-creation-of-a-digital-dollar",
     "category": "finance-and-markets",
     "categoryLabel": "Finance & Markets",
-    "title": "Treasury recommends further study of a digital dollar",
-    "description": "The Treasury recommended further study of a U.S. central bank digital currency while emphasizing a continuing role for commercial banks.",
+    "title": "Treasury Recommends Exploring Creation of a Digital Dollar",
+    "description": "The US Treasury's 2022 digital dollar recommendation and the policy and legal changes that reshaped the CBDC debate by 2026.",
     "heroImage": "/image/article-illustrations/article-066.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-06",
-    "dateDisplay": "February 6, 2026",
+    "heroCaption": "Treasury Recommends Exploring a Digital Dollar",
+    "date": "2026-12-13",
+    "dateDisplay": "December 13, 2026",
     "author": "Lisa G. Hart",
-    "content": [
+  "content": [
+  {
+    "type": "p",
+    "runs": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The White House said on Friday that after President Joe Biden issued an executive order in March calling on a variety of agencies to look at ways to regulate digital assets, the agencies came up with nine reports, covering cryptocurrency impacts on financial markets, the environment, innovation and other elements of the economic system.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Treasury Secretary Janet Yellen said one Treasury recommendation is that the U.S. “advance policy and technical work on a potential central bank digital currency, or CBDC, so that the United States is prepared if CBDC is determined to be in the national interest.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Right now, some aspects of our current payment system are too slow or too expensive,” Yellen said on a Thursday call with reporters laying out some of the findings of the reports. Central bank digital currencies differ from existing digital money available to the general public, such as the balance in a bank account, because they would be a direct liability of the Federal Reserve, not a commercial bank.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "According to the Atlantic Council nonpartisan think tank, 105 countries representing more than 95% of global gross domestic product already are exploring or have created a central bank digital currency.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The council found that the U.S. and the U.K. are far behind in creating a digital dollar or its equivalent.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Treasury, the Justice Department, the Consumer Finance Protection Bureau, the Securities and Exchange Commission and other agencies were tasked with contributing to reports that would address various concerns about the risks, development and usage of digital assets. Several reports will come out in the next weeks and months.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Eswar Prasad, a trade professor at Cornell who studies the digitization of currencies, said Treasury’s report “takes a positive view about how a digital dollar might play a useful role in increasing payment options for individuals and businesses” while acknowledging the risks of its development.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "He said the report sets the stage for the creation of agency regulations and legislation “that can improve the benefit-risk tradeoff associated with cryptocurrencies and related technologies.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The Blockchain Association, which lobbies lawmakers on Capitol Hill, said in a statement that the White House reports are “a missed opportunity to cement U.S. crypto leadership.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“These reports focus on risks — not opportunities,” the statement reads, “and omit substantive recommendations on how the United States can promote its burgeoning crypto industry, including job creation, improvements to the financial system, and expanded access for all Americans.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "On Capitol Hill, lawmakers have submitted various pieces of legislation to regulate cryptocurrency and other digital assets.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Sheila Warren, CEO of the Crypto Council for Innovation, said in an emailed statement that the report “seem to kick the can down the road” she said, “we don’t see clear recommendations.”",
-            "bold": false
-          }
-        ]
+        "text": "The US Treasury Department recommended further policy and technical work on a potential digital dollar in September 2022, beginning a wider discussion about the future of American money and payment systems. The recommendation formed part of a series of reports prepared under an executive order issued by President Joe Biden in March 2022 to examine the opportunities and risks associated with digital assets.",
+        "bold": false
       }
-    ],
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The Treasury's recommendation did not amount to a decision to create or issue a digital dollar. Instead, it called for the United States to continue examining the possible benefits, technical requirements and financial implications of a central bank digital currency (CBDC), so that the country would be prepared if such a system were eventually considered to be in the national interest.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "A central bank digital currency is a digital form of money issued by a country's central bank. In the United States, a potential digital dollar would represent a direct liability of the Federal Reserve, distinguishing it from money held in ordinary commercial bank accounts.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Although bank deposits and electronic payment balances are already digital, they generally represent claims against commercial banks or payment providers. A CBDC would instead be backed directly by the central bank.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "A digital dollar would also be different from cryptocurrencies such as Bitcoin and privately issued stablecoins. Cryptocurrencies operate outside direct central-bank issuance, while stablecoins are digital assets generally designed to maintain a value linked to a currency such as the US dollar.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The Treasury's 2022 report identified opportunities to make the US payment system faster, less expensive and more accessible. It highlighted the potential role of digital currency technology in improving domestic payments and supporting more efficient international transactions.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "A digital dollar could potentially allow payments to be settled quickly and provide another way for individuals, businesses and government agencies to transfer funds. Supporters have also argued that a CBDC could help improve access to financial services for people who face difficulties using traditional banking products.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The report also considered the international implications of digital currencies. As other countries examined or developed their own CBDC projects, US officials were concerned with maintaining the dollar's position in the international financial system and ensuring that future payment standards reflected US interests.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Under the 2022 recommendation, the Treasury Department proposed leading an interagency working group to coordinate research into a possible US CBDC.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The group was expected to work with the Federal Reserve and other government institutions to examine issues involving national security, financial inclusion, privacy, democratic values and the international financial system.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The Federal Reserve was also encouraged to continue its policy research and technical experimentation. The recommendation made clear that further assessment was necessary before any decision about issuing a digital dollar could be considered.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The possibility of introducing a digital dollar raised questions about how financial information would be collected, stored and protected. A central bank-backed digital payment system could require safeguards to prevent unauthorised access to personal transaction data while meeting legal requirements for combating money laundering and financial crime.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The potential effect on commercial banks was another important consideration. If consumers were able to hold digital dollars directly or indirectly through the Federal Reserve, some deposits could move away from traditional bank accounts. Depending on the system's design, this could affect banks' funding and lending activities.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Cybersecurity, operational resilience and the possibility of rapid transfers during financial instability were also relevant concerns. These questions would need to be addressed before a retail CBDC could be introduced.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The 2022 recommendation should be understood in its original policy context. In January 2025, President Donald Trump issued Executive Order 14178, which directed federal agencies not to undertake actions to establish, issue or promote a central bank digital currency in the United States. It also instructed agencies to terminate related plans and initiatives.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "This marked a change from the earlier approach, which had encouraged continued research into a possible digital dollar. The policy shift did not mean that all digital payment innovation was prohibited. The administration's digital finance policy also addressed private-sector payment technologies and stablecoins.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "A further legal development came in July 2026, when Public Law 119-101 added Section 423 to the Federal Reserve Act.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The provision generally prohibits the Federal Reserve and its regional banks from issuing or creating a central bank digital currency, directly or through financial institutions or other intermediaries. It also states that the Federal Reserve cannot issue such a currency without authorisation through an Act of Congress.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The law includes an exception for certain dollar-denominated currencies that are open, permissionless and private, while fully preserving the privacy protections of physical US currency. The provision is scheduled to cease to be effective on December 31, 2030, although its text does not itself authorise the Federal Reserve to issue a CBDC after that date.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "While US policy has moved away from issuing a central bank digital currency, research and development continue in other jurisdictions. The Congressional Research Service reported in March 2026 that 108 jurisdictions were researching, piloting or launching CBDCs as of July 2025.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Different countries are examining how central-bank-backed digital money could support domestic payments, international transfers and financial access. Their approaches vary according to local banking systems, regulatory frameworks and monetary policy priorities.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The debate surrounding a digital dollar therefore extends beyond payment technology. It involves questions about the role of central banks, the future of commercial banking, consumer privacy and the international position of the US dollar.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The Treasury's September 2022 recommendation was an important part of that earlier discussion, but it should not be interpreted as current approval to create a US digital currency. The 2025 executive order and 2026 federal legislation substantially changed the policy and legal framework governing a potential digital dollar.",
+        "bold": false
+      }
+    ]
+  }
+],
     "editorial": {
       "type": "Syndicated report",
       "reviewed": "2026-12-10",
@@ -12882,391 +13008,229 @@
   },
   {
     "id": 68,
-    "slug": "the-crypto-industry-saw-trump-as-a-champion-some-now-fear-hes-putting-personal-profits-first",
+    "slug": "fed-restarts-10-billion-treasury-bill-purchases",
     "category": "finance-and-markets",
     "categoryLabel": "Finance & Markets",
-    "title": "The crypto industry saw Trump as a champion. Some now fear he’s putting personal profits first",
-    "description": "After feeling unfairly targeted by the Biden administration, the industry has quickly become a dominant political force, donating huge sums to help Trump and crypto-friendly lawmakers.",
-    "heroImage": "/image/article-illustrations/article-068.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-06",
-    "dateDisplay": "February 6, 2026",
+    "title": "Federal Reserve to Buy $10 Billion in Treasury Bills to Support Market Liquidity",
+    "description": "The Federal Reserve plans $10 billion in Treasury bill purchases to maintain banking-system reserves and support short-term funding markets.",
+    "heroImage": "/image/article-illustrations/Federal-Reserve.jpg",
+    "heroCaption": "Fed Restarts $10 Billion Treasury Bill Purchases",
+    "date": "2026-12-13",
+    "dateDisplay": "December 13, 2026",
     "author": "Lisa G. Hart",
-    "content": [
+  "content": [
+  {
+    "type": "p",
+    "runs": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "But Thursday night’s dinner for the 220 biggest investors in the $TRUMP meme coin has raised uncomfortable questions about potentially shadowy buyers using the anonymity of the internet to buy access to the president.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "While critics charge that Trump is using the power of the presidency to boost profits for his family business, even some pro-Trump crypto enthusiasts worry that the president’s push into meme coins isn’t helping their efforts to establish the credibility, stability and legitimacy they had thought his administration would bring to their businesses.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "After feeling unfairly targeted by the Biden administration, the industry has quickly become a dominant political force, donating huge sums to help Trump and crypto-friendly lawmakers. But that’s also served to tether the industry — sometimes uncomfortably — to a president who is using crypto as a platform to make money for his brand in unprecedented ways.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“It’s distasteful and an unnecessary distraction,” said Nic Carter, a Trump supporter and partner at the crypto investment firm Castle Island Ventures, who said the president is “hugging us to death” with his private crypto businesses. “We would much rather that he passes common sense legislation and leave it at that.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Concerns about Trump’s crypto ventures predate Inauguration Day",
-            "bold": true
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "At the swanky Crypto Ball held down the street from the White House three days before he took office on Jan. 20, Trump announced the creation of the meme coin $TRUMP as a way for his supporters to “have fun.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Meme coins are the crypto sector’s black sheep. They are often created as a joke, with no real utility and prone to extremely wild price swings that tend to enrich a small group of insiders at the expense of less sophisticated investors.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The president’s meme coin is different, however, and has a clear utility: access to Trump. The top 25 investors of $TRUMP were invited to a private reception with the president Thursday, with the top four getting $100,000 crypto-themed and Trump-branded watches.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump’s meme coin saw an initial spike in value, followed by a steep drop. Its creators, which include an entity controlled by the Trump Organization, have made hundreds of millions of dollars by collecting fees on trades.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "First lady Melania Trump has her own meme coin, and Trump’s sons, Eric and Don Jr. — who are running the Trump Organization while their father is president — announced they are partnering with an existing firm to create a crypto mining company.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The Trump family also holds about a 60% stake in World Liberty Financial, a crypto project that provides yet another avenue where investors are buying in and enriching the president’s relatives. World Liberty has launched its own stablecoin, USD1. The project got a boost recently when World Liberty announced an investment fund in the United Arab Emirates would be using $2 billion worth of USD1 to purchase a stake in Binance, the world’s largest cryptocurrency exchange.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Stablecoins have values pegged to fixed assets like the U.S. dollar. Issuers profit by collecting the interest on the Treasury bonds and other assets used to back the stablecoins.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Crypto is now one of the most significant sources of the Trump family’s wealth.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“He’s becoming a salesman-in-chief,” said James Thurber, an American University professor emeritus who has long studied and taught about corruption around the world. “It allows for huge conflicts of interest.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "How Trump changed his mind on crypto",
-            "bold": true
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“I’m a big crypto fan,” Trump told reporters aboard Air Force One during last week’s trip to the Middle East. “I’ve been that from the beginning, right from the campaign.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "That wasn’t always true. During his first term, Trump posted in July 2019 that cryptocurrencies were “not money” and had value that was “highly volatile and based on thin air.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Unregulated Crypto Assets can facilitate unlawful behavior, including drug trade,” he added then. Even after leaving office in 2021, Trump told Fox Business Network that bitcoin, the world’s most popular cryptocurrency, “seems like a scam.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump began to shift during a crypto event at his Mar-a-Lago club in Florida in May 2024, receiving assurances that industry backers would spend lavishly to get him reelected. Another major milestone came last June, when Trump attended a high-dollar fundraiser at the San Francisco home of David Sacks.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "He further warmed to the industry weeks later, when Trump met at Mar-a-Lago with bitcoin miners. The following month, he addressed a major crypto conference in Nashville, promising to make the U.S. the “crypto capital of the planet.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Those close to Trump, including his sons and billionaire Elon Musk, helped further push his embrace of the industry. Sacks is now the Trump administration’s crypto czar, and many Cabinet members — including Commerce Secretary Howard Lutnick and Defense Secretary Pete Hegseth — have long been enthusiastic crypto boosters.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“I don’t have faith in the dollar,” Transportation Secretary Sean Duffy said in a 2023 interview. “I’m bullish on bitcoin.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump + crypto: A political marriage of convenience",
-            "bold": true
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Many top crypto backers were naturally wary of traditional politics, but gravitated toward Trump last year. They bristled at Democratic President Joe Biden‘s Securities and Exchange Commission aggressively bringing civil suits against several major crypto companies.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Since Trump took office, many such cases have been dropped or paused, including one alleging that Justin Sun, a China-born crypto entrepreneur, and his company engaged in market manipulation and paid celebrities for undisclosed promotions.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Sun, who once paid $6.2 million for a piece of art involving a banana taped to a wall, and then ate the banana, helped the Trumps start World Liberty Financial with an early $75 million investment.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Sun has disclosed on social media that he is the biggest holder of $TRUMP meme coins and is attending Thursday’s dinner.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“I’m excited to connect with everyone, talk crypto, and discuss the future of our industry,” Sun said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Are Trump family profits hurting other crypto investors?",
-            "bold": true
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump has signed executive orders promoting the industry, including calls to create a government bitcoin reserve. In March, Trump convened the first cryptocurrency summit at the White House.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "But some of the industry’s biggest names, often brash and outspoken, have kept mostly mum on Trump’s meme coins and other projects.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“It’s not my place to really comment on President Trump’s activity,” Coinbase CEO Brian Armstrong said at a recent public event.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Meanwhile, a top legislative priority for crypto-backers, a bill clarifying how digital assets are to be regulated, has advanced in the Senate. But some Democrats have tried to stall other pro-crypto legislation over the president’s personal dealings — and see the dinner as a particularly egregious case.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Sen. Richard Blumenthal, a Connecticut Democrat, said the gathering was “in effect, putting a ‘for sale’ sign on the White House.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“It’s auctioning off access,” Blumenthal said on a Thursday press call.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "White House press secretary Karoline Leavitt said the president is attending “in his personal time.” The White House has also said it has nothing to do with Trump’s meme coin.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The president’s comments and activities at the dinner are expected to be in private and away from reporters and no official list of attendees has been released.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Like Sun, however, some of those going have publicized qualifying for the dinner. That includes Sheldon Xia, the founder of a cryptocurrency exchange called BitMart, which is registered in the Cayman Islands.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Proud to support President Trump’s pro-crypto vision.” Xia wrote in both English and Chinese on social media.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Thurber, the expert on government and ethics, said Trump’s “personal attention to crypto at this dinner helps the crypto industry.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“But also it’s risky,” he said, “because they could all lose a lot of money.”",
-            "bold": false
-          }
-        ]
+        "text": "The Federal Reserve is restarting its Reserve Management Purchases (RMPs), with plans to buy approximately $10 billion in short-term U.S. Treasury bills between December 14, 2026, and January 14, 2027. The move follows a four-month pause in the programme.",
+        "bold": false
       }
-    ],
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The Federal Reserve Bank of New York announced the purchase schedule on December 11, outlining the central bank's plan to add reserves to the banking system through purchases of short-term government securities.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The purchases are intended to help maintain an ample level of reserves in the banking system and keep short-term money-market interest rates under control.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Alongside the $10 billion in reserve-management purchases, the New York Fed plans to conduct approximately $12.4 billion in Treasury purchases to reinvest proceeds from maturing securities.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The combined planned purchase volume is therefore approximately $22.4 billion during the period. However, the $12.4 billion reinvestment component is separate from the additional $10 billion reserve-management programme.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The distinction is important because the reserve-management purchases are designed to meet the banking system's demand for reserves, while reinvestment purchases replace Treasury securities that mature on the Federal Reserve's balance sheet.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Reserve Management Purchases are operational measures used to manage the supply of bank reserves. They are not the same as quantitative easing, which is generally intended to ease broader financial conditions by purchasing longer-term securities.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The announcement also does not indicate that the Federal Reserve is preparing to cut interest rates. The central bank has described reserve-management operations as a way to support the effective implementation of monetary policy.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The Federal Reserve's balance sheet stood at approximately $6.7 trillion, according to reporting on the latest policy developments. The renewed purchases will add to the balance sheet as the central bank supplies reserves through Treasury transactions.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Market analysts have suggested that reserve-management purchases could eventually add between $100 billion and $200 billion to the Federal Reserve's holdings, although the eventual amount will depend on financial conditions and reserve demand.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The decision comes as policymakers continue monitoring conditions in short-term funding markets, where changes in the availability of reserves can influence overnight borrowing costs and other money-market rates.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Banks use reserves held at the Federal Reserve to settle payments and meet liquidity needs. Maintaining an adequate supply helps reduce the risk of unexpected pressure in overnight funding markets.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The New York Fed's operating schedule sets out the securities purchases and provides details on the implementation of the programme. The central bank can adjust purchase amounts as reserve conditions and market developments change.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The restart follows a period in which the Federal Reserve had paused reserve-management purchases. The latest announcement signals that officials are again using Treasury bill purchases to manage the level of reserves in the financial system.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The Federal Reserve also announced a policy-rate decision on December 9, setting the target range for the federal funds rate at 4.00% to 4.25%. The new reserve-management schedule is a separate operational decision from that interest-rate setting.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The interest rate paid on reserve balances was raised to 4.15%, effective December 10, according to the Federal Reserve's implementation note. That rate forms part of the framework used to guide short-term interest rates.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Treasury bills are short-term government securities, making them suitable instruments for reserve-management operations. Their purchase allows the Federal Reserve to adjust reserve supply without relying on longer-term bond purchases.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The programme will be closely watched by money-market participants, banks and investors because reserve availability can affect funding costs, liquidity conditions and the functioning of short-term financial markets.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The purchases are not intended to provide direct support to equity markets or to finance government spending. They are conducted as part of the Federal Reserve's framework for implementing monetary policy and managing its liabilities.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Investors will also monitor whether the renewed purchases affect Treasury bill yields and other short-term borrowing rates. Any market impact will depend on the scale of purchases, prevailing demand and broader liquidity conditions.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The Federal Reserve has not presented the programme as a change in its broader inflation or employment objectives. Interest-rate decisions will continue to depend on economic data and policymakers' assessment of the outlook.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The coming weeks will provide a clearer indication of how the purchases are absorbed by financial markets and whether additional reserve-management operations are needed beyond the initial schedule.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Overall, the Federal Reserve's planned $10 billion Treasury bill purchases are a technical adjustment intended to maintain adequate liquidity in the banking system. The purchases are a technical adjustment to the banking system rather than a direct signal of a new monetary-easing cycle.",
+        "bold": false
+      }
+    ]
+  }
+],
     "editorial": {
       "type": "Syndicated report",
-      "reviewed": "2026-12-10",
-      "originalPublished": "2025-05-22",
+      "reviewed": "2026-12-13",
+      "originalPublished": "2026-12-13",
       "readTimeMinutes": 6,
       "keyPoints": [
         "At the swanky Crypto Ball held down the street from the White House three days before he took office on Jan. 20, Trump announced the creation of the meme coin $TRUMP as a way for his supporters to “have fun.”",
@@ -13283,265 +13247,193 @@
   },
   {
     "id": 69,
-    "slug": "senate-passes-crypto-regulations-sends-to-house-without-addressing-trumps-investments",
+    "slug": "astrazeneca-nears-10-billion-rhythm-deal",
     "category": "finance-and-markets",
     "categoryLabel": "Finance & Markets",
-    "title": "Senate passes crypto regulations, sends to House without addressing Trump’s investments",
-    "description": "The Senate passed cryptocurrency legislation 68–30 and sent it to the House without adding restrictions related to President Trump’s digital-asset holdings.",
-    "heroImage": "/image/article-illustrations/article-069.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-06",
-    "dateDisplay": "February 6, 2026",
+    "title": "AstraZeneca Nears $10 Billion Deal to Acquire Rhythm Pharmaceuticals",
+    "description": "AstraZeneca is nearing a reported $10 billion acquisition of Rhythm Pharmaceuticals to expand its rare-disease and obesity treatment portfolio.",
+    "heroImage": "/image/article-illustrations/astrazeneca.jpg",
+    "heroCaption": "AstraZeneca Nears $10 Billion Rhythm Deal",
+    "date": "2026-12-13",
+    "dateDisplay": "December 13, 2026",
     "author": "Lisa G. Hart",
-    "content": [
+   "content": [
+  {
+    "type": "p",
+    "runs": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The fast-moving legislation, which passed by a 68-30 vote and will be sent to the House for potential revisions, comes on the heels of a 2024 campaign cycle in which the crypto industry ranked among the top political spenders in the country, underscoring its growing influence in Washington and beyond.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Eighteen Democratic senators crossed the aisle to vote for the legislation on Tuesday, siding with the Republican majority in the 53-47 Senate. Republican Sens. Josh Hawley and Rand Paul were the only members of their party to oppose the measure.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "It was the second major bipartisan bill to advance through the Senate this year, following the Laken Riley Act on immigration enforcement in January. Still, most Democrats opposed the bill. They raised concerns that the measure does little to address President Donald Trump’s personal financial interests in the crypto space.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“We weren’t able to include certainly everything we would have wanted, but it was a good bipartisan effort,” said Sen. Angela Alsobrooks, D-Md., on Monday. Alsobrooks, a co-sponsor of the bill, added, “This is an unregulated area that will now be regulated.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Sen. Bill Hagerty, R-Tenn., the bill’s sponsor, said on the Senate floor ahead of the vote that the legislation will have “far reaching implications” for the financial system — a “paradigm shifting development” that he believes will bring it into the 21st century.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“With this bill, the United States is a step closer to being a global leader in crypto,” Hagerty said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Known as the GENIUS Act, the bill would establish guardrails and consumer protections for stablecoins, a type of cryptocurrency typically pegged to the U.S. dollar. The acronym stands for “Guiding and Establishing National Innovation for U.S. Stablecoins.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The bill only needed a simple majority vote to pass Tuesday, after it had already cleared its biggest procedural hurdle last week in a 68-30 vote, with 18 Democrats siding with Republicans. But the bill has faced more resistance than initially expected.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump’s stake in crypto",
-            "bold": true
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "There is a provision in the bill that bans members of Congress and their families from profiting off stablecoins. But that prohibition does not extend to the president and his family, even as Trump builds a crypto empire from the White House.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Last month, the Republican president hosted a private dinner at his golf club in Virginia with top investors in a Trump-branded meme coin. His family holds a significant stake in World Liberty Financial, a crypto project that launched its own stablecoin, USD1.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump reported earning $57.35 million from token sales at World Liberty Financial in 2024, according to a public financial disclosure released Friday. A meme coin linked to him has generated an estimated $320 million in fees, though the earnings are split among multiple investors.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The administration is broadly supportive of crypto’s growth and its integration into the economy. Ahead of Tuesday’s vote, Treasury Secretary Scott Bessent urged the Senate to pass the bill, saying it could help stablecoins “grow into a $3.7 trillion market by the end of the decade.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Brian Armstrong, CEO of Coinbase — the nation’s largest crypto exchange and a major advocate for the bill — has met with Trump and praised his early moves on crypto. This past weekend, Coinbase was among the more prominent brands that sponsored a parade in Washington commemorating the Army’s 250th anniversary — an event that coincided with Trump’s 79th birthday.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "But the crypto industry emphasizes that they view the legislative effort as bipartisan, pointing to champions on each side of the aisle.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“The GENIUS Act will be the most significant digital assets legislation ever to pass the U.S. Senate,” Senate Banking Committee Chair Tim Scott, R-S.C., said ahead of a key vote last week. “It’s the product of months of bipartisan work.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Some Democrats object",
-            "bold": true
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The bill did hit one rough patch in early May, when a bloc of Senate Democrats who had previously supported the bill reversed course and voted to block it from advancing. That prompted new negotiations involving Senate Republicans, Democrats and the White House, which ultimately produced the compromise version that won passage Tuesday.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Alsobrooks said “many, many changes” were made during negotiations and “it’s a much better deal because we were all at the table.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Ahead of the vote Tuesday, GOP Wyoming Sen. Cynthia Lummis said that she is “OK” with where the stablecoin legislation has landed after negotiations.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“I’m not thrilled with it, but it’s OK,” said Lummis, one of the bill’s co-sponsors.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Still, the bill leaves unresolved concerns over presidential conflicts of interest — an issue that remains a source of tension within the Democratic caucus.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Passing the GENIUS Act without strong anti-corruption measures stamps a Congressional seal of approval on President Trump selling access to the government for personal profit,” Democratic Sen. Jeff Merkley said in a statement after the bill’s passage.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Sen. Elizabeth Warren, D-Mass., has been among the most outspoken as the ranking member on the Senate Banking Committee, warning that the bill creates a “super highway” for Trump corruption. She has also warned that the bill would allow major technology companies, such as Amazon and Meta, to launch their own stablecoins.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Among the Democrats who backed the bill was first-term Sen. Elissa Slotkin, who received $10 million in support from a crypto political action committee during her Michigan race last year. Slotkin acknowledged the bill “wasn’t perfect” but called it a “good-faith, bipartisan start” to regulating stablecoins.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The stablecoin legislation still faces several hurdles before reaching the president’s desk. It must clear the narrowly held Republican majority in the House, where lawmakers may try to attach a broader market structure bill — sweeping legislation that could make passage through the Senate more difficult.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump has said he wants stablecoin legislation on his desk before Congress breaks for its August recess, now just under 50 days away.",
-            "bold": false
-          }
-        ]
+        "text": "AstraZeneca is nearing a potential acquisition of US biotechnology company Rhythm Pharmaceuticals in a transaction valued at approximately $10 billion, according to a Financial Times report published on December 13. The proposed purchase could strengthen AstraZeneca's rare-disease business and expand its presence in the market for obesity treatments.",
+        "bold": false
       }
-    ],
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The companies are reportedly discussing an improved version of an earlier proposal made by AstraZeneca. The negotiations are ongoing, and there is no guarantee that an agreement will be reached. An announcement could come as early as the following week, although the timing may change.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "According to the Financial Times, the latest discussions involve an offer of $124 per share in cash, alongside an additional $10 per share linked to development milestones. The potential transaction would therefore have a headline value of approximately $10 billion.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Reuters previously reported in November that AstraZeneca's non-binding proposal could reach $134 per share, including milestone-based payments. The latest discussions indicate that the companies are continuing to negotiate the terms of a possible transaction.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "AstraZeneca has reportedly arranged a multibillion-dollar financing package from several Wall Street banks to support the acquisition. Neither company has publicly confirmed a final agreement, and the negotiations could still be delayed or discontinued.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Rhythm Pharmaceuticals develops medicines for rare neuroendocrine and metabolic disorders, including genetic conditions associated with severe obesity.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Its leading commercial product is Imcivree, also known as setmelanotide. The treatment is designed to act on the melanocortin-4 receptor pathway, which plays a role in regulating hunger and energy balance.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Imcivree has received US regulatory approval for certain rare obesity conditions, including acquired hypothalamic obesity and specific genetic disorders. The US Food and Drug Administration expanded its approved use in March 2026 to include acquired hypothalamic obesity, a condition associated with damage or impairment to the hypothalamus.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "This gives Rhythm an established commercial product as well as a development pipeline focused on additional rare diseases.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "AstraZeneca could use the acquisition to expand its Alexion rare-disease division. AstraZeneca acquired Alexion in 2021 in a transaction valued at approximately $39 billion, strengthening its position in specialist medicines.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Adding Rhythm would bring another portfolio of treatments and research programmes into the business. It would also give AstraZeneca an established presence in a specialised segment of the obesity-treatment market.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The potential purchase comes as the pharmaceutical industry increases investment in obesity medicines. Companies are pursuing treatments that address different biological pathways and patient populations, while competition continues to develop around both established and emerging therapies.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Rhythm's financial performance provides another consideration for the potential acquisition.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "In its third-quarter 2026 financial results, the company reported global Imcivree product revenue of $92.1 million, compared with $51.3 million in the same quarter of 2025.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "The company also reported approximately $320.9 million in cash, cash equivalents and short-term investments as of September 30, 2026. Its results reflect the development of a commercial business alongside continued spending on clinical research and expansion.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "If completed, the acquisition would add to the ongoing consolidation of the biotechnology and pharmaceutical industries. Large drugmakers have increasingly pursued specialist companies to obtain established treatments, research programmes and access to patient groups that may require highly targeted medicines.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "For AstraZeneca, Rhythm would provide an additional rare-disease portfolio and a commercial product in a specialised obesity-treatment category. For Rhythm, a sale would place its medicines and development programmes within a larger pharmaceutical organisation with broader commercial and research resources.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "However, the proposed transaction remains subject to negotiations. The financial terms, regulatory requirements and final structure would need to be established before any acquisition could be completed.",
+        "bold": false
+      }
+    ]
+  },
+  {
+    "type": "p",
+    "runs": [
+      {
+        "text": "Investors will therefore be watching for formal announcements from both companies, particularly regarding the proposed purchase price, financing arrangements and the future development of Rhythm's medicines.",
+        "bold": false
+      }
+    ]
+  }
+],
     "editorial": {
       "type": "Syndicated report",
-      "reviewed": "2026-12-10",
-      "originalPublished": "2025-06-17",
+      "reviewed": "2026-12-13",
+      "originalPublished": "2026-12-13",
       "readTimeMinutes": 5,
       "keyPoints": [
         "Bill Hagerty, R-Tenn., the bill’s sponsor, said on the Senate floor ahead of the vote that the legislation will have “far reaching implications” for the financial system — a “paradigm shifting development” that he believes will bring it into the 21st century.",
