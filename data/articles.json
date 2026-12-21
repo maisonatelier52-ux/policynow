@@ -5443,263 +5443,150 @@
       }
     }
   },
-  {
-    "id": 29,
-    "slug": "us-employers-reluctant-hiring-slows-june-jobs-market",
-    "category": "business-and-economy",
-    "categoryLabel": "Business & Economy",
-    "title": "U.S. employers still reluctant to add many jobs as hiring slows in June",
-    "description": "U.S. employers added just 57,000 positions last month, less than half the level in the prior month, an indication that companies still have a cautious economic outlook.",
-    "heroImage": "/image/article-illustrations/article-029.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-07-03",
-    "dateDisplay": "July 3, 2026",
-    "author": "Maxine T. Warne",
-    "content": [
+ {
+  "id": 29,
+  "slug": "uk-retail-sales-weaken-december-consumer-spending",
+  "category": "business-and-economy",
+  "categoryLabel": "Business & Economy",
+  "title": "UK Retail Sales Weaken Ahead of Christmas as Consumer Spending Comes Under Pressure",
+  "description": "British retailers report weaker December sales as inflation and household spending pressures raise concerns about consumer demand heading into 2027.",
+  "heroImage": "/image/uk-retail-sales-december-2026.jpg",
+  "heroCaption": "Editorial illustration representing Britain's retail sector during the Christmas shopping season.",
+  "date": null,
+  "dateDisplay": null,
+  "author": "Maxine T. Warne",
+  "seoTitle": "UK Retail Sales Weaken Ahead of Christmas",
+  "seoDescription": "UK retailers report weaker December sales as inflation and household financial pressures weigh on consumer demand ahead of 2027.",
+  "content": [
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "British retailers experienced renewed weakness in December 2026, according to a Confederation of British Industry survey reported by Reuters on December 21. The findings suggest that the recovery recorded in November has struggled to maintain momentum during the Christmas shopping period.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Retail Confidence Weakens",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The weighted balance of retailers reporting annual sales growth fell from +9 in November to -16 in December. Expectations for January also deteriorated, reaching -35. These survey balances measure the difference between positive and negative responses rather than the percentage change in actual retail sales.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Official Data Shows Uneven Recovery",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Figures released by the Office for National Statistics on December 18 showed that British retail sales volumes increased by 0.3 percent in November compared with October. However, growth across the three months to November was only 0.1 percent, indicating limited momentum over a longer period.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Inflation and Monetary Policy",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The Bank of England maintained its benchmark interest rate at 4 percent in December. Its monetary policy statement also identified persistent inflationary pressures, with annual consumer price inflation standing at 3.6 percent in November.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Economic and Policy Implications",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Weakening consumer demand could create additional challenges for retailers managing inventory, operating expenses and staffing decisions. The contrasting November sales figures and December survey results also highlight the importance of distinguishing business sentiment from measured economic activity.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "For policymakers, the central challenge heading into 2027 will be balancing inflation control with the need to sustain household purchasing power and economic growth.",
+          "bold": false
+        }
+      ]
+    }
+  ],
+  "editorial": {
+    "type": "Source-based report",
+    "originalPublished": "2026-12-21",
+    "originalPublishedDisplay": "December 21, 2026",
+    "readTimeMinutes": 3,
+    "keyPoints": [
+      "The CBI retail sales survey balance fell to -16 in December from +9 in November.",
+      "Official UK retail sales volumes increased by 0.3 percent in November.",
+      "The Bank of England maintained its benchmark interest rate at 4 percent."
+    ],
+    "source": {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/uk-retail-sales-slide-december-following-bumper-month-cbi-says-2026-12-21/",
+      "note": "Source-based reporting supplemented by official UK economic statistics and monetary policy analysis."
+    },
+    "supportingSources": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "U.S. employers added just 57,000 positions last month, less than half the level in the prior month, an indication that companies still have a cautious economic outlook.",
-            "bold": false
-          }
-        ]
+        "name": "Office for National Statistics",
+        "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026"
       },
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The Labor Department stated Thursday that the unemployment rate fell to a low 4.2% from 4.3% in May, although the dip was mainly because many people out of work stopped looking and no longer were recognized as unemployed.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The numbers imply companies are cautious about the state of the economy, with inflation at a three-year peak and consumer confidence close to post-pandemic lows. The employment market has been in a “low-hire, low-fire” rut where the employed have some job security with layoffs low, while those out of work are having a hard time getting hired. Spring’s robust hiring had encouraged optimism the economy was breaking free of that pattern, but Thursday’s report indicates job increases remain moderate.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“We’re in a market that’s still very fragile, and still vulnerable to shocks occurring,” said Nicole Bachaud, labor economist at ZipRecruiter, an online employment marketplace. “There's still a lot of hesitation on the part of employers and the workers themselves to make any moves.” She pointed to other government figures showing corporations posting more jobs but not filling them.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Hiring is better than last year, when firms created fewer than 10,000 positions a month on average. That pace accelerated to 92,000 in the first half of this year. Yet substantial employment gains previously reported in April and May were revised lower, from 172,000 to 129,000 in May and from 179,000 to 148,000 in April.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Restaurants, bars cut jobs last month despite World Cup Restaurants, bars and hotels lost 61,000 jobs, a big disappointment for those hoping the World Cup event being held in several U.S. cities would bring at least temporary job improvements. Retailers cut another 7,500 positions.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“There are signs that consumers are pulling back on eating out, especially outside of higher-income households,” said Chad Moutray, chief economist at the National Restaurant Association. It’s a “K-shaped” economy in which wealthier households are faring better than middle- and lower-income ones.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“We continue to hear that a lot of Americans are struggling to get by,” he said. ‘If you’re catering to the top end of the K, you’re doing well. “We’ve had some issues over the last couple of months if you’re serving the lower end of the K.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Moutray’s firm is predicting eateries will be hiring 450,000 seasonal workers this summer, a touch below last year’s 470,000.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“We hired about 1,500 summer employees this year, about the same as last year,” said Denise Beckson, a vice president of Morey’s Piers and Beachfront Water Parks in Wildwood, New Jersey. “But many restaurants and hotels are struggling with higher food costs and minimum wage increases which have limited their ability to hire,” she said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Costs continue to escalate, and one way to control that is to cut back on staffing,” she said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Many Americans are concerned about the impact of artificial intelligence on jobs, yet for now, AI might be creating jobs. Among the professions that could be at risk from AI are architecture, engineering and software development. Professional and business services, which encompasses those fields, added 36,000 positions last month.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Construction firms added personnel, possibly due to AI buildout Manufacturers increased 3,000 jobs and construction firms added 11,000, giving blue-collar employment a slight boost.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Scottsville, N.Y.-based Power & Construction Group added some jobs as it works to meet demand for more electricity capacity in the state. The company’s vice president, Thomas “Murph” Murphy, said they are hoping to hire another 15-20 people after adding 47 in the past two months.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The company is looking for extra electricians, laborers and heavy equipment operators to add to the 350 people on staff, Murphy said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Murphy said his company is competing with corporations building data centers in other states, not many of which are being built in New York, and he needs to try to convince young people to consider construction as a vocation. The company just created a training center to get its newer, younger workers up to speed.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“The grid can’t handle all the new power that everybody’s using,” Murphy said, citing the rise in laptops, phones and tablets in many American households. “We’ve got to keep building the grid. But that takes time.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Jobs data might keep Fed on sidelines The report shows hiring and salary gains are not picking up fast enough to add to inflationary pressures in the economy, which might give the Federal Reserve room to leave its benchmark rate constant at its present level of roughly 3.6%.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Earlier, many Wall Street investors had anticipated the central bank would raise its benchmark rate this year as hiring appeared to be picking up. The possibility of no rate reduction helped send the stock market higher in mid-morning trade, with the broad S&P 500 index up 0.7%.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“The data released today is in the sweet spot for markets — strong enough to prevent growth worries from taking hold, but soft enough to lower the odds of a rate hike,” said Eric Winograd, chief U.S. economist at AB Global, an asset management business.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Fed chair Kevin Warsh said Wednesday in Portugal he would push inflation back to the Fed’s 2% objective, but would to comment on whether the Fed will raise rates at its next meeting, later this month.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Average salaries, meanwhile, jumped 3.5% from a year ago, a solid gain but one that still lagged inflation, leaving many Americans struggling to keep up with rising expenses for necessities such as food, petrol and housing.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Historically, an increase of merely 57,000 jobs would be viewed as weak. But with more Americans retiring and new immigration slowing drastically, the U.S. workforce has declined over the past year. Thus even improvements at that level are sufficient to keep the unemployment rate steady over time.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Fewer Americans working or looking for work Indeed, last month, the workforce shrank sharply, as the share of Americans working or seeking for jobs fell to 61.5% from 61.8% in May. That’s the lowest level in 5 years.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Much of the reduction mirrored the aging of the population, with more than 10,000 Americans turning 65 each day and many people retiring. But the share of 25- to 54-year-old Americans who are working or looking for work dipped last month, too.",
-            "bold": false
-          }
-        ]
+        "name": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
       }
     ],
-    "editorial": {
-      "type": "Syndicated report",
-      "reviewed": "2026-12-10",
-      "originalPublished": "2026-07-02",
-      "readTimeMinutes": 5,
-      "keyPoints": [
-        "U.S. employers added 57,000 jobs in June, less than half the previous month’s increase.",
-        "The unemployment rate fell to 4.2%, largely because some people stopped looking for work and were no longer counted as unemployed.",
-        "Restaurants, bars and hotels lost 61,000 jobs despite expectations that the World Cup would provide a temporary hiring boost."
-      ],
-      "archiveWarning": "Archive context: This post draws on source material originally dated 2026-07-02. Relative references such as “today” or “this year” refer to the source material’s original time frame.",
-      "source": {
-        "name": "The Associated Press",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMTd1T1JvYW9HaE53bk5zOEVnRWtQVzh2MXhwTEw4dlhuVUV4N25wNGYweHJ1Y1g1NUphaXRnQWpIdDAyOVNfRU0tMzZpQ0lvZ1NDWXpwdmx1TEZGWVBCVXJNakx4VmtkRkh6dWs4VDM3VjVyNjRQUF8ySl8zSGdpbEx5YW54QjNxYnhldTVB?oc=5",
-        "note": "Source reporting by The Associated Press. PolicyNow reviewed, contextualized and presented this sourced post."
-      }
-    }
+    "verified": false,
+    "publicationDateVerified": false,
+    "newsSitemapEligible": false,
+    "status": "draft",
+    "noindex": true
   },
+  "dateAudit": {
+    "status": "pending_editorial_review",
+    "verifiedContentDate": "2026-12-21",
+    "recommendNoindex": true,
+    "eligibleForNewsSitemap": false
+  }
+},
   {
     "id": 30,
     "slug": "wh-adviser-hassett-urges-discipline-fed-economists-tariff-study",
@@ -12831,181 +12718,171 @@
     }
   },
   {
-    "id": 67,
-    "slug": "fed-study-on-digital-currency-leans-toward-role-for-banks",
-    "category": "finance-and-markets",
-    "categoryLabel": "Finance & Markets",
-    "title": "Fed study on digital currency leans toward role for banks",
-    "description": "A central bank digital currency would differ in some key ways from the online and digital payments that millions of Americans already conduct.",
-    "heroImage": "/image/article-illustrations/article-067.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-06",
-    "dateDisplay": "February 6, 2026",
-    "author": "Lisa G. Hart",
-    "content": [
+  "id": 67,
+  "slug": "us-dollar-eases-ahead-of-key-inflation-data",
+  "category": "finance-and-markets",
+  "categoryLabel": "Finance & Markets",
+  "title": "US Dollar Eases as Currency Markets Await Key Inflation Data",
+  "description": "The US dollar retreats as global currency markets assess central bank policies and await inflation figures ahead of the Christmas holiday.",
+  "heroImage": "/image/us-dollar-inflation-data-december-2026.jpg",
+  "heroCaption": "File photograph showing US dollar and Japanese yen banknotes.",
+  "date": null,
+  "dateDisplay": null,
+  "author": "Joel J. Zarate",
+  "seoTitle": "US Dollar Eases Ahead of Key Inflation Data",
+  "seoDescription": "The US dollar weakens as currency markets await inflation data and assess recent Federal Reserve and Bank of Japan interest rate decisions.",
+  "content": [
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The US dollar weakened on December 21, 2026, as improving sentiment in equity markets reduced demand for defensive currency holdings. Financial markets are awaiting fresh inflation data during a holiday-shortened trading week.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Dollar Retreats Following Extended Gains",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Reuters reported that the US dollar index declined by approximately 0.3 percent to 106.14 during Monday trading. The decline followed eight consecutive weeks of gains, while the euro recovered to around $1.07.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Federal Reserve Policy Remains in Focus",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The Federal Reserve raised its benchmark interest rate by 25 basis points on December 9, establishing a target range of 4.00 to 4.25 percent. Policymakers identified persistent inflation as a central consideration behind the decision.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Bank of Japan Tightens Monetary Policy",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The Bank of Japan announced on December 18 that its overnight policy rate would increase to approximately 1.5 percent, effective December 21. The decision reflects continuing monetary policy normalization in Japan.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Upcoming Inflation Report",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "According to the US Bureau of Economic Analysis, November personal income and outlays data are scheduled for release on December 23. The report includes the personal consumption expenditures price index, an important measure used by the Federal Reserve to assess inflation.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Implications for Global Financial Markets",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Differences in monetary policy between major economies remain influential in determining exchange rates, international borrowing costs and cross-border capital flows. Dollar movements can also affect import prices and the financial obligations of businesses with dollar-denominated debt.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The forthcoming inflation figures will provide additional evidence for assessing whether recent monetary tightening is reducing price pressures as the global economy approaches 2027.",
+          "bold": false
+        }
+      ]
+    }
+  ],
+  "editorial": {
+    "type": "Source-based report",
+    "originalPublished": "2026-12-21",
+    "originalPublishedDisplay": "December 21, 2026",
+    "readTimeMinutes": 3,
+    "keyPoints": [
+      "The US dollar index declined approximately 0.3 percent to 106.14.",
+      "The Federal Reserve maintains a benchmark interest rate range of 4.00 to 4.25 percent.",
+      "New US personal consumption expenditures data are scheduled for December 23."
+    ],
+    "source": {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/africa/dollar-off-highs-supported-traders-prepare-stand-down-holidays-2026-12-21/",
+      "note": "Source-based reporting supplemented by official central bank statements and economic release schedules."
+    },
+    "supportingSources": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "A central bank digital currency would differ in some key ways from the online and digital payments that millions of Americans already conduct. Those transactions are funneled through banks, which wouldn’t be necessary with a digital dollar.",
-            "bold": false
-          }
-        ]
+        "name": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
       },
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The Fed’s paper stressed that no final decisions about a digital currency have been reached. But it suggested that a digital currency that “would best serve the needs” of the nation would follow an “intermediated model” under which banks or payment firms would create accounts or digital wallets.",
-            "bold": false
-          }
-        ]
+        "name": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
       },
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The Fed characterized the potential introduction of a digital currency as a step that could have far-reaching consequences for banks and other financial firms as well as for the central bank itself.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“The introduction of a (central bank digital currency) would represent a highly significant innovation in American money,” the study said. The Fed said it “could fundamentally change the structure of the U.S. financial system, altering the roles and responsibilities of the private sector and the central bank.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The report comes at a time when digital money is proliferating in a variety of forms. Millions of people own cryptocurrencies, though they are often used more as investments than as forms of payment. But so-called stablecoins, which are often pegged to the dollar, have also soared in use in the past year, mostly for cryptocurrency transactions.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "And most central banks around the world are studying government-backed digital currencies. China’s central bank has already tested a digital version of the yuan. The European Central Bank began exploring a digital euro in October and said its “investigation period” would last two years. Some Caribbean nations have already issued digital currencies.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "China’s action and the explosion of stablecoins, which can be used in place of dollars in international transactions, have raised pressure on the Fed to consider a digital currency. Last March, Chair Jerome Powell said that while the Fed needed to keep pace with financial innovations, it would proceed cautiously.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“As the world’s principal reserve currency...we have an obligation to be on the cutting edge of understanding the technological challenges,” Powell said then. “But...we don’t need to rush this project. We don’t need to be first to market.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The Fed is likely years away from actually issuing a digital currency, if it decides to do so. The paper released Thursday kicks off a 120-day comment period, during which the Fed will seek input from the public. The Fed also said it would proceed only with support from Congress, “ideally in the form of a specific authorizing law.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "And officials at the central bank aren’t all in agreement about whether a central bank digital currency is needed. Lael Brainard, who serves on the Fed’s Board of Governors and has been nominated by President Joe Biden to be vice chair, has, for example, expressed support for the concept, while Christopher Waller, another board member, has been skeptical.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "A digital dollar could bring a host of benefits as well as risks. It would be a safer form of digital payment, because the Fed, unlike a bank or the companies issuing stablecoins, can’t go bankrupt. It could be easier and less expensive to access for people without bank accounts.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "At the same time, a digital currency could pose privacy risks because it would be issued by the government. The Fed’s paper suggests, though, that banks and other third-party firms would shield consumer data from the Fed while also implementing existing rules against money-laundering and other illicit activity.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Such a government-issued digital dollar could also have major consequences for commercial banks because many Americans might prefer to hold such currency in a “wallet” issued by a payment provider like PayPal or Venmo, potentially cutting into bank deposits.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The Fed could even seek to influence the economy through a digital currency, as it now does by controlling interest rates. It could pay interest on a digital dollar, for example, or even have it decline in value, as a form of a negative interest rate. An interest payment could make a digital dollar more attractive than money in a bank.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“This substitution effect could reduce the aggregate amount of deposits in the banking system,” the Fed report said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "That hasn’t gone unnoticed by banks. The Bank Policy Institute, a lobbying group, asserted in a blog post last June that the Fed doesn’t have legal authority to pay interest on a digital dollar.",
-            "bold": false
-          }
-        ]
+        "name": "US Bureau of Economic Analysis",
+        "url": "https://www.bea.gov/news/schedule"
       }
     ],
-    "editorial": {
-      "type": "News report",
-      "reviewed": "2026-12-10",
-      "originalPublished": null,
-      "readTimeMinutes": 4,
-      "keyPoints": [
-        "The Fed said it “could fundamentally change the structure of the U.S. financial system, altering the roles and responsibilities of the private sector and the central bank.”",
-        "The paper released Thursday kicks off a 120-day comment period, during which the Fed will seek input from the public.",
-        "The European Central Bank began exploring a digital euro in October and said its “investigation period” would last two years."
-      ],
-      "archiveWarning": null,
-      "source": {
-        "name": "Source not identified",
-        "url": "https://www.policynow.org/source-methodology",
-        "note": "The primary source record for this post remains incomplete. The post is under editorial review and excluded from search indexing."
-      }
-    }
+    "verified": false,
+    "publicationDateVerified": false,
+    "newsSitemapEligible": false,
+    "status": "draft",
+    "noindex": true
   },
+  "dateAudit": {
+    "status": "pending_editorial_review",
+    "verifiedContentDate": "2026-12-21",
+    "recommendNoindex": true,
+    "eligibleForNewsSitemap": false
+  }
+},
   {
     "id": 68,
     "slug": "fed-restarts-10-billion-treasury-bill-purchases",
@@ -15407,137 +15284,141 @@
       }
     }
   },
-  {
-    "id": 80,
-    "slug": "eu-considers-pooling-demand-from-companies-to-buy-more-us-gas",
-    "category": "global-affairs",
-    "categoryLabel": "Global Affairs",
-    "title": "EU considers pooling demand from companies to buy more U.S. gas",
-    "description": "Under a framework trade deal the U.S. and EU agreed on Sunday, the European Union agreed to increase its purchases of U.S. energy to $750 billion over the next three years.",
-    "heroImage": "/image/article-illustrations/article-080.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-04-29",
-    "dateDisplay": "April 29, 2026",
-    "author": "Joel J. Zarate",
-    "content": [
+{
+  "id": 124,
+  "slug": "france-gaza-humanitarian-aid-access",
+  "category": "global-affairs",
+  "categoryLabel": "Global Affairs",
+  "title": "France Pushes for Expanded Gaza Aid Access as Foreign Minister Visits Border Crossing",
+  "description": "France intensifies humanitarian diplomacy as Foreign Minister Jean-Noël Barrot visits the Kerem Shalom crossing to facilitate aid for displaced Palestinians.",
+  "heroImage": "/image/france-gaza-humanitarian-aid-access.jpg",
+  "heroCaption": "Editorial illustration representing humanitarian aid deliveries to Gaza.",
+  "date": null,
+  "dateDisplay": null,
+  "author": "Joel J. Zarate",
+  "seoTitle": "France Pushes for Expanded Gaza Aid Access",
+  "seoDescription": "France's foreign minister visits Kerem Shalom as diplomatic efforts intensify to expand humanitarian aid access for displaced Palestinians.",
+  "content": [
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "France has intensified its humanitarian diplomacy in the Middle East as Foreign Minister Jean-Noël Barrot visited the Kerem Shalom crossing on December 21, 2026.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "According to the Associated Press, the visit involved French-funded tents intended for displaced Palestinian families. It followed discussions with Israeli Foreign Minister Yair Lapid.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Humanitarian Access Remains a Challenge",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Reuters reported on December 18 that humanitarian organizations had not observed substantial improvements in aid access following Israel's recent change of government. Shortages of essential supplies remained a concern.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Data published by the United Nations Office for Project Services showed that 18,934 metric tonnes of humanitarian assistance processed through its monitoring mechanism reached Kerem Shalom in November, representing a 49% decrease from October.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Policy Implications",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The French diplomatic initiative highlights the distinction between securing individual aid shipments and establishing sustained humanitarian access.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "International policymakers should assess progress through measurable outcomes, including delivery volumes, distribution reliability and access to essential medical and shelter supplies.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The effectiveness of renewed diplomatic engagement will ultimately depend on whether humanitarian improvements can be maintained beyond individual government-led initiatives.",
+          "bold": false
+        }
+      ]
+    }
+  ],
+  "editorial": {
+    "type": "Source-based report",
+    "originalPublished": "2026-12-21",
+    "originalPublishedDisplay": "December 21, 2026",
+    "readTimeMinutes": 2,
+    "keyPoints": [
+      "France facilitated seven truckloads of shelter supplies.",
+      "Humanitarian organizations continue to raise concerns about aid restrictions.",
+      "UN records show a significant decline in aid deliveries during November."
+    ],
+    "source": {
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/b10a84fb9b0d4e5a3e0a7d70a3e9bfd7",
+      "note": "Source-based reporting supplemented by United Nations data and policy analysis."
+    },
+    "supportingSources": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Under a framework trade deal the U.S. and EU agreed on Sunday, the European Union agreed to increase its purchases of U.S. energy to $750 billion over the next three years. Analysts have said that is unrealistically high.",
-            "bold": false
-          }
-        ]
+        "name": "Reuters",
+        "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/"
       },
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The Commission has said it will remain up to private companies to choose where they buy energy, but that it was considering pooling European buyers' demand to match it with U.S. supplies.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "\"We are ready to do that,\" a Commission spokesperson told reporters on Thursday.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "\"At the moment, we don't have any decision on a dedicated Aggregate, but this can be done very speedily, if there's a need and interest,\" the spokesperson said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "\"AggregateEU\" is the EU's scheme to pool companies' demand for gas, which it launched in 2022 to attempt to replace Russian fuel with alternative supplies in response to the Ukraine war.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "A round of this scheme targeting U.S. LNG could be organised as soon as September, if needed, the Commission spokesperson said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The $750 billion energy deal covers EU purchases of U.S. oil, LNG and nuclear fuel and technologies.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Analysts said this number was higher than U.S. energy exports would realistically allow - and that the EU's oil and gas demand is expected to decline, as the bloc shifts to clean energy to meet climate targets.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The Commission has said the U.S. deal will not undermine its climate targets, which include legally binding commitments to cut emissions by 2030 and 2050.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "\"This will have no impact on our decarbonisation targets, none whatsoever. The agreement is for three years, three years only,\" the spokesperson said on Thursday.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "However, the Commission said in a factsheet published on Wednesday that it could match EU companies with U.S. LNG supplies for a longer period - from 2025 until 2050.",
-            "bold": false
-          }
-        ]
+        "name": "United Nations",
+        "url": "https://www.un.org/unispal/en/unops-un-2720-mechanism-gaza-monthly-overview-november-2026"
       }
     ],
-    "editorial": {
-      "type": "Syndicated report",
-      "reviewed": "2026-12-10",
-      "originalPublished": "2025-07-31",
-      "readTimeMinutes": 2,
-      "keyPoints": [
-        "The Commission has said the U.S. deal will not undermine its climate targets, which include legally binding commitments to cut emissions by 2030 and 2050.",
-        "The Commission has said it will remain up to private companies to choose where they buy energy, but that it was considering pooling European buyers' demand to match it with U.S. supplies.",
-        "LNG could be organised as soon as September, if needed, the Commission spokesperson said."
-      ],
-      "archiveWarning": "Archive context: This post draws on source material originally dated 2025-07-31. Relative references such as “today” or “this year” refer to the source material’s original time frame.",
-      "source": {
-        "name": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd0lfdHJPZFZPbm9YNjBfWEU2SEVrc0dwRW1VWkJuaW5xSVVFUG1FcHE3UlZWdmlBUkhhX0tJX0hDS3JEemp2Y2tXcTB6c0o5aXJuNmpPbUVBa0s2QmFpMXREek1VajVzSHpBZzdZTW9vYm1qbkpxaEdXMGtxRkdCb2JOaU9UeFBKTDQ1ZEZpcWp0ZXR0cXNwZm0wcTJzUFJhR0tPdnF2WGY?oc=5",
-        "note": "Source reporting by Reuters. PolicyNow reviewed, contextualized and presented this sourced post."
-      }
-    }
+    "verified": false,
+    "publicationDateVerified": false,
+    "newsSitemapEligible": false,
+    "status": "draft",
+    "noindex": true
   },
+  "dateAudit": {
+    "status": "pending_editorial_review",
+    "verifiedContentDate": "2026-12-21",
+    "recommendNoindex": true,
+    "eligibleForNewsSitemap": false
+  }
+},
   {
     "id": 81,
     "slug": "eu-and-japan-agree-to-work-together-to-promote-free-trade-and-economic-security",
