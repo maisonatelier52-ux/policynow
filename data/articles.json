@@ -13757,201 +13757,154 @@
     "eligibleForNewsSitemap": false
   }
 },
-  {
-    "id": 73,
-    "slug": "tentree-pledges-to-plant-one-billion-trees-by-2030-in-support-of-1t-org",
-    "category": "featured-pr",
-    "categoryLabel": "Partner & Press Releases",
-    "title": "tentree Pledges to Plant One Billion Trees by 2030 in Support of 1t.org",
-    "description": "tentree sells sustainable apparel as a vehicle to plant trees, planting 10 trees for every item sold.",
-    "heroImage": "/image/article-illustrations/article-073.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-06",
-    "dateDisplay": "February 6, 2026",
-    "author": "Lisa G. Hart",
-    "content": [
+{
+  "id": 73,
+  "slug": "longroad-energy-completes-zeta-solar-battery-storage-project",
+  "category": "featured-pr",
+  "categoryLabel": "Partner & Press Releases",
+  "title": "Longroad Energy Completes Major Solar and Battery Storage Project in California",
+  "description": "Longroad Energy announces the completion of its Zeta renewable energy project in California, combining 99 MW of solar generation with 300 MWh of battery storage.",
+  "heroImage": "/image/longroad-energy-zeta-solar-storage-project.jpg",
+  "heroCaption": "File photograph of a California solar farm, representing utility-scale renewable energy infrastructure. Photo: Jw4nvc, Wikimedia Commons, CC BY-SA 4.0.",
+  "date": "2026-12-22",
+  "dateDisplay": "December 22, 2026",
+  "author": "Joel J. Zarate",
+  "seoTitle": "Longroad Energy Completes California Solar Project",
+  "seoDescription": "Longroad Energy completes its Zeta solar and battery storage project in California, combining renewable generation with 300 MWh of energy storage.",
+  "content": [
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Longroad Energy announced on December 21, 2026, that it had completed construction of its Zeta Solar and Battery Energy Storage Project in Merced County, California, marking a new development in the region's renewable energy infrastructure.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Solar Generation and Battery Storage Capacity",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The development combines 99 megawatts of direct-current solar generation with a battery system rated at 75 megawatts and 300 megawatt-hours. The storage system is designed to discharge electricity for up to four hours.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Located south of Los Banos, the facility occupies approximately 650 acres of private land and incorporates photovoltaic arrays, electrical storage infrastructure and a connection to the regional power network.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Local Employment and Investment",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "According to Longroad Energy, construction of the project supported approximately 280 union jobs. The company also reported using solar modules and battery storage components manufactured in the United States.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Supporting Electricity Grid Reliability",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Combining solar generation with battery storage allows electricity produced during daylight hours to be retained for periods of higher demand. This approach can help address differences between renewable electricity production and consumer usage patterns.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Broader Renewable Energy Implications",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The development reflects the growing importance of integrating renewable generation with electricity storage. The long-term contribution of such projects to grid stability depends on operational performance, transmission capacity and effective energy management.",
+          "bold": false
+        }
+      ]
+    }
+  ],
+  "editorial": {
+    "type": "Press release",
+    "originalPublished": "2026-12-21",
+    "originalPublishedDisplay": "December 21, 2026",
+    "readTimeMinutes": 2,
+    "keyPoints": [
+      "Longroad Energy announces completion of the Zeta renewable energy project in California.",
+      "The project combines 99 MWdc of solar generation with 75 MW and 300 MWh of battery storage.",
+      "The company reports that construction supported approximately 280 union jobs."
+    ],
+    "source": {
+      "name": "Longroad Energy via PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/longroad-energy-hosts-merced-county-supervisor-to-celebrate-completion-of-zeta-solar--storage-project-302973079.html",
+      "note": "Independently written summary of an official corporate announcement, supplemented by public project documentation. This is not firsthand reporting."
+    },
+    "supportingSources": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "tentree sells sustainable apparel as a vehicle to plant trees, planting 10 trees for every item sold.",
-            "bold": false
-          }
-        ]
+        "name": "Longroad Energy",
+        "url": "https://www.longroadenergy.com/portfolio/zeta-solar-and-battery-energy-storage-project/"
       },
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Their pledge of one billion trees is global in scope and current planting areas include Canada, USA, Nepal, Madagascar, Senegal, and Indonesia.",
-            "bold": false
-          }
-        ]
+        "name": "Merced County Planning Commission",
+        "url": "https://www.countyofmerced.com/AgendaCenter/ViewFile/ArchivedAgenda/_03122025-731?packet=true"
       },
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "To date, 50 million trees have already been planted, providing over 500 full-time jobs in Madagascar, supporting over 200 farmers in Senegal, providing over 100 jobs in Indonesia, and supporting numerous communities across the globe.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Of the total one billion trees pledged, tentree will also support the planting of 20 million trees in the United States. “We are proud to have collaborated with tentree in developing this ground-breaking pledge, helping this proven corporate sustainability leader take its passion for the environment to the next level. This type of leadership is exactly what is needed to help realize the full potential of forests as a climate change solution,” said Jad Daley, co-leader of the 1t.org US chapter and president and CEO of American Forests.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "This pledge marks one of the largest corporate environmental pledges by a private company to date. tentree hopes to inspire other individuals and companies from across the globe to take action.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "To provide perspective of tree-planting and its impact, the planting of one billion trees equates to:",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "→ Up to 250 million tons of CO2 removed from the atmosphere",
-            "bold": false
-          },
-          {
-            "break": true
-          },
-          {
-            "text": "→ 10 million hours of forestry-related work to provide jobs to local communities",
-            "bold": false
-          },
-          {
-            "break": true
-          },
-          {
-            "text": "→ 100,000 hectares of land reforested (equal to 240,000 football fields)",
-            "bold": false
-          },
-          {
-            "break": true
-          },
-          {
-            "text": "→ Greater ecosystem health around the world",
-            "bold": false
-          },
-          {
-            "break": true
-          },
-          {
-            "text": "→ Helping recharge global groundwater, anchor fertile soil and providing flood barriers",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“We believe in a world where businesses can be pacesetters. Where companies are no longer looked at as the problem and, instead, can lead the conversation on restoring our planet and make it easier for consumers across the globe to take that first step,” said Derrick Emsley, CEO and co-founder of tentree. “1t.org is a global platform that is bringing awareness to a cause that tentree has been actively involved with for almost a decade. We are excited to join their expansive efforts of conservation, restoration and reforestation.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "tentree will leverage their Veritree technology to bring more transparency to global efforts, to promote the work of planet-first companies, and to partner with incredible planting organizations from all across the globe.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Veritree provides on-the-ground transparency to global reforestation efforts. Through ground level data, the platform digitizes each tree into an “inventory item” that can be treated similar to a physical product. This tool allows the organization to better manage their own inventory, tree projects, and tree allocation while also providing donors with amazing reporting, on-the-ground data attached to their funding, social impact statistics, sustainable development goal information, carbon data, and more. Bringing more transparency and accountability to the space will lift the profile of the entire reforestation space.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“That a single company can pledge such a monumental contribution towards the reforestation movement shows the power of the private sector to achieve big ambitions, and serves as an inspiration for the entire sector to contribute to ecosystem restoration and conservation. As we approach the Davos Agenda week, this pledge of 1 Billion trees is a great example of the contribution of nature-based solutions to addressing climate change, sustainable livelihoods, and healthy ecosystems,” says Nicole Schwab, Co-director of 1t.org and the World Economic Forum’s Nature Based Solutions.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "ABOUT TENTREE",
-            "bold": true
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "tentree is an earth-first lifestyle apparel brand whose mission is to plant 1 billion trees by 2030 to drastically reduce climate change. Every tentree purchase has a purpose: for each item sold, the company and its partners plant ten trees somewhere around the world. With over 50 million trees planted to date, tentree is becoming the most environmentally progressive sustainable apparel brand on the planet. For more information, visit tentree.com or follow on Instagram @tentree.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "ABOUT 1t.org",
-            "bold": true
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "1t.org is the World Economic Forum’s Trillion Tree Platform. 1t.org is a multistakeholder platform serving a global movement to conserve, restore and grow 1 trillion trees by 2030 in support of the UN Decade on Ecosystem Restoration. For more information, visit 1t.org.",
-            "bold": false
-          }
-        ]
+        "name": "Gulf Oil and Gas",
+        "url": "https://www.gulfoilandgas.com/webpro1/main/mainnews.asp?id=1159521"
       }
     ],
-    "editorial": {
-      "type": "Press release",
-      "reviewed": "2026-12-10",
-      "originalPublished": "2021-01-22",
-      "readTimeMinutes": 4,
-      "keyPoints": [
-        "Of the total one billion trees pledged, tentree will also support the planting of 20 million trees in the United States.",
-        "Their pledge of one billion trees is global in scope and current planting areas include Canada, USA, Nepal, Madagascar, Senegal, and Indonesia.",
-        "To date, 50 million trees have already been planted, providing over 500 full-time jobs in Madagascar, supporting over 200 farmers in Senegal, providing over 100 jobs in Indonesia, and supporting numerous communities across the globe."
-      ],
-      "archiveWarning": "Archive context: This post draws on source material originally dated 2021-01-22. Relative references such as “today” or “this year” refer to the source material’s original time frame.",
-      "source": {
-        "name": "newswire.ca",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWkNPcEhiejFlWUhfcFctSG9CWWEtc0NUQk9lQ04wb19XMzVjeXJ2RzRSQ2JJb0tLVUZNbWc2ZmVOQWF3a3VnZ05CVWE0Z3BWWVZUQ0lxMVZTc1d2enNKNWR4Q2RHbjlaTUNmT3lid2c1dHdKM3RZeWxPa0k5SnBDdmhTUG5SY0RFbWNQNXgzcEs0VUZZemNXbW9KWVY2TFBmQUIxaC16MG5mRWR4ZEVZd0g5ejlWblVtZHRfbHFhX2VlUQ?oc=5",
-        "note": "Source-issued announcement. PolicyNow has edited it for clarity and does not present its claims as independently verified analysis."
-      }
-    }
+    "verified": false,
+    "publicationDateVerified": false,
+    "newsSitemapEligible": false,
+    "status": "draft",
+    "noindex": true
   },
+  "dateAudit": {
+    "status": "pending_editorial_review",
+    "verifiedContentDate": "2026-12-21",
+    "recommendNoindex": true,
+    "eligibleForNewsSitemap": false
+  }
+},
   {
     "id": 74,
     "slug": "general-mills-to-reduce-absolute-greenhouse-gas-emissions-by-30-percent-across-its-full-value-chain-over-next-decade",
