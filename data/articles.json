@@ -13465,709 +13465,298 @@
       }
     }
   },
-  {
-    "id": 71,
-    "slug": "amazon-google-make-dueling-nuclear-investments-to-power-data-centers-with-clean-energy",
-    "category": "featured-pr",
-    "categoryLabel": "Partner & Press Releases",
-    "title": "Amazon, Google make dueling nuclear investments to power data centers with clean energy",
-    "description": "The plans come as the owner of the shuttered Three Mile Island nuclear power plant said last month it plans to restart the reactor so tech giant Microsoft can buy the power to supply its data centers.",
-    "heroImage": "/image/article-illustrations/article-071.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-06",
-    "dateDisplay": "February 6, 2026",
-    "author": "Lisa G. Hart",
-    "content": [
+{
+  "id": 71,
+  "slug": "amazon-vistra-x-energy-pennsylvania-nuclear-project",
+  "category": "featured-pr",
+  "categoryLabel": "Partner & Press Releases",
+  "title": "Amazon, Vistra and X-energy Announce 960 MW Nuclear Energy Project in Pennsylvania",
+  "description": "Amazon, Vistra and X-energy announce development agreements for a proposed advanced nuclear power facility in Pennsylvania, targeting 960 megawatts of additional electricity generation capacity.",
+  "heroImage": "/image/amazon-vistra-nuclear-energy-project.jpg",
+  "heroCaption": "File photograph of the existing Beaver Valley Nuclear Power Plant in Pennsylvania.",
+  "date": "2026-12-22",
+"dateDisplay": "December 22, 2026",
+  "author": "Lisa G. Hart",
+  "seoTitle": "Amazon and Vistra Announce 960 MW Nuclear Project",
+  "seoDescription": "Amazon, Vistra and X-energy announce agreements to explore a 960 MW advanced nuclear energy project at Pennsylvania's Beaver Valley power plant.",
+  "content": [
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Amazon, Vistra and X-energy announced commercial development agreements on December 21, 2026, to assess the feasibility of a new nuclear power facility in Shippingport, Pennsylvania.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Proposed Nuclear Capacity Expansion",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The proposed development would involve 12 small modular reactors at Vistra's existing Beaver Valley Nuclear Power Plant site. If completed, the facility could provide 960 megawatts of additional electricity capacity to the PJM regional power network.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Amazon Signs Long-Term Energy Agreement",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Vistra separately confirmed a 20-year electricity purchase agreement with Amazon covering 1,872 megawatts of existing Beaver Valley capacity. The arrangement is scheduled to commence on January 1, 2027, with full delivery under the agreement expected by January 2029.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Development and Regulatory Requirements",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The new reactor development remains subject to technical assessments, environmental studies, regulatory permissions and final investment approval. The announced agreements support preliminary development rather than authorizing immediate construction.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Broader Energy Industry Implications",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The announcement illustrates the growing involvement of large technology companies in long-term electricity procurement. As digital infrastructure expands, dependable generation capacity and predictable energy costs are becoming increasingly important considerations.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The project's eventual contribution to regional electricity supply will depend on whether the companies successfully complete development, regulatory and financing requirements.",
+          "bold": false
+        }
+      ]
+    }
+  ],
+  "editorial": {
+    "type": "Press release",
+    "originalPublished": "2026-12-21",
+    "originalPublishedDisplay": "December 21, 2026",
+    "readTimeMinutes": 2,
+    "keyPoints": [
+      "Amazon, Vistra and X-energy announce agreements to evaluate a proposed 960 MW nuclear project.",
+      "Amazon signs a separate 20-year agreement covering 1,872 MW of existing nuclear capacity.",
+      "The proposed project remains subject to feasibility studies, regulatory requirements and final investment approval."
+    ],
+    "source": {
+      "name": "Vistra Corporation via PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
+      "note": "An independently written summary of a corporate announcement, supplemented by official corporate disclosures. This is not firsthand reporting."
+    },
+    "supportingSources": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The plans come as the owner of the shuttered Three Mile Island nuclear power plant said last month it plans to restart the reactor so tech giant Microsoft can buy the power to supply its data centers. All three companies have been investing in solar and wind technologies, which make electricity without producing greenhouse gas emissions. Now they say they need to go further in the search for clean electricity to meet both demand and their own commitments to cut emissions.",
-            "bold": false
-          }
-        ]
+        "name": "X-energy",
+        "url": "https://x-energy.com/news/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania/"
       },
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The International Energy Agency forecasts that data centers’ total electricity consumption could reach more than 1,000 terawatt hours in 2026, more than doubling from 2022. Estimates suggest one terawatt hour can power 70,000 homes for a year.",
-            "bold": false
-          }
-        ]
+        "name": "Vistra Form 8-K",
+        "url": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-048913/ef20088225_8k.htm"
       },
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Nuclear energy is a climate solution in that its reactors don’t emit the planet-warming greenhouse gases that come from power plants that burn fossil fuels, such as oil, coal and gas. The demand for power is surging globally as buildings and vehicles electrify. People used more electricity than ever last year, placing strain on electric grids around the world. Much of the demand also comes from data centers and artificial intelligence.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“AI is driving a significant increase in the amount of data centers and power that are required on the grid,” Kevin Miller, Amazon Web Services’ vice president of global data centers, told The Associated Press, adding: “We view advanced new nuclear capacity as really key and essential.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Energy Secretary Jennifer Granholm said she’s thrilled Amazon is the latest to “BYOP” or “bring your own power” to the buildout of data centers. Granholm spoke at an event for Wednesday’s announcement at Amazon’s second headquarters in Virginia. Virginia’s governor and two U.S. senators also attended.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The United States aims to reach 100% clean electricity by 2035. Granholm said small modular reactors are a “huge piece of how we’re going to solve this puzzle,” a way to phase out fossil fuel power while responding to the increasing electricity demand from data centers and new factories. She said her department will provide $900 million to deploy more of these reactors.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Small modular reactors are a type of nuclear reactor that can generate up to roughly one-third the amount of power of a traditional reactor. Developers say small reactors will be built faster and at a lower cost than large power reactors, scaling to fit needs of a particular location. They aim to start spinning up electricity in the early 2030s, if the Nuclear Regulatory Commission gives permission to build and operate their designs and the technology succeeds.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "If new, clean power isn’t added as data centers are developed, the U.S. runs the risk of “browning the grid,” or including more power that isn’t made from clean sources, said Kathryn Huff, a former U.S. assistant secretary for nuclear energy who is now an associate professor at the University of Illinois Urbana-Champaign.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The reactors are currently under development, with none currently providing power to the electric grid in the U.S. Big investors can help change that, and these announcements could be the “inflection point” that makes scaling up this technology truly possible, Huff said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Jacopo Buongiorno, professor of nuclear science and engineering at the Massachusetts Institute of Technology, echoed that, saying the industry needs customers who value the reliability and carbon-free attributes of nuclear and are willing to pay a premium for it at first, until a number of the next-generation reactors are deployed and the cost comes down.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "On Monday, Google said it was signing a contract to purchase nuclear energy from multiple small modular reactors that Kairos Power, a nuclear technology company, plans to develop.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The news highlights “the technologies that we’re going to need to achieve round the clock clean energy, not only for Google but for the world,” Michael Terrell, Google’s senior director of energy and climate, told the AP.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "With Kairos, Google said it expects to bring the first small modular reactor online by 2030, with more to come through 2035. The deal is projected to bring 500 megawatts of power to the grid. For context, Google consumed more than 24 terawatt hours of electricity last year, according to the company’s annual environmental report. One terawatt is equal to 1,000,000 megawatts.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Meanwhile, Amazon’s announcements Wednesday included working with utility Dominion Energy to explore putting a small modular reactor near its existing North Anna nuclear power station in Virginia. It’s investing in reactor developer X-energy for its early development work, and collaborating with regional utility Energy Northwest in central Washington to put four of the X-energy reactors there.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Combined, the three announcements could account for more than 5,000 megawatts of power by the late 2030s with the possibility of more. All of that is still likely only a small fraction of the company’s total energy consumption, a figure that Amazon does not report publicly.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "New reactor designs pair well with industrial applications because they can be built on a small footprint and generate reliable power, with some able to provide high-temperature heat too, at the site, said Doug True, chief nuclear officer at the industry trade association, Nuclear Energy Institute.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“It seems like a really good fit to support those facilities, and for a lot of different applications depending upon the amount of power that’s needed by the customer,” he said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Both Amazon and Google have committed to using renewable energy to address climate change. By 2030, Google has pledged to meet net-zero emissions, and run carbon-free energy every hour of every day on every grid where it operates. It says it has already matched 100% of its global electricity consumption with renewable energy purchases on an annual basis. However, the company has fallen short on decreasing its emissions.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Amazon has said it would match all of its global electricity consumption with 100% renewable energy by 2030, and recently announced it met that goal early in 2023. Though the company has matched its consumption as far as purchases of an equivalent amount of renewable energy, that does not necessarily mean it is using that to power its operations.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Amazon saw its electricity emissions drop 11%, but direct emissions — known as Scope 1 — increased 7%, according to its 2023 sustainability report. The company is also targeting net zero-carbon by 2040.",
-            "bold": false
-          }
-        ]
+        "name": "US Securities and Exchange Commission",
+        "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm"
       }
     ],
-    "editorial": {
-      "type": "Press release",
-      "reviewed": "2026-12-10",
-      "originalPublished": "2024-10-16",
-      "readTimeMinutes": 5,
-      "keyPoints": [
-        "The International Energy Agency forecasts that data centers’ total electricity consumption could reach more than 1,000 terawatt hours in 2026, more than doubling from 2022.",
-        "Estimates suggest one terawatt hour can power 70,000 homes for a year.",
-        "With Kairos, Google said it expects to bring the first small modular reactor online by 2030, with more to come through 2035."
-      ],
-      "archiveWarning": "Archive context: This post draws on source material originally dated 2024-10-16. Relative references such as “today” or “this year” refer to the source material’s original time frame.",
-      "source": {
-        "name": "The Associated Press",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOG51MkJwVF9lR1cwUTV0YVZXWDg5cVRqU1Bud1dJVlBXcVRNMHpUZ1ZUMmdJejc3YmJ3WGs4ZmNSX3ZkbUdPN0ZXY0MtenBsMlBPUlFIVGdSRkJ6MUcxcVFEeTM4UjhMa1BlV3JXU084c1FKN2NBN1k0cFliWWdST0JxczViYnVDd0ZPc08tMHEyRl9jS015SEMtMUFqeU5PZ3FISTI2amFlZ3FiTGc?oc=5",
-        "note": "Source-issued announcement. PolicyNow has edited it for clarity and does not present its claims as independently verified analysis."
-      }
-    }
+    "verified": false,
+    "publicationDateVerified": false,
+    "newsSitemapEligible": false,
+    "status": "draft",
+    "noindex": true
   },
-  {
-    "id": 72,
-    "slug": "mechanical-sails-batteries-shippers-forming-green-corridors-to-fast-track-cleaner-technologies",
-    "category": "featured-pr",
-    "categoryLabel": "Partner & Press Releases",
-    "title": "Mechanical sails? Batteries? Shippers forming ‘green corridors’ to fast-track cleaner technologies",
-    "description": "If plans succeed, this corridor will become a showcase for slashing planet-warming carbon emissions from the shipping industry, which produces nearly 3% of the world’s total.",
-    "heroImage": "/image/article-illustrations/article-072.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-06",
-    "dateDisplay": "February 6, 2026",
-    "author": "Lisa G. Hart",
-    "content": [
+  "dateAudit": {
+    "status": "pending_editorial_review",
+    "verifiedContentDate": "2026-12-21",
+    "recommendNoindex": true,
+    "eligibleForNewsSitemap": false
+  }
+},
+ {
+  "id": 72,
+  "slug": "lg-google-expand-automotive-software-ai-partnership",
+  "category": "featured-pr",
+  "categoryLabel": "Partner & Press Releases",
+  "title": "LG Expands Google Partnership to Advance Automotive Software and In-Vehicle AI",
+  "description": "LG Electronics expands its collaboration with Google to integrate advanced software and artificial intelligence capabilities into automotive platforms ahead of CES 2027.",
+  "heroImage": "/image/lg-google-automotive-software-partnership.jpg",
+  "heroCaption": "File image of an LG-powered automotive infotainment system.",
+  "date": "2026-12-22",
+  "dateDisplay": "December 22, 2026",
+  "author": "Maxine T. Warne",
+  "seoTitle": "LG Expands Google Automotive Software Partnership",
+  "seoDescription": "LG Electronics expands its Google partnership to develop automotive software and Gemini AI capabilities ahead of CES 2027.",
+  "content": [
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "LG Electronics announced on December 22, 2026, that it is expanding its strategic relationship with Google to develop advanced software capabilities for the automotive industry.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Expanding Automotive Software Integration",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The collaboration brings Google's automotive software technologies together with LG's vehicle systems and integration expertise. Development activities include Android Automotive OS and software services designed for increasingly connected vehicles.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Artificial Intelligence and Digital Features",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The companies are currently testing functions involving three-dimensional graphics and Google's Gemini application. These activities focus on assessing compatibility and performance within automotive environments rather than confirming immediate commercial availability.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Technology Presentation at CES 2027",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "LG intends to demonstrate the technologies developed through the collaboration to automotive manufacturers during CES 2027 in Las Vegas. The presentation will help the company explore potential commercial applications and future manufacturing partnerships.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Implications for the Automotive Industry",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The announcement reflects a broader transformation in vehicle manufacturing as software increasingly influences product design, consumer experiences and long-term service capabilities. Partnerships between technology providers and automotive suppliers are becoming important to the development of connected transportation systems.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Future commercial adoption will depend on successful testing, manufacturer requirements, system compatibility and compliance with applicable automotive safety and data protection standards.",
+          "bold": false
+        }
+      ]
+    }
+  ],
+  "editorial": {
+    "type": "Press release",
+    "originalPublished": "2026-12-22",
+    "originalPublishedDisplay": "December 22, 2026",
+    "readTimeMinutes": 2,
+    "keyPoints": [
+      "LG Electronics expands its automotive software collaboration with Google.",
+      "Development and testing include 3D rendering and Gemini functionality.",
+      "LG plans to present the resulting technologies to automakers at CES 2027."
+    ],
+    "source": {
+      "name": "LG Electronics Global Newsroom",
+      "url": "https://www.lg.com/global/newsroom/news/vehicle-solutions/lg-electronics-expands-automotive-software-collaboration-with-google/",
+      "note": "Independently written summary of an official corporate announcement. This article does not constitute firsthand reporting."
+    },
+    "supportingSources": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "If plans succeed, this corridor will become a showcase for slashing planet-warming carbon emissions from the shipping industry, which produces nearly 3% of the world’s total. That’s less than from cars, trucks, rail or aviation but still a lot — and it’s rising.",
-            "bold": false
-          }
-        ]
+        "name": "PR Newswire",
+        "url": "https://www.prnewswire.co.uk/news-releases/lg-electronics-expands-automotive-software-collaboration-with-google-302972556.html"
       },
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The International Maritime Organization, which regulates commercial shipping, wants to halve its greenhouse gas releases by midcentury and may seek deeper cuts this year. “Shipping must embrace decarbonization,” IMO Secretary-General Kitack Lim said in February.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Meeting agency targets will require significant vessel and infrastructure changes. That’s inspiring plans for “green shipping corridors” along major routes where new technologies and methods could be fast-tracked and scaled up.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "More than 20 of these partnerships have been proposed. They’re largely on paper now but are expected to take shape in coming years. The goal: uniting marine fuel producers, vessel owners and operators, cargo owners and ports in a common effort.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "FRONT-RUNNERS",
-            "bold": true
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Los Angeles and Shanghai formed their partnership last year.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“The vision is that a container will leave a factory on a zero-emissions truck (in China),” said Gene Seroka, executive director of the Port of Los Angeles.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“It will arrive at the port of Shanghai, be loaded onto a ship by a zero-emissions cargo handling equipment unit, and move across the Pacific Ocean on a vessel that emits zero carbon. Once it gets to Los Angeles, the reverse happens,” with carbon-free handling and distribution.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Los Angeles entered a second agreement in April with nearby Long Beach and Singapore. Others in the works include the Great Lakes-St. Lawrence River; a Chilean network; and numerous corridors in Asia, North America and Europe.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "C40 Cities, a global climate action coalition of mayors, advocates green corridors as “tools that can turn ambition into action, bringing together the entire shipping value chain,” said Alisa Kreynes, a deputy director.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "But Kreynes sounded a note of caution: “I can’t help but wonder how much of it is PR and how much of it is actually going to become practice. It’s going to require a cultural shift in thinking about how we get things from point A to point B.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "New approaches developed in green corridors could bring fast results, said John Bradshaw, technical director for environment and safety with the World Shipping Council. “I’m very confident that the industry will deliver zero emissions by 2050.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "PRESSURE BUILDS",
-            "bold": true
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "From tea to tennis shoes, stuff in your pantry and closets likely spent time on a ship.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Roughly 90% of traded goods move on water, some in behemoths longer than four football fields, each holding thousands of containers with consumer products. About 58,000 commercial ships ply the seas.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Their emissions are less noticeable than onshore haulers such as trucks, although noxious fumes from ships draw complaints in port communities.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Maritime trade volumes are expected to triple by 2050, according to the Organization for Economic Cooperation and Development. Studies predict the industry’s share of greenhouse gas emissions could reach 15%.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Yet the 2015 Paris climate accord exempts maritime shipping, partly because vessels do business worldwide, while the agreement covers nation-by-nation goals.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“No one wants to take responsibility,” said Allyson Browne of Pacific Environment, an advocacy group. “A ship may be flagged in China, but who takes ownership of emissions from that ship when it’s transporting goods to the U.S.?”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The IMO responded to mounting pressure with a 2018 plan for a 50% emissions reduction by midcentury from 2008 levels. An update scheduled for July may set more ambitious targets favored by the U.S., Europe and small island nations. Opponents include Brazil, China and India.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The Biden administration wants a zero-emission goal, a State Department official told The Associated Press.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "But fewer than half of large shipping companies have pledged to meet international carbon objectives. And there’s no consensus about how to accomplish them.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Proposals range from slowing vessels down to charging them for emissions, as the European Union did last year.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Global shipping is hard to decarbonize... because of the energy required to cover long distances with heavy cargoes,” said Lee Kindberg, head of environment and sustainability for Maersk North America, part of A.P. Moller-Maersk, which has more than 700 vessels. “It’s a stretch but we consider it doable.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "BUT HOW?",
-            "bold": true
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Mechanical sails. Batteries. Low- or zero-carbon liquid fuels.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "They’re among propulsion methods touted as replacements for “bunker fuel” that powers most commercial ships — thick residue from oil refining. It spews greenhouse gases and pollutants that endanger human health: sulfur dioxide, nitrogen oxide, soot.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Finding alternatives will be a priority for green shipping corridors.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "For now, liquid natural gas is the runaway choice. Worldwide, it’s used by 923 of 1,349 commercial vessels not powered by conventional fuels, according to a study last year by DNV, a Norway-based maritime accreditation society. Vessels with batteries or hybrid systems placed a distant second.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Many environmentalists oppose LNG because it emits methane, another potent greenhouse gas. Defenders say it’s the quickest and most cost-effective bunker fuel substitute.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Of 1,046 alternative-energy ships on order, 534 are powered by LNG while 417 are battery-hybrids, DNV reported. Thirty-five others will use methanol, which analysts consider an up-and-coming cleaner alternative.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Moller-Maersk plans to launch 12 cargo vessels next year that will use “green methanol” produced with renewable sources such as plant waste. A biodiesel from used cooking oil fuels some of its ships.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The company is collaborating on research that may lead to ammonia- or hydrogen-powered vessels by the mid-2030s.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“This is the first step toward the turnover of our fleet into something much more climate-friendly,” Kindberg said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Norsepower offers a new twist on an ancient technology: wind.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The Finnish company has developed “rotor sails” — composite cylinders about 33 yards (30 meters) tall that are fitted on ship decks and spin in the breeze. Air pressure differences on opposite sides of the whirring devices help push a vessel forward.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "An independent analysis found rotor sails installed on a Maersk oil tanker in 2018 produced an 8.2% fuel savings in a year. Norsepower CEO Tuomas Riski said others have saved 5% to 25%, depending on wind conditions, ship type and other factors.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Thirteen ships are using the devices or have them on order, Riski said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Mechanical sails have an essential role in the decarbonization of shipping,” he said. “They can’t do it alone, but they can make a great contribution.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Fleetzero contends electric ships are best suited to wean the industry off carbon. The company was founded two years ago in Alabama to build cargo vessels with rechargeable battery packs.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "CEO Steven Henderson says it envisions fleets of smaller, nimbler ships than huge container vessels. They would call at ports that have freshly charged batteries to swap for ones running low. Fleetzero’s prototype ship is slated to begin delivering cargo later this year.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "WHO GOES FIRST?",
-            "bold": true
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Before building or buying low-emission vessels, companies want assurances clean fuels will be available and affordable.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Companies producing the fuels, meanwhile, want enough ships using them to guarantee strong markets.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "And both need port infrastructure that accommodates new-generation ships, such as electrical hookups and clean fuel dispensing mechanisms.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "But ports await demand to justify such expensive upgrades. Switching onshore cargo handling equipment and trucks to zero-emission models will cost the Los Angeles port $20 billion, officials say.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Once you put a (green) corridor on the map,” said Jason Anderson, senior program director for the nonprofit ClimateWorks Foundation, “at least they’re heading in the same direction.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Success will require government regulation and corridor funding, along with support from shipping industry customers, said Jing Sun, a University of Michigan marine engineering professor.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Shipping is the most cost-effective way of moving things around,” Sun said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "An organization called Cargo Owners for Zero Emission Vessels pledges to use only zero-emission shipping companies by 2040. Among 19 signatories are Amazon, Michelin and Target.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“When big corporate buyers come together and say we need this to happen, the rest of the chain has confidence to make needed investments,” said Ingrid Irigoyen, an assistant director of the nonprofit Aspen Institute, which helped assemble the group.",
-            "bold": false
-          }
-        ]
+        "name": "ChannelLife",
+        "url": "https://channellife.com.au/story/lg-expands-google-tie-up-for-car-software-features"
       }
     ],
-    "editorial": {
-      "type": "Press release",
-      "reviewed": "2026-12-10",
-      "originalPublished": "2023-05-26",
-      "readTimeMinutes": 7,
-      "keyPoints": [
-        "Maritime trade volumes are expected to triple by 2050, according to the Organization for Economic Cooperation and Development.",
-        "More than 20 of these partnerships have been proposed.",
-        "Switching onshore cargo handling equipment and trucks to zero-emission models will cost the Los Angeles port $20 billion, officials say."
-      ],
-      "archiveWarning": "Archive context: This post draws on source material originally dated 2023-05-26. Relative references such as “today” or “this year” refer to the source material’s original time frame.",
-      "source": {
-        "name": "seattletimes.com",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYU12dDNxOUhYY2V6SV9RUWtCaUJvckk4emcyN2xOQjJvaWZLQ3NuVkYzQ1dpN2doTm5UV291VnozUE84SXQtaHFUVE9FYUZmX2pyc1ZuR2FOd2VXemdsRE9SRlEzQ29IMHB4T2pGU2gtN2IyQlFtcHFtWDcwQy1xQ090Vks5TWstNWVYM2VLbWt4UmFHRVp2LURYYW5EN1dJZUxIaTZfTEJ0VkxvYXdrWmJhOGtEY1JqbTFvZExlX043RWZYOVJCOHRsNUlWZw?oc=5",
-        "note": "Source-issued announcement. PolicyNow has edited it for clarity and does not present its claims as independently verified analysis."
-      }
-    }
+    "verified": false,
+    "publicationDateVerified": false,
+    "newsSitemapEligible": false,
+    "status": "draft",
+    "noindex": true
   },
+  "dateAudit": {
+    "status": "pending_editorial_review",
+    "verifiedContentDate": "2026-12-22",
+    "recommendNoindex": true,
+    "eligibleForNewsSitemap": false
+  }
+},
   {
     "id": 73,
     "slug": "tentree-pledges-to-plant-one-billion-trees-by-2030-in-support-of-1t-org",
