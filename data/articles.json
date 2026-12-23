@@ -13325,146 +13325,146 @@
       }
     }
   },
-  {
-    "id": 70,
-    "slug": "microsoft-carbon-negative-by-2030-even-for-supply-chain",
-    "category": "featured-pr",
-    "categoryLabel": "Partner & Press Releases",
-    "title": "Microsoft: carbon-negative by 2030 even for supply chain",
-    "description": "CEO Satya Nadella said Thursday that the commitment will happen “not just across our direct emissions, but across our supply chain, too.”",
-    "heroImage": "/image/article-illustrations/article-070.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-06",
-    "dateDisplay": "February 6, 2026",
-    "author": "Lisa G. Hart",
-    "content": [
+{
+  "id": 70,
+  "slug": "shell-sells-silicon-ranch-stake-to-apollo-for-1-46-billion",
+  "category": "featured-pr",
+  "categoryLabel": "Partner & Press Releases",
+  "title": "Shell Agrees to Sell Silicon Ranch Stake to Apollo for $1.46 Billion",
+  "description": "Shell has agreed to sell its minority stake in US renewable energy developer Silicon Ranch to Apollo-managed funds in a $1.46 billion transaction.",
+  "heroImage": "/image/shell-silicon-ranch-apollo.jpg",
+  "heroCaption": "File photograph of a Shell fuel station in California. Photo: TaurusEmerald / Wikimedia Commons / CC BY-SA 4.0.",
+  "date": "2026-12-23",
+  "dateDisplay": "December 23, 2026",
+  "author": "Maxine T. Warne",
+  "seoTitle": "Shell to Sell Silicon Ranch Stake for $1.46 Billion",
+  "seoDescription": "Shell agrees to sell its Silicon Ranch stake to Apollo-managed funds for $1.46 billion, with completion expected in the first half of 2027.",
+  "content": [
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Shell announced on December 22 that it had reached an agreement to sell its entire minority shareholding in Silicon Ranch Corporation to investment funds managed by Apollo. The proposed transaction is valued at $1.46 billion.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The energy company has held an interest in Silicon Ranch since 2018. Shell expects the sale to deliver approximately $1.28 billion in net value after anticipated closing adjustments.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Apollo Expands Renewable Energy Portfolio",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Silicon Ranch, headquartered in Nashville, Tennessee, develops and operates large-scale solar and battery storage facilities. Apollo says its funds are expected to become the company's largest shareholder after the transaction closes.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "According to Apollo, Silicon Ranch has more than 200 projects across the United States and Canada, representing over 8.5 gigawatts of operating, contracted or developing capacity.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Shell Adjusts Its Energy Investment Strategy",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Shell described the proposed divestment as part of its strategy to direct capital toward businesses where it believes it can compete more effectively. Its electricity business continues to emphasize trading, flexible generation and services for energy customers.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Transaction Expected to Close in 2027",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Both companies anticipate completing the deal during the first half of 2027, provided regulatory requirements and other closing conditions are satisfied.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The agreement illustrates the changing ownership landscape in renewable energy infrastructure. It also distinguishes corporate investment decisions from the continued development and operation of electricity generation projects.",
+          "bold": false
+        }
+      ]
+    }
+  ],
+  "editorial": {
+    "type": "Press release",
+    "originalPublished": "2026-12-22",
+    "originalPublishedDisplay": "December 22, 2026",
+    "readTimeMinutes": 2,
+    "keyPoints": [
+      "Shell has agreed to sell its minority stake in Silicon Ranch for $1.46 billion.",
+      "Apollo-managed funds are expected to become the renewable energy developer's largest shareholder.",
+      "The transaction remains subject to regulatory approval and is expected to close in the first half of 2027."
+    ],
+    "source": {
+      "name": "Shell Global",
+      "url": "https://www.shell.com/news-and-insights/newsroom/news-and-media-releases/2026/shell-signs-agreement-to-sell-shareholding-in-solar-developer-silicon-ranch-corporation.html",
+      "note": "Original summary based on official corporate announcements from Shell and Apollo. This is not firsthand reporting."
+    },
+    "supportingSources": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "CEO Satya Nadella said Thursday that the commitment will happen “not just across our direct emissions, but across our supply chain, too.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "It’s a major step up from Microsoft’s previous green pledges. The tech company had previously said its data centers would be 60% powered by renewable electricity by the end of last year, but environmental groups have said it has fallen short of such rivals as Google and Apple by relying too much on purchasing renewable energy credits to make up for its carbon emissions.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Microsoft has really been in the middle of the pack,” said Elizabeth Jardim, senior corporate campaigner for Greenpeace USA. “Not an ‘A’ student but clearly not doing nothing.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Jardim said that Thursday’s announcement shows a “more serious and holistic” approach and that Microsoft “understands climate science and the shrinking window for action.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Microsoft had previously set an interim goal of 70% renewable energy by 2023. It now says it will hit 100% renewable for all of its data centers and buildings by 2025 — and will no longer depend on credit-buying to meet its goals. Google and Apple have already said they reached the 100% milestone. Amazon said it would run on 100% renewable energy by 2030.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Microsoft’s announcement was timed ahead of next week’s gathering of elites at the World Economic Forum in the Swiss resort of Davos. Catastrophic trends like global warming and the extinction of animal species will be a focus of the conference.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Microsoft is responsible for about 16 million metric tons of emissions per year, said Brad Smith, the company’s president and chief legal officer. That estimate includes not just Microsoft’s global network of energy-chugging data centers, but emissions from making electronics components for its devices and from everyone who plugs in its Xbox gaming consoles at home.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“When it comes to carbon, neutrality is not enough,” Smith said. “We have to get ourselves to net zero.” That means removing from the atmosphere all the carbon one emits, he said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The pledge to include supply chain emissions follows a similar move by Apple. Microsoft says it will set new procedures next year to push its suppliers to reduce their environmental footprint, in the same way it has required some of them to offer their workers paid time off and parental leave. It’s also expanding the scope of a fee it has had since 2012 charging its own business units for each ton of carbon they emit.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Microsoft says that after reaching its 2030 goal, it will, by 2050, remove from the environment all of its historical emissions since the company was founded in 1975.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "But Jardim said Microsoft is undermining its climate goals by taking the lead among tech firms in partnering with oil and gas companies, providing cloud computing and artificial intelligence that can speed up the extraction of fossil fuels.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Microsoft also said Thursday it is starting a $1 billion fund for developing carbon reduction and removal technology.",
-            "bold": false
-          }
-        ]
+        "name": "Apollo Global Management",
+        "url": "https://ir.apollo.com/news-events/press-releases/detail/665/apollo-funds-to-acquire-strategic-minority-interest-in"
       }
     ],
-    "editorial": {
-      "type": "Press release",
-      "reviewed": "2026-12-10",
-      "originalPublished": "2020-01-16",
-      "readTimeMinutes": 3,
-      "keyPoints": [
-        "The tech company had previously said its data centers would be 60% powered by renewable electricity by the end of last year, but environmental groups have said it has fallen short of such rivals as Google and Apple by relying too much on purchasing renewable energy credits to make up for its carbon emissions.",
-        "Amazon said it would run on 100% renewable energy by 2030.",
-        "Google and Apple have already said they reached the 100% milestone."
-      ],
-      "archiveWarning": "Archive context: This post draws on source material originally dated 2020-01-16. Relative references such as “today” or “this year” refer to the source material’s original time frame.",
-      "source": {
-        "name": "NonStop Local KHQ",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOUFBTTJfZVpiaXZOVFFhR1NTS01NTUNXaW1wT0RoWDNXbl92SG0xTktrcGJqSWMwTE4yVlpQblh5RXFtMFNoNlFBVzd5eGdqS2JIdkpiTjgxc090eXFuZmdBUkQ3T01yYmg4LVcyVXhHNkREX2swVUxNdmtqRnRXSjdVb1lmb0hvYW1vOFAxZW5OS3U5aDIxU1JyYldDZDZSbnRuZXhlSS1sTE56TWVRZllpZ3ZQV0FZR0VTNXBMMkVIbDE4X1ZDdGlB?oc=5",
-        "note": "Source-issued announcement. PolicyNow has edited it for clarity and does not present its claims as independently verified analysis."
-      }
-    }
+    "verified": false,
+    "publicationDateVerified": false,
+    "newsSitemapEligible": false,
+    "status": "draft",
+    "noindex": true
   },
+  "dateAudit": {
+    "status": "pending_editorial_review",
+    "verifiedContentDate": "2026-12-22",
+    "recommendNoindex": true,
+    "eligibleForNewsSitemap": false
+  }
+},
 {
   "id": 71,
   "slug": "amazon-vistra-x-energy-pennsylvania-nuclear-project",
@@ -13905,306 +13905,137 @@
     "eligibleForNewsSitemap": false
   }
 },
-  {
-    "id": 74,
-    "slug": "general-mills-to-reduce-absolute-greenhouse-gas-emissions-by-30-percent-across-its-full-value-chain-over-next-decade",
-    "category": "featured-pr",
-    "categoryLabel": "Partner & Press Releases",
-    "title": "General Mills to Reduce Absolute Greenhouse Gas Emissions by 30% Across its Full Value Chain Over Next Decade",
-    "description": "General Mills announced a pledge to reduce absolute greenhouse gas emissions by 30 percent across its full value chain – from farm to fork to landfill – over the next 10 years.",
-    "heroImage": "/image/article-illustrations/article-074.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-06",
-    "dateDisplay": "February 6, 2026",
-    "author": "Lisa G. Hart",
-    "content": [
+{
+  "id": 74,
+  "slug": "renew-achieves-top-global-electric-utility-sustainability-rating",
+  "category": "featured-pr",
+  "categoryLabel": "Partner & Press Releases",
+  "title": "ReNew Announces Top Global Sustainability Rating Among Electric Utilities",
+  "description": "ReNew reports a score of 91 out of 100 in S&P Global's 2026 Corporate Sustainability Assessment, reflecting progress across its ESG priorities.",
+  "heroImage": "/image/renew-global-sustainability-rating.jpg",
+  "heroCaption": "Illustrative file photograph of solar panels in India. Photo: Manjunatha G, WELL Labs / Wikimedia Commons / CC BY-SA 4.0.",
+  "date": "2026-12-23",
+  "dateDisplay": "December 23, 2026",
+  "author": "Lisa G. Hart",
+  "seoTitle": "ReNew Announces Top Global Sustainability Rating",
+  "seoDescription": "ReNew reports a sustainability assessment score of 91 out of 100, placing it at the top of assessed electric utilities globally.",
+  "content": [
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Indian renewable energy company ReNew Energy Global announced on December 22 that it had received a score of 91 out of 100 in S&P Global's 2026 Corporate Sustainability Assessment.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "According to ReNew, the result placed the company ahead of other electric utilities assessed to date and surpassed the sector average of 42.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Progress Across Sustainability Priorities",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The company reported that its assessment score increased from 41 in fiscal 2022 to 91 in fiscal 2026, including a seven-point improvement over the previous year.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "ReNew attributed its progress to improvements in water management, biodiversity protection, employee welfare, supply-chain oversight and corporate governance.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "What the Assessment Measures",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "S&P Global's assessment evaluates companies against sustainability criteria relevant to their respective industries, including environmental, social and governance practices.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Implications for the Renewable Energy Industry",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The announcement highlights the importance of corporate accountability alongside renewable energy expansion. However, a sustainability rating should not be treated as a substitute for independently verified emissions reductions or environmental outcomes.",
+          "bold": false
+        }
+      ]
+    }
+  ],
+  "editorial": {
+    "type": "Press release",
+    "originalPublished": "2026-12-22",
+    "originalPublishedDisplay": "December 22, 2026",
+    "readTimeMinutes": 2,
+    "keyPoints": [
+      "ReNew reports receiving a sustainability assessment score of 91 out of 100.",
+      "The company's reported score increased by 50 points between fiscal 2022 and fiscal 2026.",
+      "The announcement highlights environmental management, social responsibility and governance improvements."
+    ],
+    "source": {
+      "name": "ReNew Energy Global",
+      "url": "https://www.renew.com/public/index.php/press-release/renew-ranks-as-the-world-s-highest-scoring-electric-utility-in-s-p-global-s-corporate-sustainability-assessment-2026",
+      "note": "Original summary of an official corporate announcement. The ranking is attributed to ReNew and has not been independently confirmed by PolicyNow."
+    },
+    "supportingSources": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "General Mills announced a pledge to reduce absolute greenhouse gas emissions by 30 percent across its full value chain – from farm to fork to landfill – over the next 10 years. The company also committed to a long-term goal to achieve net zero emission levels by 2050. The absolute greenhouse gas commitment was calculated using methodologies approved by the Science Based Target Initiative (SBTi) that model a level of emission reductions that science suggests is necessary to sustain the health of the planet. General Mills was the first company to publish a goal approved by the SBTi in 2015.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“We’re proud to be making this ambitious goal which will take strong leadership and collaboration to drive holistic change,” said Jeff Harmening, chairman and CEO of General Mills. “From farmers and suppliers, to where we make our food, to packaging producers and shippers, to retailers, and finally how we get it to our consumers’ tables, each step in our value chain has a critical role to play — that’s how we’ll tackle this to ensure we are doing more and taking bolder actions.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Each step in the company’s value chain has unique challenges and opportunities. General Mills has four key ambitions guiding its work to accelerate planetary health, healthy living ecosystems, and thriving farmers and communities over the next 10 years, including:",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "→",
-            "bold": true
-          },
-          {
-            "text": "Reduce GHG emissions across the full value chain by 30% by 2030 and net zero emissions by 2050 in alignment with the new SBTi 1.5°C guidance;",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "→",
-            "bold": true
-          },
-          {
-            "text": "Advance regenerative agriculture across the company’s sourcing footprint on 1 million acres by 2030 and activating programs across the ingredient categories with the largest GHG footprint;",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "→",
-            "bold": true
-          },
-          {
-            "text": "Reduce food loss and waste by 50% in the company’s operations; and",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "→",
-            "bold": true
-          },
-          {
-            "text": "Advance respect for human rights in the company’s value chain in accordance with the United Nations Guiding Principles on Business and Human Rights.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "These ambitions all contain bold 2030 targets, existing commitments and strategic partnerships to enable the company to prioritize and create work streams, develop governance policy, and solidify a data governance strategy, systems and processes to track and report progress publicly.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Realigning our commitment to a more aggressive target is consistent with how we have approached our business for over 150 years and lived one of our core values – to do the right thing all the time,” said Mary Jane Melendez, chief sustainability and social impact officer at General Mills. “While our greatest impact is outside our four walls – in agriculture, ingredients and packaging - we know we have a role to play in helping to restore planetary health.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Agriculture is the starting point",
-            "bold": true
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Up to one-third of greenhouse gases stem from the food system and an estimated 80% of which comes from agriculture. General Mills works with farmers and suppliers to address key growing dimensions including GHG emission reduction, water management, and soil health in an effort to establish more climate resilient farms.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "In 2019, General Mills made a commitment to advance regenerative agriculture on 1 million acres of farmland by 2030. The company defines regenerative agriculture as holistic, principles-based farming and ranching that seeks to strengthen ecosystems and community resilience. When implemented together, practices like cover crops, reduced tillage, diverse crops, biodiversity and integrating livestock have the ability to build soil health. Healthy soil can hold more water, increase resilience to floods and droughts, supply more nutrients to plants and purify water. To date, more than 250,000 acres are collectively managed across three pilot programs.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "In 2013, General Mills made a commitment to sustainably source 100% of its 10 priority ingredients by the end of 2020. In fiscal 2019, the company sustainably sourced 91% of its top 10 ingredients, which represent about 50% of the company’s total raw material purchases and have a significant impact on its total environmental footprint. As part of this commitment, the company works closely with suppliers and farmers to strengthen sustainable farming practices.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Accountability within our operations",
-            "bold": true
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The company’s focus on reducing greenhouse gas emissions formally began within its direct operations in 2005. Between 2005 and 2015, General Mills reduced its manufacturing GHG emission rate by 23% and its absolute emissions by 11% while net sales rose 57%. The company accomplished this by using energy more efficiently across its owned facilities and by converting to less greenhouse gas-intensive forms of energy. Key projects include consolidation of operations, improvements to common systems like compressed air, lighting and steam/hot water, and application of renewable energy certificates (RECS) from its wind power agreements.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Food waste within the company’s owned operations also contribute to the overall footprint. General Mills is committed to reduce food loss and waste by 50% in the company’s operations. Worldwide, at the end of 2019, 12 General Mills production facilities (24% of the global total) met its zero-waste-to-landfill criteria where nothing was sent to landfill or incineration without energy recovery.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Lower Impact Packaging",
-            "bold": true
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "General Mills continually innovates to reduce the environmental impact of packaging through better design – by decreasing materials use, switching to lower impact materials (including renewable and recyclable) and improving truckload packing efficiencies.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The company has a target to source 100% of its fiber packaging by the end of 2020 from recycled material or from virgin wood fiber regions that do not contribute to deforestation, and through 2019, had achieved 99.5%. And in early 2019, General Mills announced an ambition that 100% of its packaging be recyclable or reusable by 2030.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Leaning into Climate Action",
-            "bold": true
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "General Mills recently signed on to the Business Ambition for 1.5°C, a global movement of leading companies aligning their business with the most ambitious of the Paris Agreement, to limit global temperature rise to 1.5°C above pre-industrial levels and reach net-zero by 2050 for the best chance of avoiding the worst impacts of climate change. As of September 15, more than 282 visionary corporate leaders have signed the commitment to take action.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“The science is clear: in order to limit the catastrophic impacts of climate change, we must ensure warming does not exceed 1.5°C,” said Paul Simpson, CEO of CDP, one of the SBTi partners. “The ambition is high but it’s achievable — and science-based targets give companies a roadmap for getting there. Corporations worldwide have an unprecedented opportunity to be at the very forefront of the transition to a net-zero economy — and there is no time to lose.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "In each of the following years, 2017, 2018 and 2019, General Mills was recognized as a global leader in corporate sustainability by environmental impact non-profit CDP, achieving a place on the “A List” for climate change. The company’s transparent actions to cut emissions, assess and mitigate climate risks and contribute to the low-carbon economy were based on the data it submitted through CDP’s annual climate change questionnaires.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“While our success depends on our actions, we cannot get there on our own,” added Melendez. “We believe every company, government and individual has a role to play.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Business Ambition for 1.5°C is a campaign led by the Science Based Targets initiative in partnership with the UN Global Compact and the We Mean Business coalition.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "For more information on General Mills commitments, progress and work underway, visit the company’s 2020 Global Responsibility Report.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "About General Mills",
-            "bold": true
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "General Mills is a leading global food company whose purpose is to make food the world loves. Its brands include Cheerios, Annie’s, Yoplait, Nature Valley, Häagen-Dazs, Betty Crocker, Pillsbury, Old El Paso, Wanchai Ferry, Yoki, BLUE and more. Headquartered in Minneapolis, Minnesota, USA, General Mills generated fiscal 2020 net sales of U.S. $17.6 billion. In addition, General Mills’ share of non-consolidated joint venture net sales totaled U.S. $1.0 billion.",
-            "bold": false
-          }
-        ]
+        "name": "S&P Global",
+        "url": "https://www.spglobal.com/sustainable1/en/scores/results?cid=6520282"
       }
     ],
-    "editorial": {
-      "type": "Press release",
-      "reviewed": "2026-12-10",
-      "originalPublished": null,
-      "readTimeMinutes": 6,
-      "keyPoints": [
-        "The company also committed to a long-term goal to achieve net zero emission levels by 2050.",
-        "General Mills was the first company to publish a goal approved by the SBTi in 2015.",
-        "General Mills has four key ambitions guiding its work to accelerate planetary health, healthy living ecosystems, and thriving farmers and communities over the next 10 years, including:."
-      ],
-      "archiveWarning": null,
-      "source": {
-        "name": "Issuer announcement",
-        "url": null,
-        "note": "Source-issued announcement. PolicyNow has edited it for clarity and does not present its claims as independently verified analysis."
-      }
-    }
+    "verified": false,
+    "publicationDateVerified": false,
+    "newsSitemapEligible": false,
+    "status": "draft",
+    "noindex": true
   },
+  "dateAudit": {
+    "status": "pending_editorial_review",
+    "verifiedContentDate": "2026-12-22",
+    "recommendNoindex": true,
+    "eligibleForNewsSitemap": false
+  }
+},
   {
     "id": 75,
     "slug": "ibm-commits-to-net-zero-greenhouse-gas-emissions-by-2030",
@@ -14705,127 +14536,136 @@
     }
   },
   {
-    "id": 79,
-    "slug": "eu-imposes-new-tariffs-on-23-billion-in-us-goods-in-retaliation-for-trumps-steel-aluminum-tariffs",
-    "category": "global-affairs",
-    "categoryLabel": "Global Affairs",
-    "title": "EU imposes new tariffs on $23 billion in U.S. goods in retaliation for Trump’s steel, aluminum tariffs",
-    "description": "The European Union approved retaliatory tariffs on $23 billion of U.S. goods, with phased implementation beginning in April.",
-    "heroImage": "/image/article-illustrations/article-079.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-06",
-    "dateDisplay": "February 6, 2026",
-    "author": "Joel J. Zarate",
-    "content": [
+  "id": 123,
+  "slug": "hcltech-launches-amd-ai-factory-hub",
+  "category": "featured-pr",
+  "categoryLabel": "Partner & Press Releases",
+  "title": "HCLTech Launches AMD AI Factory Hub to Accelerate Enterprise AI Adoption",
+  "description": "HCLTech launches an AMD AI Factory Hub in Chennai to help businesses evaluate artificial intelligence infrastructure and transition from experimentation to commercial deployment.",
+  "heroImage": "/image/hcltech-amd-ai-factory-hub.jpg",
+  "heroCaption": "File photograph of the AMD headquarters building in Santa Clara, California, taken in 2020. Photo: Coolcaesar / Wikimedia Commons / CC BY-SA 4.0.",
+  "date": "2026-12-23",
+  "dateDisplay": "December 23, 2026",
+  "author": "Joel J. Zarate",
+  "seoTitle": "HCLTech Launches AMD AI Factory Hub",
+  "seoDescription": "HCLTech opens an AMD AI Factory Hub in Chennai to support enterprise AI testing, infrastructure development and commercial deployment.",
+  "content": [
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Global technology services provider HCLTech announced on December 22 the opening of an AMD AI Factory Hub in Chennai, India. The initiative aims to help businesses assess artificial intelligence infrastructure before introducing it into their operations.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Combining AI Engineering and Computing Technology",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The collaboration integrates HCLTech's engineering services with computing products developed by American semiconductor company AMD, including Instinct graphics processors, EPYC server processors and Ryzen AI technology.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "AMD's ROCm software platform will also support businesses in assessing different configurations for their artificial intelligence applications.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Supporting Local AI Processing",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "HCLTech says the facility will demonstrate personal computers capable of processing AI applications directly on the device. This approach could reduce dependence on remote computing infrastructure and offer businesses additional options for managing sensitive information.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Enterprise Deployment and Data Governance",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The initiative highlights the need to evaluate privacy, cost, security and computing requirements before adopting artificial intelligence at scale. Local processing may address some of these concerns, although its suitability depends on each organization's technical and regulatory obligations.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The announcement did not provide independently measured performance results or disclose the financial value of the initiative.",
+          "bold": false
+        }
+      ]
+    }
+  ],
+  "editorial": {
+    "type": "Press release",
+    "originalPublished": "2026-12-22",
+    "originalPublishedDisplay": "December 22, 2026",
+    "readTimeMinutes": 2,
+    "keyPoints": [
+      "HCLTech has opened an AMD AI Factory Hub in Chennai.",
+      "The facility combines enterprise AI engineering with AMD computing technology.",
+      "Businesses will be able to explore deployment options, including local AI processing."
+    ],
+    "source": {
+      "name": "HCLTech",
+      "url": "https://www.hcltech.com/press-releases/hcltech-launches-amd-ai-factory-hub",
+      "note": "Original summary of an official HCLTech announcement, supplemented with policy and technology context. This is not firsthand reporting."
+    },
+    "supportingSources": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The tariffs will go into effect in stages, with some on April 15 and others on May 15 and Dec. 1. The EU executive commission didn’t immediately provide a list of the goods.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Members of the 27-country bloc repeated their preference for a negotiated deal to settle trade issues.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“The EU considers U.S. tariffs unjustified and damaging, causing economic harm to both sides, as well as the global economy,” the EU’s executive commission said in a statement. “The EU has stated its clear preference to find negotiated outcomes with the U.S., which would be balanced and mutually beneficial.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The targeted goods are a tiny fraction of the 1.6 trillion euros ($1.8 trillion) in U.S.-EU annual trade, which sees some 4.4 billion euros in goods and services cross the Atlantic each day in what the European Commission calls “the most important commercial relationship in the world.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The head of the EU’s executive commission, Ursula von der Leyen, has offered Trump a zero-for-zero tariffs deal on industrial goods including cars. But Trump has said that’s not enough to satisfy U.S. concerns.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Trump’s expanded steel and aluminum tariffs came into effect in March.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The EU has targeted smaller lists of goods in hopes of exerting political pressure and avoiding economic damage from a wider escalation of tit-for-tat tariffs.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The EU is also working on a response to Trump’s blanket 20% tariff on all European goods, imposed as part of his sweeping “reciprocal” tariffs imposed on global trading partners. That could include measures aimed at U.S. tech companies and the services sector as well as trade in goods.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "France’s Economic Minister Eric Lombard said the second package “will take account not only of European imports, but also of other ways in which we can respond.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Speaking to legislators in the National Assembly in Paris, Lombard added that “the idea is that, with these extremely strong, extremely powerful measures, we can get to the negotiating table on an equal footing, so that both sides of these duties can be lowered and all our economic sectors protected.”",
-            "bold": false
-          }
-        ]
+        "name": "HCLTech Investor Relations",
+        "url": "https://www.hcltech.com/investor-relations"
       }
     ],
-    "editorial": {
-      "type": "News report",
-      "reviewed": "2026-12-10",
-      "originalPublished": null,
-      "readTimeMinutes": 2,
-      "keyPoints": [
-        "Members of the 27-country bloc repeated their preference for a negotiated deal to settle trade issues.",
-        "The targeted goods are a tiny fraction of the 1.6 trillion euros ($1.8 trillion) in U.S.-EU annual trade, which sees some 4.4 billion euros in goods and services cross the Atlantic each day in what the European Commission calls “the most important commercial relationship in the world.”",
-        "The EU is also working on a response to Trump’s blanket 20% tariff on all European goods, imposed as part of his sweeping “reciprocal” tariffs imposed on global trading partners."
-      ],
-      "archiveWarning": null,
-      "source": {
-        "name": "Source not identified",
-        "url": "https://www.policynow.org/source-methodology",
-        "note": "The primary source record for this post remains incomplete. The post is under editorial review and excluded from search indexing."
-      }
-    }
+    "verified": false,
+    "publicationDateVerified": false,
+    "newsSitemapEligible": false,
+    "status": "draft",
+    "noindex": true
   },
+  "dateAudit": {
+    "status": "pending_editorial_review",
+    "verifiedContentDate": "2026-12-22",
+    "recommendNoindex": true,
+    "eligibleForNewsSitemap": false
+  }
+},
 {
   "id": 124,
   "slug": "france-gaza-humanitarian-aid-access",
