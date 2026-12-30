@@ -1,3 +1,4 @@
+import { pageMetadata } from "../../lib/page-metadata";
 import PolicyPage from "../../components/PolicyPage";
 
 const data = {
@@ -60,3 +61,9 @@ const data = {
 export default function TermsPage() {
   return <PolicyPage data={data} />;
 }
+
+export const metadata = pageMetadata(
+  "/terms-and-conditions",
+  "Terms & Conditions",
+  "Read PolicyNow's terms of use, content permissions, reader responsibilities and limitations governing website access."
+);

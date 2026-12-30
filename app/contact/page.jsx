@@ -1,3 +1,4 @@
+import { pageMetadata } from "../../lib/page-metadata";
 const CARDS = [
   {
     icon: "✉",
@@ -65,3 +66,9 @@ export default function ContactPage() {
     </div>
   );
 }
+
+export const metadata = pageMetadata(
+  "/contact",
+  "Contact",
+  "Contact PolicyNow with editorial questions, source material, tips, corrections or press inquiries."
+);

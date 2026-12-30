@@ -1,3 +1,4 @@
+import { pageMetadata } from "../../lib/page-metadata";
 import Link from "next/link";
 import authors from "../../data/authors";
 
@@ -83,3 +84,9 @@ export default function OurTeamPage() {
     </div>
   );
 }
+
+export const metadata = pageMetadata(
+  "/our-team",
+  "Our Team",
+  "Learn about the contributors and editorial roles listed by PolicyNow."
+);

@@ -1,3 +1,4 @@
+import { pageMetadata } from "../../lib/page-metadata";
 import PolicyPage from "../../components/PolicyPage";
 
 const data = {
@@ -50,3 +51,9 @@ const data = {
 export default function PrivacyPolicyPage() {
   return <PolicyPage data={data} />;
 }
+
+export const metadata = pageMetadata(
+  "/privacy-policy",
+  "Privacy Policy",
+  "Learn how PolicyNow handles reader information, cookies, analytics, personal data protection and privacy requests."
+);
