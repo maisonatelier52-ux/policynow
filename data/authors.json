@@ -4,7 +4,7 @@
     "name": "Maxine T. Warne",
     "image": "/image/maxine-t-warne.jpg",
     "role": "Staff Writer",
-    "bio": "Maxine T. Warne is a staff writer at PolicyNow, covering national developments and emerging trends shaping public policy and governance across the United States.",
+    "bio": "Maxine T. Warne is a staff writer at PolicyNow, covering U.S. public policy, government affairs, economic developments and current affairs. Her coverage focuses on explaining policy decisions, legislative developments and their implications for businesses and communities.",
     "social": {
       "twitter": "https://x.com/warne_t87133",
       "instagram": "https://www.instagram.com/maxinetwarne/",
@@ -17,12 +17,12 @@
     "name": "Joel J. Zarate",
     "image": "/image/joel-j-zarate.jpg",
     "role": "Contributor",
-    "bio": "Joel J. Zarate is a contributor at PolicyNow, reviewing U.S. affairs, business developments, and policy debates that influence national and local communities.",
+    "bio": "Joel J. Zarate is a contributor at PolicyNow, covering business, financial markets, international affairs and public policy developments. His coverage focuses on economic trends, corporate announcements and regulatory developments.",
     "social": {
-      "twitter": "#",
-      "instagram": "#",
-      "substack": "#",
-      "medium": "#"
+      "twitter": "",
+      "instagram": "",
+      "substack": "",
+      "medium": ""
     }
   },
   {
@@ -30,12 +30,12 @@
     "name": "Lisa G. Hart",
     "image": "/image/lisa-g-hart.jpg",
     "role": "Managing Editor",
-    "bio": "Lisa G. Hart is the Managing Editor at PolicyNow, overseeing editorial strategy and the publication's commitment to accuracy, clarity, and useful analysis.",
+    "bio": "Lisa G. Hart is the Managing Editor at PolicyNow, overseeing editorial strategy and content standards. Her responsibilities focus on editorial accuracy, source transparency, clarity and the presentation of public policy and current affairs coverage.",
     "social": {
-      "twitter": "#",
-      "instagram": "#",
-      "substack": "#",
-      "medium": "#"
+      "twitter": "",
+      "instagram": "",
+      "substack": "",
+      "medium": ""
     }
   }
 ]

@@ -4,7 +4,8 @@ import articles from "../../../data/articles";
 import authors from "../../../data/authors";
 import ClientNewsArticle from "../../../components/ClientNewsArticle";
 import PillarArticle from "../../../components/PillarArticle";
-import { getPillar, getRelatedPillars, pillarArticles } from "../../../data/pillars";
+import { articleDateMetadata, contentReportingDate, formatDate, hasUnresolvedContentMismatch, isIndexable, modificationDate, newestFirst, openGraphDateMetadata, publicationDate, sourcePublicationDate } from "../../../lib/article-dates.mjs";
+import { getPillar, getRelatedPillars, pillarArticles, isPillarIndexable } from "../../../data/pillars";
 import {
   SITE_NAME,
   SITE_URL,
@@ -19,20 +20,24 @@ const SITE_LOGO = `${SITE_URL}/image/policynow-logo.png`;
 
 const absImage = (img) => (!img ? SITE_LOGO : img.startsWith("http") ? img : `${SITE_URL}${img}`);
 
-function toIso(date) {
-  if (!date) return undefined;
-  const parsed = new Date(date);
-  return Number.isNaN(parsed.getTime()) ? undefined : parsed.toISOString();
+function hasConfirmedPublicationDate(article) {
+  return article.editorial?.publicationDateVerified !== false &&
+    article.dateAudit?.publicationDateVerified !== false &&
+    (article.editorial?.publicationDateVerified === true ||
+      article.dateAudit?.publicationDateVerified === true);
 }
 
-function formatDate(date) {
-  if (!date) return null;
-  return new Intl.DateTimeFormat("en-US", {
-    month: "long",
-    day: "numeric",
-    year: "numeric",
-    timeZone: "UTC",
-  }).format(new Date(`${date}T00:00:00Z`));
+function verifiedArticleDates(article) {
+  return hasConfirmedPublicationDate(article) ? articleDateMetadata(article) : {};
+}
+
+function verifiedOpenGraphDates(article) {
+  return hasConfirmedPublicationDate(article) ? openGraphDateMetadata(article) : {};
+}
+
+// A linked source and a named editor are not necessarily an author byline.
+function hasVerifiedAuthor(article) {
+  return article.editorial?.authorVerified === true && Boolean(article.author);
 }
 
 function blockText(block) {
@@ -99,61 +104,65 @@ export async function generateMetadata({ params }) {
     return {
       title: pillar.title,
       description: pillar.metaDescription,
-      keywords: pillar.keywords.join(", "),
+      keywords: Array.isArray(pillar.keywords) ? pillar.keywords.join(", ") : pillar.keywords,
       alternates: { canonical: url },
-      openGraph: { title: pillar.title, description: pillar.metaDescription, url, siteName: SITE_NAME, images: [{ url: image, width: 1200, height: 630, alt: pillar.title }], type: "article", locale: "en_US", publishedTime: pillar.publishedAt, modifiedTime: pillar.updatedAt },
+      openGraph: { title: pillar.title, description: pillar.metaDescription, url, siteName: SITE_NAME, images: [{ url: image, width: 1200, height: 630, alt: pillar.title }], type: "article", locale: "en_US", ...verifiedOpenGraphDates(pillar) },
       twitter: { card: "summary_large_image", title: pillar.title, description: pillar.metaDescription, images: [image], site: TWITTER_HANDLE },
-      robots: { index: true, follow: true },
+      robots: { index: isPillarIndexable(pillar), follow: true, googleBot: { index: isPillarIndexable(pillar), follow: true } },
     };
   }
   const article = articles.find(
-    (item) => item.slug === slug && (item.category === category || slug === SPECIAL_SLUG),
+    (item) => item.slug === slug && item.category === category,
   );
   if (!article) return {};
 
   const url = `${SITE_URL}/${article.category}/${article.slug}`;
   const image = absImage(article.heroImage);
-  const publishedIso = toIso(article.date);
-  const modifiedIso = toIso(article.editorial?.reviewed || article.date);
   const contributorUrl = `${SITE_URL}${contributorPath(article.author, authors)}`;
   const label = categoryLabel(article.category, article.categoryLabel);
-  const sourceIdentified = article.editorial?.source?.name !== "Source not identified";
+  const indexable = isIndexable(article);
+  if (hasUnresolvedContentMismatch(article)) return {
+    title: "Article under editorial review",
+    description: "This article has been temporarily withheld while its reporting and sources are checked.",
+    alternates: { canonical: url },
+    openGraph: { title: "Article under editorial review", description: "Publication temporarily withheld.", url, siteName: SITE_NAME, type: "website" },
+    robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+  };
 
   return {
-    title: article.title,
-    description: article.description,
+    title: article.seoTitle || article.title,
+    description: article.seoDescription || article.description,
     keywords: `${label}, policy blog, current affairs, ${SITE_NAME}`,
-    authors: [{ name: article.author, url: contributorUrl }],
+    authors: hasVerifiedAuthor(article) ? [{ name: article.author, url: contributorUrl }] : [],
     creator: SITE_NAME,
     publisher: SITE_NAME,
     alternates: { canonical: url },
     openGraph: {
       title: article.title,
-      description: article.description,
+      description: article.seoDescription || article.description,
       url,
       siteName: SITE_NAME,
       images: [{ url: image, width: 1200, height: 630, alt: article.title }],
       type: "article",
       locale: "en_US",
-      publishedTime: publishedIso,
-      modifiedTime: modifiedIso,
-      authors: [article.author],
+      ...verifiedOpenGraphDates(article),
+      ...(hasVerifiedAuthor(article) ? { authors: [article.author] } : {}),
       section: label,
       tags: [label, postTypeLabel(article.editorial?.type)].filter(Boolean),
     },
     twitter: {
       card: "summary_large_image",
       title: article.title,
-      description: article.description,
+      description: article.seoDescription || article.description,
       images: [image],
       site: TWITTER_HANDLE,
       creator: TWITTER_HANDLE,
     },
     robots: {
-      index: sourceIdentified,
+      index: indexable,
       follow: true,
       googleBot: {
-        index: sourceIdentified,
+        index: indexable,
         follow: true,
         "max-video-preview": -1,
         "max-image-preview": "large",
@@ -203,18 +212,19 @@ export default async function ArticlePage({ params }) {
           { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
           { "@type": "ListItem", position: 2, name: "Pope Leo XIV & Castel Gandolfo", item: `${SITE_URL}/us/${SPECIAL_SLUG}` },
           { "@type": "ListItem", position: 3, name: pillar.title, item: url } ] },
-        { "@type": "Article", headline: pillar.title, description: pillar.metaDescription, image: [absImage(pillar.image)], datePublished: pillar.publishedAt, dateModified: pillar.updatedAt, mainEntityOfPage: url, url, keywords: pillar.keywords, isPartOf: { "@type": "WebPage", url: `${SITE_URL}/us/${SPECIAL_SLUG}` }, citation: pillar.sources.map((x) => x.url), author: { "@type": "Organization", name: "PolicyNow Editorial Team" }, publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL, logo: { "@type": "ImageObject", url: SITE_LOGO } } },
+        { "@type": "Article", headline: pillar.title, description: pillar.metaDescription, image: [absImage(pillar.image)], ...verifiedArticleDates(pillar), mainEntityOfPage: url, url, keywords: pillar.keywords, isPartOf: { "@type": "WebPage", url: `${SITE_URL}/us/${SPECIAL_SLUG}` }, citation: pillar.sources.map((x) => x.url), author: { "@type": "Organization", name: "PolicyNow Editorial Team" }, publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL, logo: { "@type": "ImageObject", url: SITE_LOGO } } },
       ],
     };
     return (
       <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        {isPillarIndexable(pillar) && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />}
+        {!isPillarIndexable(pillar) && <div className="mx-auto max-w-6xl px-6 pt-6 text-sm text-[#8f211b]">Background material under independent editorial review; excluded from search indexing.</div>}
         <PillarArticle article={pillar} related={getRelatedPillars(pillar, 3)} />
       </>
     );
   }
 
-  if (slug === SPECIAL_SLUG) {
+  if (category === "us" && slug === SPECIAL_SLUG) {
     const special = articles.find((article) => article.slug === SPECIAL_SLUG);
     if (!special) notFound();
     return <ClientNewsArticle article={special} />;
@@ -224,10 +234,18 @@ export default async function ArticlePage({ params }) {
     (item) => item.category === category && item.slug === slug && !item.special,
   );
   if (!article) notFound();
+  if (hasUnresolvedContentMismatch(article)) return (
+    <main className="mx-auto max-w-3xl px-6 py-16">
+      <h1 className="font-serif text-4xl font-bold">Article under editorial review</h1>
+      <p className="mt-5 text-lg leading-relaxed">We have temporarily withheld this article while its headline, body and sources are reconciled. It is not available for indexing.</p>
+      <Link href="/corrections-policy" className="mt-5 inline-block font-semibold underline">Corrections policy</Link>
+      <Link href="/" className="mt-5 ml-5 inline-block font-semibold underline">Return home</Link>
+    </main>
+  );
 
   const related = articles
-    .filter((item) => item.category === category && item.slug !== slug && !item.special)
-    .sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0))
+    .filter((item) => item.category === article.category && item.slug !== slug && !item.special && isIndexable(item))
+    .sort(newestFirst)
     .slice(0, 4);
 
   const shareUrl = `${SITE_URL}/${article.category}/${article.slug}`;
@@ -235,24 +253,22 @@ export default async function ArticlePage({ params }) {
   const authorImage = authorInfo?.image || "/image/policynow-logo.png";
   const editorial = article.editorial || {};
   const source = editorial.source || {};
-  const sourceDate = editorial.originalPublished || article.date;
-  const publishedIso = toIso(article.date);
-  const modifiedIso = toIso(editorial.reviewed || article.date);
+  const sourceDate = sourcePublicationDate(article);
+  const reportingDate = contentReportingDate(article);
+  const published = publicationDate(article);
+  const updated = modificationDate(article);
   const isPressRelease = editorial.type === "Press release";
   const isSyndicated = editorial.type === "Syndicated report";
-  const sourceIdentified = source.name !== "Source not identified";
+  const publicationDateConfirmed = hasConfirmedPublicationDate(article);
+  const indexable = isIndexable(article);
+  const sourceIdentified = Boolean(source.name) && source.name !== "Source not identified" && article.dateAudit?.status !== "content_source_mismatch";
   const categoryName = categoryLabel(article.category, article.categoryLabel);
   const authorPath = contributorPath(article.author, authors);
   const contentBlocks = contentWithoutRepeatedDeck(article);
 
-  const schemaAuthor =
-    editorial.type === "Feature"
-      ? { "@type": "Person", name: article.author, url: `${SITE_URL}${authorPath}` }
-      : {
-          "@type": "Organization",
-          name: source.name || "PolicyNow Editorial Team",
-          ...(source.url ? { url: source.url } : {}),
-        };
+  const schemaAuthor = hasVerifiedAuthor(article)
+    ? { "@type": "Person", name: article.author, url: `${SITE_URL}${authorPath}` }
+    : null;
 
   const articleJsonLd = {
     "@context": "https://schema.org",
@@ -261,9 +277,8 @@ export default async function ArticlePage({ params }) {
     headline: article.title,
     description: article.description,
     image: [absImage(article.heroImage)],
-    ...(publishedIso ? { datePublished: publishedIso } : {}),
-    ...(modifiedIso ? { dateModified: modifiedIso } : {}),
-    author: schemaAuthor,
+    ...verifiedArticleDates(article),
+    ...(schemaAuthor ? { author: schemaAuthor } : {}),
     editor: {
       "@type": "Person",
       name: article.author,
@@ -279,7 +294,7 @@ export default async function ArticlePage({ params }) {
     mainEntityOfPage: { "@type": "WebPage", "@id": shareUrl },
     articleSection: categoryName,
     isAccessibleForFree: true,
-    ...(source.url ? { citation: source.url } : {}),
+    ...(sourceIdentified && source.url ? { citation: [...new Set([source.url, ...(editorial.supportingSources || []).map((entry) => entry.url)].filter(Boolean))] } : {}),
     url: shareUrl,
   };
 
@@ -301,10 +316,10 @@ export default async function ArticlePage({ params }) {
 
   return (
     <>
-      <script
+      {indexable && <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
-      />
+      />}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
@@ -336,11 +351,12 @@ export default async function ArticlePage({ params }) {
               <img alt="" className="h-11 w-11 rounded-full object-cover" src={authorImage} />
               <div className="font-sans text-xs leading-relaxed text-[#5c616a]">
                 <div className="font-semibold text-[#15171b]">
-                  Edited by <Link href={authorPath} className="hover:underline">{article.author}</Link>
+                  {hasVerifiedAuthor(article) ? "By" : "Edited by"} <Link href={authorPath} className="hover:underline">{article.author}</Link>
                 </div>
                 <div>
-                  {article.date ? `Published ${formatDate(article.date)} · ` : ""}
-                  {editorial.readTimeMinutes || 1} min read
+                  {published ? <>{publicationDateConfirmed ? "Published" : "Recorded page date (unverified):"} <time dateTime={published}>{formatDate(published)}</time></> : reportingDate ? <>News date: <time dateTime={reportingDate}>{formatDate(reportingDate)}</time> · Publication date not established</> : "Publication date not established"}
+                  {updated && <> · Updated <time dateTime={updated}>{formatDate(updated)}</time></>}
+                  {" · "}{editorial.readTimeMinutes || 1} min read
                 </div>
               </div>
             </div>
@@ -382,10 +398,10 @@ export default async function ArticlePage({ params }) {
 
         <div className="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-6 py-10 lg:grid-cols-[minmax(0,1fr)_270px] lg:py-14">
           <article className="min-w-0 max-w-3xl">
-            {!sourceIdentified && (
+            {!indexable && (
               <aside className="mb-8 border-l-4 border-[#9b1c1c] bg-[#fff2f2] px-5 py-4 font-sans text-sm leading-relaxed text-[#651313]">
                 <strong className="mr-1">Editorial review.</strong>
-                The original source record for this post is incomplete. It is excluded from search indexing until the source is verified.
+                The article’s dates, sourcing or content are under review. This page is excluded from search indexing pending editorial clearance.
               </aside>
             )}
 
@@ -403,10 +419,10 @@ export default async function ArticlePage({ params }) {
               </aside>
             )}
 
-            {isSyndicated && (
+            {isSyndicated && sourceIdentified && (
               <aside className="mb-8 border border-[#d9dde3] bg-[#f6f7f9] px-5 py-4 font-sans text-sm leading-relaxed text-[#4b515a]">
                 <strong className="block text-[#15171b]">Sourced post</strong>
-                This post is based on reporting from the organization identified in the source record. PolicyNow provides editorial review, context, and presentation; it does not claim to be the original reporting organization.
+                This post refers to the reporting identified in the source record. PolicyNow does not claim the original reporting. Where the original edition or full factual and reuse-rights review has not been confirmed, that review remains pending.
               </aside>
             )}
 
@@ -432,33 +448,55 @@ export default async function ArticlePage({ params }) {
             {contentBlocks.map((block, index) => (
               <StoryBlock block={block} key={index} />
             ))}
+            {editorial.analysisDraft?.approved === true && editorial.analysisDraft?.approvedBy && editorial.analysisDraft?.approvedOn && (
+              <section className="mt-12 border-t border-gray-200 pt-6">
+                <h2 className="mb-4 font-sans text-2xl font-bold">{editorial.analysisDraft.heading}</h2>
+                {editorial.analysisDraft.paragraphs.map((paragraph, index) => (
+                  <p key={index} className="mb-4 font-serif text-[18px] leading-[1.75] text-[#282b30]">{paragraph}</p>
+                ))}
+                <p className="text-xs text-[#555b64]">Primary-document analysis · Approved by {editorial.analysisDraft.approvedBy} on {editorial.analysisDraft.approvedOn}</p>
+              </section>
+            )}
           </article>
 
           <aside className="lg:sticky lg:top-6 lg:self-start">
             <div className="border-t-2 border-[#14181f] py-5 font-sans">
               <h2 className="text-xs font-bold uppercase tracking-[0.14em]">Reporting &amp; sourcing</h2>
-              <p className="mt-3 text-sm leading-relaxed text-[#555b64]">{source.note}</p>
-              {source.url && (
+              <p className="mt-3 text-sm leading-relaxed text-[#555b64]">{sourceIdentified ? source.note : "Source attribution is under review."}</p>
+              {sourceIdentified && source.url && (
                 <a
                   className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-[#8f211b] hover:underline"
                   href={source.url}
                   target="_blank"
                   rel="noreferrer"
                 >
-                  {sourceIdentified ? "View source record" : "Review source methodology"}{" "}
+                  {sourceIdentified ? (source.referenceRole ? "View direct reference" : "View source record") : "Review source methodology"}{" "}
                   <span aria-hidden="true">↗</span>
                 </a>
               )}
-              {editorial.originalPublished && (
+              {editorial.supportingSources?.length > 0 && (
+                <ul className="mt-4 space-y-2 text-sm text-[#8f211b]">
+                  {editorial.supportingSources.map((entry) => <li key={entry.url}><a href={entry.url} target="_blank" rel="noreferrer" className="hover:underline">{entry.name}</a></li>)}
+                </ul>
+              )}
+              {reportingDate && !sourceDate && (
+                <div className="mt-5 border-t border-gray-200 pt-4 text-xs leading-relaxed text-[#666b73]">
+                  <div className="font-semibold text-[#292c31]">Corroborated related reporting date</div>
+                  <time dateTime={reportingDate}>{formatDate(reportingDate)}</time>
+                  {article.dateAudit?.researchUrl && <a className="mt-2 block font-semibold text-[#8f211b] hover:underline" href={article.dateAudit.researchUrl} target="_blank" rel="noreferrer">View related reporting</a>}
+                  <p className="mt-2">This date refers to the underlying news, not the first publication of this page. Full source and content verification remain pending.</p>
+                </div>
+              )}
+              {sourceDate && (
                 <dl className="mt-5 border-t border-gray-200 pt-4 text-xs leading-relaxed text-[#666b73]">
                   <div>
-                    <dt className="font-semibold text-[#292c31]">Source publication</dt>
-                    <dd>{formatDate(editorial.originalPublished)}</dd>
+                    <dt className="font-semibold text-[#292c31]">{!publicationDateConfirmed || source.referenceRole ? "Recorded reporting date (edition may differ)" : sourceIdentified ? "Original source publication" : "Matching reporting date (source review pending)"}</dt>
+                    <dd><time dateTime={sourceDate}>{formatDate(sourceDate)}</time></dd>
                   </div>
-                  {article.date && article.date !== editorial.originalPublished && (
+                  {published && published !== sourceDate && (
                     <div className="mt-3">
-                      <dt className="font-semibold text-[#292c31]">PolicyNow publication</dt>
-                      <dd>{formatDate(article.date)}</dd>
+                      <dt className="font-semibold text-[#292c31]">{publicationDateConfirmed ? "PolicyNow publication" : "Recorded PolicyNow date (unverified)"}</dt>
+                      <dd><time dateTime={published}>{formatDate(published)}</time></dd>
                     </div>
                   )}
                 </dl>

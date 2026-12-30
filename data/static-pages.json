@@ -370,79 +370,88 @@
   },
   "ownership-and-funding": {
     "title": "Ownership and Funding",
-    "intro": "This page explains how Policy Now is owned, funded, and managed, and how we protect editorial independence from commercial, political, or external influence. We believe transparency helps readers understand who supports our work and how editorial decisions are made.",
+    "intro": "PolicyNow is a policy and current-affairs publication that publishes analysis, commentary, explainers and clearly labeled sourced posts. This page identifies the publisher information available to readers and the disclosures that remain outstanding.",
     "sections": [
       {
-        "heading": "What This Page Covers",
+        "heading": "Publisher and Ownership",
         "paragraphs": [
-          "Policy Now operates as an independent policy and current-affairs blog. This page outlines our approach to ownership, funding, editorial independence, conflict disclosures, and transparency regarding material relationships that may be relevant to readers.",
-          "The information provided here is intended to help readers understand how the organization is structured and how editorial decisions remain separate from commercial or financial interests."
+          "PolicyNow is the public-facing name of the publication. The legal operating entity, controlling ownership and registration details have not yet been publicly disclosed. The publication name alone does not establish the identity of the legal publisher."
+        ],
+        "items": [
+          {
+            "title": "Publication name",
+            "text": "PolicyNow (policynow.org)"
+          },
+          {
+            "title": "Legal publisher",
+            "text": "Not publicly disclosed."
+          },
+          {
+            "title": "Controlling ownership",
+            "text": "Not publicly disclosed."
+          },
+          {
+            "title": "Registration jurisdiction and number",
+            "text": "Not publicly disclosed."
+          },
+          {
+            "title": "Public business address",
+            "text": "Not publicly disclosed."
+          },
+          {
+            "title": "Responsible editor and publisher",
+            "text": "Final editorial and legal publishing responsibility has not yet been publicly identified."
+          }
+        ],
+        "list": []
+      },
+      {
+        "heading": "Funding and Commercial Relationships",
+        "paragraphs": [
+          "PolicyNow has not yet provided a public account of its actual funding sources, revenue arrangements or material financial relationships. Possible revenue categories are not presented here as current funding.",
+          "The publication’s editorial standards require relevant financial relationships to be disclosed so readers can assess any potential influence on coverage. Material changes to the ownership or funding disclosures will be recorded on this page when confirmed."
+        ],
+        "items": [
+          {
+            "title": "Actual sources of funding",
+            "text": "Not publicly disclosed."
+          },
+          {
+            "title": "Material sponsorship and commercial relationships",
+            "text": "Site-wide funding and relationship information has not yet been publicly disclosed. Article-specific disclosures are provided where applicable."
+          }
+        ],
+        "list": []
+      },
+      {
+        "heading": "Editorial Independence and Accountability",
+        "paragraphs": [
+          "PolicyNow’s editorial standards require decisions to be based on factual accuracy, reliable sources, editorial judgment and reader value. Sponsors, advertisers and other outside parties should not determine the conclusions of independent editorial coverage.",
+          "Sourced reporting, company announcements and sponsored material should be labeled clearly. Where a relevant financial or professional relationship exists, the relationship should be disclosed in the relevant coverage."
         ],
         "items": [],
         "list": []
       },
       {
-        "heading": "Editorial Control and Decision-Making",
+        "heading": "Conflicts of Interest",
         "paragraphs": [
-          "Editorial decisions are made independently by our editors and contributors. Topic selection, analysis, headlines, source selection, and publication timing are determined according to editorial judgment and reader value.",
-          "Advertisers, sponsors, partners, political organizations, government entities, and other external parties do not control editorial decisions and are not granted prior review or approval of independent content."
+          "Editors and contributors are expected to disclose material personal, professional, financial or political conflicts before publication. Appropriate responses may include disclosure, additional editorial oversight, reassignment or recusal."
         ],
         "items": [],
         "list": []
       },
       {
-        "heading": "How Policy Now Is Funded",
+        "heading": "Contact and Corrections",
         "paragraphs": [
-          "Policy Now may generate revenue through advertising, sponsorships, content licensing, distribution agreements, partnerships, affiliate programs, and other lawful publishing activities. These revenue sources are maintained separately from editorial operations.",
-          "If Policy Now enters into a material funding arrangement, strategic partnership, or ownership structure that a reasonable reader would consider relevant to editorial independence, we will disclose that relationship on this page, within relevant coverage, or both."
-        ],
-        "items": [],
-        "list": []
-      },
-      {
-        "heading": "Conflicts of Interest and Recusal",
-        "paragraphs": [
-          "Journalists, editors, and contributors are expected to disclose personal, financial, political, professional, or family relationships that could reasonably create a conflict of interest or affect public confidence in their reporting.",
-          "When a conflict exists, appropriate steps may include disclosure, editorial oversight, reassignment, or recusal. Our goal is to protect the integrity and credibility of our publication."
-        ],
-        "items": [],
-        "list": [
-          "Relevant personal, professional, or financial relationships should be disclosed before publication when appropriate.",
-          "Gifts, favors, or benefits that could compromise editorial independence should not be accepted.",
-          "Outside employment, advocacy activities, or consulting work that may create a conflict of interest must be disclosed and may require reassignment."
-        ]
-      },
-      {
-        "heading": "Commercial Support and Editorial Independence",
-        "paragraphs": [
-          "Policy Now maintains a clear separation between revenue activities and editorial operations. Commercial support does not guarantee favorable treatment, influence analysis, or affect the conclusions reached by our contributors.",
-          "Sponsored content, affiliate material, advertising, and other commercial communications are clearly labeled so readers can distinguish them from independent editorial reporting."
-        ],
-        "items": [],
-        "list": []
-      },
-      {
-        "heading": "Political, Governmental, and Advocacy Influence",
-        "paragraphs": [
-          "Policy Now does not present political, governmental, or advocacy messaging as independent analysis. Editorial decisions are guided by evidence, verification, and reader value rather than by political or organizational influence.",
-          "When coverage involves an organization, institution, or entity with which Policy Now has a material relationship, that relationship will be disclosed in clear language when appropriate."
-        ],
-        "items": [],
-        "list": []
-      },
-      {
-        "heading": "Changes to Ownership or Material Support",
-        "paragraphs": [
-          "Ownership structures and funding arrangements may change over time. If Policy Now undergoes a significant ownership change, enters into a material funding relationship, or adopts a support structure that could reasonably be relevant to readers, this page will be updated accordingly.",
-          "Readers who believe a relevant ownership, funding, or disclosure matter has not been addressed may contact our editorial team for review."
+          "Readers may contact the editorial team with questions about sourcing, corrections, commercial relationships or publisher information. PolicyNow will update this page when confirmed publisher and funding details are available."
         ],
         "items": [],
         "list": []
       }
     ],
     "footerTexts": [],
-    "email": null,
-    "updated": null
+    "email": "editorial@policynow.org",
+    "updated": "Disclosure status reviewed: December 29, 2026"
   },
   "right-of-reply-policy": {
     "title": "Right of Reply Policy",

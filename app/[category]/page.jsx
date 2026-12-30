@@ -1,7 +1,8 @@
 import Link from "next/link";
+import { listingDateLabel, newestFirst, isIndexable } from "../../lib/article-dates.mjs";
 import { notFound } from "next/navigation";
 import articles from "../../data/articles";
-import { PILLAR_CATEGORIES, getPillarsByCategory } from "../../data/pillars";
+import { PILLAR_CATEGORIES, getPillarsByCategory, isPillarHubIndexable } from "../../data/pillars";
 import { CATEGORY_LABELS, SITE_NAME, SITE_URL, TWITTER_HANDLE } from "../../lib/site";
 
 export function generateStaticParams() {
@@ -43,10 +44,10 @@ export async function generateMetadata({ params }) {
       ...(hubImageUrl ? { images: [hubImageUrl] } : {}),
     },
     robots: {
-      index: true,
+      index: !isPillarHub || isPillarHubIndexable(category),
       follow: true,
       googleBot: {
-        index: true,
+        index: !isPillarHub || isPillarHubIndexable(category),
         follow: true,
         "max-video-preview": -1,
         "max-image-preview": "large",
@@ -86,7 +87,7 @@ export default async function CategoryPage({ params }) {
 
     return (
       <main className="bg-white">
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hubJsonLd) }} />
+        {isPillarHubIndexable(category) && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hubJsonLd) }} />}
         <div className="mx-auto max-w-6xl px-6 pb-4 pt-10">
           <nav aria-label="Breadcrumb" className="font-sans text-xs text-[#70757d]">
             <Link href="/" className="hover:underline">Home</Link> / <span>{label}</span>
@@ -144,8 +145,8 @@ export default async function CategoryPage({ params }) {
   if (!label) notFound();
 
   const list = articles
-    .filter((a) => a.category === category)
-    .sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0));
+    .filter((a) => a.category === category && isIndexable(a))
+    .sort(newestFirst);
 
   const lead = list[0];
   const mid = list[1];
@@ -214,7 +215,7 @@ export default async function CategoryPage({ params }) {
               </h2>
               <p className="text-base leading-snug text-black">{excerpt(lead.description, 160)}</p>
               <div className="mt-2 font-sans text-[10px] text-gray-500">
-                {lead.dateDisplay} · {lead.author.toUpperCase()}
+                {listingDateLabel(lead)} · {lead.author.toUpperCase()}
               </div>
             </div>
           )}
@@ -229,7 +230,7 @@ export default async function CategoryPage({ params }) {
               </h4>
               <p className="text-[17px] leading-snug text-black">{excerpt(mid.description)}</p>
               <div className="mt-2 font-sans text-[10px] text-gray-500">
-                {mid.dateDisplay} · {mid.author.toUpperCase()}
+                {listingDateLabel(mid)} · {mid.author.toUpperCase()}
               </div>
             </div>
           )}
@@ -245,7 +246,7 @@ export default async function CategoryPage({ params }) {
                 </h5>
                 <p className="mt-0 text-[17px] leading-snug text-black">{excerpt(side.description)}</p>
                 <div className="mt-2 font-sans text-[10px] text-gray-500">
-                  {side.dateDisplay} · {side.author.toUpperCase()}
+                  {listingDateLabel(side)} · {side.author.toUpperCase()}
                 </div>
               </div>
             </div>
@@ -265,7 +266,7 @@ export default async function CategoryPage({ params }) {
                 </h3>
                 <p className="text-[17px] leading-snug text-black">{excerpt(a.description)}</p>
                 <div className="mt-2 font-sans text-[10px] text-gray-500">
-                  {a.dateDisplay} · {a.author.toUpperCase()}
+                  {listingDateLabel(a)} · {a.author.toUpperCase()}
                 </div>
               </div>
               <div>

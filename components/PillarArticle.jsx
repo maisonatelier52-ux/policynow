@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { formatDate, modificationDate, publicationDate } from "../lib/article-dates.mjs";
 import {
   PILLAR_CATEGORIES,
   PILLAR_MAIN_PATH,
@@ -19,6 +20,8 @@ function domainOf(url) {
 
 export default function PillarArticle({ article, related }) {
   const label = PILLAR_CATEGORIES[article.category];
+  const published = publicationDate(article);
+  const updated = modificationDate(article);
 
   return (
     <main className="bg-white">
@@ -42,7 +45,7 @@ export default function PillarArticle({ article, related }) {
           {article.summary}
         </p>
         <p className="mt-5 font-sans text-xs text-[#5c616a]">
-          By PolicyNow Editorial Team · Updated September 30, 2026 · {article.readTime}
+          By PolicyNow Editorial Team · {published ? <>{article.editorial?.publicationDateVerified === true ? "Published" : "Recorded page date (unverified):"} <time dateTime={published}>{formatDate(published)}</time></> : "Publication date not established"}{updated && <> · Updated <time dateTime={updated}>{formatDate(updated)}</time></>} · {article.readTime}
         </p>
       </header>
 
@@ -52,6 +55,7 @@ export default function PillarArticle({ article, related }) {
           alt={article.imageAlt}
           className="max-h-[550px] w-full bg-[#f1f0ed] object-cover"
         />
+        {article.imageCaption && <figcaption className="mt-2 text-xs text-[#666b73]">{article.imageCaption}</figcaption>}
       </figure>
 
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-12 px-6 py-10 lg:grid-cols-[minmax(0,1fr)_250px]">
