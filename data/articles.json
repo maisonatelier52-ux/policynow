@@ -2299,284 +2299,160 @@
     "seoDescription": "Zelenskyy reported the toll from a Russian strike on a Kyiv apartment building in this dated archive report."
   },
   {
-    "id": 17,
-    "slug": "world-shares-us-futures-gain-asian-markets-closed-lunar-year",
-    "category": "business-and-economy",
-    "categoryLabel": "Business & Economy",
-    "title": "Global shares rise as Asian markets close for Lunar New Year holidays",
-    "description": "European and Asian markets advanced in holiday-thinned trading after Japan reported a roughly 17% year-over-year increase in January exports.",
-    "heroImage": "/image/article-illustrations/article-017.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-18",
-    "dateDisplay": "February 18, 2026",
-    "author": "Maxine T. Warne",
-    "content": [
+  "id": 17,
+  "slug": "trump-imposes-refined-copper-import-tariffs",
+  "category": "business-and-economy",
+  "categoryLabel": "Business & Economy",
+  "title": "Trump Imposes 15% Tariff on Refined Copper Imports From January 2027",
+  "description": "The United States will impose a 15% tariff on covered refined copper imports from January 2027, increasing to 30% in 2028 under a new proclamation.",
+  "heroImage": "/image/article-illustrations/trump-refined-copper-import-tariffs.webp",
+  "heroCaption": "File photograph of refined copper bundles prepared for transport. Credit: ChrisFountain / Wikimedia Commons, CC BY-SA 3.0.",
+  "date": "2026-12-31",
+  "dateDisplay": "December 31, 2026",
+  "author": "Joel J. Zarate",
+  "content": [
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "President Donald Trump has announced additional tariffs on refined copper imports as part of an effort to expand domestic production and reduce the United States' dependence on overseas supplies of the industrial metal.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Under a presidential proclamation issued on December 30, covered refined copper products will face a 15% import duty beginning January 1, 2027. The rate is scheduled to increase to 30% on January 1, 2028, unless subsequently modified or terminated.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Administration Targets Domestic Refining Capacity",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The White House said the decision followed a Commerce Department assessment of domestic copper production, refining capacity and import dependence. The administration maintains that existing measures have supported investment but that domestic refining output needs to expand more rapidly.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The proclamation builds on copper import restrictions introduced under Section 232 of the Trade Expansion Act. Earlier measures addressed other categories of copper products, while the latest action establishes additional duties on specified refined copper imports.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Potential Impact on American Manufacturers",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Copper is an important industrial material used in electricity networks, construction, vehicles and electrical equipment. Higher import duties could improve the commercial prospects of domestic copper-producing businesses while increasing input costs for manufacturers that depend on imported supplies.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Reuters reported that international copper prices rose sharply following the announcement, reflecting concerns about the availability of supplies and possible changes to global trading patterns.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Economic and Trade Policy Implications",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The phased tariff structure creates different incentives for domestic producers and industrial consumers. While producers may benefit from greater protection against imports, manufacturers could face procurement challenges if domestic refining capacity does not expand sufficiently.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The proclamation also authorizes continued negotiations with trading partners and provides for possible adjustments to the measures. The longer-term economic consequences will depend on production capacity, international supply conditions and how businesses respond to higher import costs.",
+          "bold": false
+        }
+      ]
+    }
+  ],
+  "editorial": {
+    "type": "News report",
+    "originalPublished": "2026-12-30",
+    "originalPublishedDisplay": "December 30, 2026",
+    "readTimeMinutes": 3,
+    "keyPoints": [
+      "Covered refined copper imports will face a 15% tariff from January 1, 2027.",
+      "The tariff rate is scheduled to increase to 30% on January 1, 2028.",
+      "The measure aims to support domestic copper production but could increase manufacturing input costs."
+    ],
+    "source": {
+      "name": "The White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+      "note": "Report based on the official presidential proclamation, previous federal copper tariff measures and supporting reporting, supplemented by economic policy context.",
+      "referenceRole": "Primary official source"
+    },
+    "supportingSources": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "On Wednesday, stocks in Europe and Asia went up. Japan's benchmark rose more than 1% after U.S. stocks had a quiet day.",
-            "bold": false
-          }
-        ]
+        "name": "The White House — Original copper import proclamation",
+        "url": "https://www.whitehouse.gov/presidential-actions/2025/07/adjusting-imports-of-copper-into-the-united-states/"
       },
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The DAX in Germany went up 0.6% to 25,137.90, and the CAC 40 in Paris went up 0.2% to 8,379.68. The FTSE 100 in Britain was up 0.6% to 10,622.73.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The S&P 500 and Dow Jones Industrial Average futures were both up 0.5%.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "For the Lunar New Year holidays, most of Asia's markets stayed closed.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The Nikkei 225 rose 1% to 57,143.84 in Tokyo after the parliament reappointed Prime Minister Sanae Takaichi. Her ruling Liberal Democrats won a landslide victory in an election on February 8.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The biggest gainers were technology businesses, with Tokyo Electron, a maker of computer chips, up 2.9%.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Japan said that its exports rose by about 17% in January compared to the same month the year before. Some of the increase was due to seasonal circumstances, but the AI boom also led to more exports of computer chips and other parts.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Shares in SoftBank Group, a big tech and energy company, fell 2.8%, adding to a loss of more than 5% on Tuesday. This was after U.S. President Donald Trump's administration said that SB Energy, a subsidiary of SoftBank, would help build what is said to be the world's largest natural gas facility near Portsmouth, Ohio.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "As part of a trade pact that boosted taxes on Japanese exports to the United States by 15%, Japan promised to invest $550 billion in U.S. businesses.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The S&P/ASX 200 in Australia closed up 0.5% at 9,007.00, while India's Sensex stayed the same. The SET went up 0.6% in Bangkok.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "On Tuesday, U.S. stocks went up and down.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The S&P 500 and the Dow both went up by 0.1%. The Nasdaq composite went up by 0.1%.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "After Warner Bros., Paramount Skydance led the market with a 4.9% gain. Discovery said it will give Paramount a chance to make its \"best and final\" offer to buy the entertainment company. Paramount is seeking to beat Netflix's bid.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Warner Bros. Discovery went up 2.7%, and Netflix went up 0.2%.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "General Mills, the business that makes Cheerios and Pillsbury, lost 7% on Wall Street after warning that its customers are not happy.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Several recent polls have showed that U.S. households are losing faith as they deal with high inflation, a sluggish job market, and worries about tariffs.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Some Big Tech stocks, like Alphabet, fell the most on Tuesday, with Alphabet's shares down 1.2%.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The moves were unclear, though, as Nvidia went from being one of the market's largest strengths to one of its biggest weaknesses.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "As investors looked for companies that would lose money if AI changes the world and their sectors, stocks of software and other companies fell.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The market has changed a lot since last year, when the promise of AI helped U.S. stock indexes to record high after record high. Now, companies in fields as different as trucking, software, and legal services have seen investors suddenly turn against them when fears grow that AI-powered competitors would take their clients.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The businesses who are spending a lot of money on AI are also under a lot of pressure.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "\"So we have a market that thinks AI will destroy everything and, at the same time, give us nothing. Stephen Innes of SPI Asset Management noted in a remark that single stocks are being whipsawed like penny stocks even if we are talking about trillion-dollar balance sheets.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Bank of America did a study of fund managers around the world and found that a record number of them think firms are \"overinvesting.\" That could mean that Nvidia and other businesses will eventually stop spending so much on processors.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "In other business early on Wednesday, the price of U.S. benchmark crude oil went up 14 cents to $62.47 a barrel. Brent crude, which is used as a global benchmark, rose 15 cents to $67.57 a barrel.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The dollar was increased from 153.29 yen to 153.73 yen. The euro fell from $1.1854 to $1.1836.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The price of silver went up 3% and the price of gold went up 0.6%.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The price of Bitcoin stayed the same at roughly $68,200.",
-            "bold": false
-          }
-        ]
+        "name": "Reuters — Refined copper tariff announcement",
+        "url": "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/"
       }
     ],
-    "editorial": {
-      "type": "Syndicated report",
-      "originalPublished": "2026-02-18",
-      "readTimeMinutes": 4,
-      "keyPoints": [
-        "Japan said that its exports rose by about 17% in January compared to the same month the year before.",
-        "Japan's benchmark rose more than 1% after U.S. stocks had a quiet day.",
-        "The DAX in Germany went up 0.6% to 25,137.90, and the CAC 40 in Paris went up 0.2% to 8,379.68."
-      ],
-      "archiveWarning": "Archive context: This post refers to reporting dated February 18, 2026. The exact original edition and reuse rights still require confirmation.",
-      "source": {
-        "name": "CityNews Halifax",
-        "url": "https://halifax.citynews.ca/2026/02/18/asian-shares-gain-as-most-regional-markets-stay-closed-for-lunar-new-year-holidays/",
-        "note": "Direct reference: CityNews Halifax. Earlier source attribution: ETV Bharat. The reference relates to the dated reporting; original edition, complete factual accuracy and reuse rights still require editorial confirmation.",
-        "previousAttribution": "ETV Bharat",
-        "referenceRole": "direct matching reporting or source document; original source edition and byline not established"
-      },
-      "originalPublishedDisplay": "February 18, 2026"
-    },
-    "seoTitle": "Global Shares Rise During Lunar New Year Holidays",
-    "seoDescription": "European and Asian markets advanced in holiday-thinned trading after Japan reported a roughly 17% year-over-year increase in January exports."
+    "verified": false,
+    "publicationDateVerified": false,
+    "newsSitemapEligible": false,
+    "status": "review",
+    "noindex": true
   },
+  "dateAudit": {
+    "status": "content_repair_pending_editor",
+    "publicationDateVerified": false,
+    "recommendNoindex": true,
+    "eligibleForNewsSitemap": false,
+    "verifiedContentDate": "2026-12-30"
+  },
+  "seoTitle": "Trump Imposes 15% Refined Copper Import Tariff",
+  "seoDescription": "The US will impose a 15% tariff on covered refined copper imports from January 2027, with the rate scheduled to rise to 30% in 2028."
+},
   {
     "id": 18,
     "slug": "trump-administration-new-process-replace-tariffs-scotus-case",
@@ -3735,231 +3611,141 @@
     "seoTitle": "Coca-Cola HBC Completes African Bottler Deal",
     "seoDescription": "Coca-Cola HBC confirmed completion of its acquisition of a 75% shareholding in Coca-Cola Beverages Africa."
   },
-  {
-    "id": 27,
-    "slug": "the-fed-faces-economic-uncertainty-and-political-pressure-as-it-decides-whether-to-cut-rates",
-    "category": "business-and-economy",
-    "categoryLabel": "Business & Economy",
-    "title": "The Fed faces economic uncertainty and political pressure as it decides whether to cut rates",
-    "description": "Federal Reserve officials faced conflicting signals on hiring, inflation and political pressure as they considered whether to reduce interest rates.",
-    "heroImage": "/image/article-illustrations/article-027.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-06",
-    "dateDisplay": "February 6, 2026",
-    "author": "Maxine T. Warne",
-    "content": [
+ {
+  "id": 27,
+  "slug": "fed-minutes-signal-further-interest-rate-hikes-2027",
+  "category": "business-and-economy",
+  "categoryLabel": "Business & Economy",
+  "title": "Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027",
+  "description": "Federal Reserve meeting minutes indicate that further interest rate increases may be necessary in 2027 as persistent inflation remains a concern.",
+  "heroImage": "/image/article-illustrations/federal-reserve-rate-outlook-2027.webp",
+  "heroCaption": "File photograph of the Federal Reserve building in Washington, D.C. Photo: Tony Webster, CC BY 2.0.",
+  "date": "2026-12-31",
+  "dateDisplay": "December 31, 2026",
+  "author": "Maxine T. Warne",
+  "content": [
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The Federal Reserve has indicated that additional interest rate increases could be necessary in 2027 as policymakers continue to confront persistent inflation and resilient economic activity. Minutes of the December 8–9 policy meeting, released on December 30, offered further insight into the central bank's monetary policy outlook.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Federal Reserve officials unanimously agreed at the December meeting to increase the benchmark interest rate by 25 basis points, bringing the target range to 4.00%–4.25%. Almost all participants considered additional increases likely under their economic projections.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Inflation Remains a Policy Challenge"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The minutes identified several potential sources of inflationary pressure, including tariffs, energy costs and strong demand associated with data center investment. Policymakers expressed concern that prolonged price pressures could influence business pricing decisions and make inflation more difficult to control.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Implications for Businesses and Households"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Higher interest rates can increase borrowing expenses for businesses seeking to finance expansion, purchase equipment or refinance existing debt. Households may also face higher financing costs, although individual lending rates depend on credit conditions and wider financial markets.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "For policymakers, the central challenge is balancing efforts to contain inflation with the need to sustain employment and economic activity. Maintaining tighter monetary conditions for an extended period could restrain demand, while insufficient tightening could allow inflation to persist.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Economic Reports to Watch in January"
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "According to the Bureau of Labor Statistics release calendar, the December employment report is scheduled for January 8, 2027, followed by the Consumer Price Index on January 13. Both reports could provide important evidence for evaluating the direction of monetary policy.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The December meeting minutes provide an indication of policymakers' expectations rather than a commitment to future interest rate increases. Subsequent decisions will depend on incoming economic evidence and evolving inflation and employment conditions.",
+          "bold": false
+        }
+      ]
+    }
+  ],
+  "editorial": {
+    "type": "News report",
+    "originalPublished": "2026-12-30",
+    "originalPublishedDisplay": "December 30, 2026",
+    "readTimeMinutes": 3,
+    "keyPoints": [
+      "Federal Reserve meeting minutes indicate that further interest rate increases may be appropriate in 2027.",
+      "The central bank raised its benchmark interest rate to a target range of 4.00%–4.25% at its December meeting.",
+      "Upcoming employment and inflation reports will provide additional evidence for future monetary policy decisions."
+    ],
+    "source": {
+      "name": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm?20261230190000=",
+      "note": "PolicyNow's source-based coverage of official Federal Reserve meeting minutes, with additional economic policy context.",
+      "referenceRole": "Primary official source"
+    },
+    "supportingSources": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "For now, it’s not even clear who will be there. Late Monday, the Senate narrowly confirmed Stephen Miran, a top White House economic aide whom Trump nominated to fill a vacancy on the Fed’s board, which now gives Miran a seat at the table during the Fed meeting.",
-            "bold": false
-          }
-        ]
+        "name": "Federal Reserve — Official Minutes Release",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
       },
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Then there’s Lisa Cook, an embattled governor who Trump is trying to remove from office. An appeals court ruled Monday that Cook can remain in her role, which means she, too, will be at the meeting. But the Trump administration is expected to quickly turn to the Supreme Court in a last-ditch bid to unseat her.",
-            "bold": false
-          }
-        ]
+        "name": "Reuters — Federal Reserve December Meeting Minutes",
+        "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/"
       },
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Meanwhile, the U.S. economy is mired in uncertainty. Hiring has slowed sharply, while inflation remains stubbornly high.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "So a key question for the Fed is: Do they worry more about people who are out of work and struggling to find jobs, or do they focus more on the struggles many Americans face in keeping up with rising costs for groceries and other items? The Fed’s mandate from Congress requires it to seek both stable prices and full employment.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "For now, Fed Chair Jerome Powell and other Fed policymakers have signaled the Fed is more concerned about weaker hiring, a key reason investors expect the central bank will reduce its benchmark interest rate by a quarter point on Wednesday to about 4.1%.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Still, stubbornly high inflation may force them to proceed slowly and limit how many reductions they make. The central bank will also release its quarterly economic projections Wednesday, and economists project they will show that policymakers expect one or two additional cuts this year, plus several more next year.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Ellen Meade, an economics professor at Duke University and former senior economist at the Fed, said it’s a stark contrast to the early pandemic, when it was clear the Fed had to rapidly reduce rates to boost the economy. And when inflation surged in 2021 and 2022, it was also a straightforward call for the Fed, which moved quickly to raise borrowing costs to combat higher prices.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "But now, “it’s a tough time,” Meade said. “It would be a tough time, even if the politics and the whole thing weren’t going on the way they are, it would be a tough time. Some people would want to cut, some people would not want to cut.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Amid all the economic uncertainty, Trump is applying unprecedented political pressure on the Fed, demanding sharply lower rates, seeking to fire Cook, and insulting Powell, whom he has called a “numbskull,” “fool,” and “moron.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Loretta Mester, a former president of the Federal Reserve Bank of Cleveland and finance professor at the University of Pennsylvania’s Wharton School, said that Fed officials won’t let the criticisms sway their decisions on policy. Still, the attacks are unfortunate, she said, because they threaten to undermine the Fed’s credibility with the public.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“Added to their list of the difficulty of making policy because of how the economy is performing, they also have to contend with the fact that there may be some of the public that’s skeptical about how they’ve gone about making their decisions,” she said.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "David Andolfatto, an economics professor at the University of Miami and former top economist at the Federal Reserve Bank of St. Louis, said that presidents have pressured Fed chairs before, but never as personally or publicly.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“What’s unusual about this is the level of open disrespect and just childishness,” Andolfatto said. “I mean, this is just beyond the pale.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "There are typically 12 officials who vote on the Fed’s policies at each meeting — the seven members of the Fed’s board of governors, as well as five of the 12 regional bank presidents, who vote on a rotating basis.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "If the Supreme Court rules that Cook can be fired, then just 11 officials will vote on Wednesday. Either way, there ought to be enough votes to approve a quarter-point cut, but there could be an unusual amount of division. Miran and Governor Michelle Bowman may dissent in opposition to a quarter-point reduction in favor of a steeper half-point cut.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "There could be additional dissenting votes in the other direction, potentially from regional bank presidents who might oppose any cuts at all. Jeffrey Schmid, president of the Federal Reserve Bank of Kansas City, has expressed concern that inflation is still elevated. If he votes against a cut while Miran votes in favor of a larger reduction, it would be the first time there were dissents in both directions since 2019.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“This degree of division is unusual, but the circumstances are unusual, too,” Andolfatto said. “This is a situation central banks really don’t like: The combination of inflationary pressure and labor market weakness.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Hiring has slowed in recent months, with employers shedding 13,000 jobs in June and adding just 22,000 in August, the government reported earlier this month. And last week a preliminary report from the Labor Department showed that companies added far fewer jobs in the year ending in March than previously estimated.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "At the same time, inflation picked up a bit last month and remains above the Fed’s 2% target. According to the consumer price index, core prices — excluding food and energy — rose 3.1% in August compared with a year earlier.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "With inflation still elevated, the Fed may have to proceed slowly with any further cuts, which would likely further frustrate the Trump White House.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“When you get to turning points, people can reasonably disagree about when to go,” Meade said.",
-            "bold": false
-          }
-        ]
+        "name": "Bureau of Labor Statistics — January 2027 Release Schedule",
+        "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
       }
     ],
-    "editorial": {
-      "type": "Syndicated report",
-      "originalPublished": "2025-09-15",
-      "readTimeMinutes": 5,
-      "keyPoints": [
-        "For now, Fed Chair Jerome Powell and other Fed policymakers have signaled the Fed is more concerned about weaker hiring, a key reason investors expect the central bank will reduce its benchmark interest rate by a quarter point on Wednesday to about 4.1%.",
-        "There are typically 12 officials who vote on the Fed’s policies at each meeting — the seven members of the Fed’s board of governors, as well as five of the 12 regional bank presidents, who vote on a rotating basis.",
-        "An appeals court ruled Monday that Cook can remain in her role, which means she, too, will be at the meeting."
-      ],
-      "archiveWarning": "Archive context: This post refers to reporting dated September 15, 2025. The exact original edition and reuse rights still require confirmation.",
-      "source": {
-        "name": "Associated Press",
-        "url": "https://apnews.com/article/164fdc130275c0df17562273e1042bfe",
-        "note": "Direct reference: Associated Press. Earlier source attribution: The Associated Press. The reference relates to the dated reporting; original edition, complete factual accuracy and reuse rights still require editorial confirmation.",
-        "previousAttribution": "The Associated Press",
-        "referenceRole": "direct matching reporting or source document; original source edition and byline not established"
-      },
-      "originalPublishedDisplay": "September 15, 2025"
-    },
-    "seoTitle": "Fed Weighs Rate Cuts Amid Economic Uncertainty",
-    "seoDescription": "Federal Reserve officials faced conflicting signals on hiring, inflation and political pressure as they considered whether to reduce interest rates."
+    "verified": false,
+    "publicationDateVerified": false,
+    "newsSitemapEligible": false,
+    "status": "review",
+    "noindex": true
   },
+  "dateAudit": {
+    "status": "content_repair_pending_editor",
+    "publicationDateVerified": false,
+    "recommendNoindex": true,
+    "eligibleForNewsSitemap": false,
+    "verifiedContentDate": "2026-12-30"
+  },
+  "seoTitle": "Fed Minutes Signal Further Rate Hikes in 2027",
+  "seoDescription": "Federal Reserve minutes signal possible interest rate hikes in 2027 as policymakers address persistent inflation and economic uncertainty."
+},
   {
     "id": 28,
     "slug": "judge-rules-companies-entitled-refunds-trump-tariffs",
@@ -15890,123 +15676,174 @@
       }
     }
   },
-  {
-    "id": 108,
-    "slug": "trumps-border-czar-small-force-stays-minnesota",
-    "category": "politics-and-policy",
-    "categoryLabel": "Politics & Governance",
-    "title": "Trump’s border czar says ‘small’ security force will remain in Minnesota after enforcement drawdown",
-    "description": "White House border czar Tom Homan said more than 1,000 federal immigration agents had left the Twin Cities and that a smaller force would remain.",
-    "heroImage": "/image/article-illustrations/article-108.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-16",
-    "dateDisplay": "February 16, 2026",
-    "author": "Maxine T. Warne",
-    "content": [
+{
+  "id": 108,
+  "slug": "trump-vetoes-infrastructure-permitting-changes",
+  "category": "politics-and-policy",
+  "categoryLabel": "Politics & Governance",
+  "title": "Trump Vetoes Bipartisan Changes to Infrastructure Permitting Law",
+  "description": "President Trump vetoed a bipartisan bill that would have expanded tribal consultation, historic preservation reviews and landowner protections.",
+  "heroImage": "/image/article-illustrations/trump-infrastructure-permitting-veto.webp",
+  "heroCaption": "File photograph of President Donald Trump at the signing of the bipartisan permitting reform legislation on December 3, 2026.",
+  "date": "2026-12-31",
+  "dateDisplay": "December 31, 2026",
+  "author": "Maxine T. Warne",
+  "content": [
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "President Donald Trump vetoed legislation on December 30 that sought to revise recently enacted federal infrastructure permitting reforms, reopening a debate over development approvals, historic preservation and the protection of tribal interests.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The measure, S. 5848, proposed changes to the Bipartisan American Affordability and Jobs Act of 2026, which Trump signed into law on December 3. The original legislation was designed to streamline federal permitting requirements for energy and infrastructure projects.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "White House Defends Existing Permitting Reforms",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "In his official veto message, Trump argued that the proposed amendments would undermine the existing law by increasing historic preservation reviews for projects receiving relatively limited federal financial support.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The president also asked Congress to consider the provisions affecting farmers through separate legislation, indicating that some elements of the rejected package could remain open to negotiation.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "Lawmakers Raise Concerns Over Tribal and Landowner Protections",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Democratic Senator Martin Heinrich of New Mexico criticized the veto. His office said the proposed changes would have broadened consultation with tribal organizations when federally permitted projects could affect historic or sacred locations.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "According to Heinrich, the legislation would also have raised the annual authorization for the Historic Preservation Fund from $200 million to $300 million and improved protections for property owners affected by electricity transmission projects.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "runs": [
+        {
+          "text": "What the Veto Means for Federal Infrastructure Policy",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "The immediate consequence is that the original December 3 permitting law remains in place without the changes proposed in S. 5848. The veto does not repeal the underlying infrastructure legislation.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "From a public policy perspective, the dispute illustrates the challenge of shortening project approval timelines while maintaining meaningful consultation with affected communities. Faster permitting and stronger procedural safeguards are distinct policy objectives that lawmakers must reconcile.",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "runs": [
+        {
+          "text": "Congress could override the veto with the required two-thirds majority in both chambers or pursue revised legislation. Until further congressional action occurs, the proposed additional protections have not become law.",
+          "bold": false
+        }
+      ]
+    }
+  ],
+  "editorial": {
+    "type": "News report",
+    "originalPublished": "2026-12-30",
+    "originalPublishedDisplay": "December 30, 2026",
+    "readTimeMinutes": 3,
+    "keyPoints": [
+      "President Trump vetoed S. 5848, which proposed changes to federal infrastructure permitting legislation.",
+      "The rejected measure included additional tribal consultation, historic preservation and landowner protections.",
+      "The original permitting reform law remains in effect without the proposed amendments."
+    ],
+    "source": {
+      "name": "The White House",
+      "url": "https://whitehouse.gov/wp-content/uploads/2026/12/2026_S.5848Veto.pdf",
+      "note": "Document-based reporting and policy context derived from the official presidential veto message, congressional statements and supporting reporting.",
+      "referenceRole": "Primary official source"
+    },
+    "supportingSources": [
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "White House border czar Tom Homan said Sunday that more than 1,000 immigration agents have left Minnesota’s Twin Cities area and hundreds more will depart in the days ahead as part of the Trump administration’s drawdown of its immigration enforcement surge.",
-            "bold": false
-          }
-        ]
+        "name": "Senator Martin Heinrich — Official statement",
+        "url": "https://www.heinrich.senate.gov/newsroom/press-releases/heinrich-statement-on-trumps-veto-of-permitting-bill-managers-package"
       },
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "A “small” security force will stay for a short period to protect remaining immigration agents and will respond “when our agents are out and they get surrounded by agitators and things got out of control,” Homan told CBS’ “Face the Nation.” He did not define “small.”",
-            "bold": false
-          }
-        ]
+        "name": "The White House — Original legislation announcement",
+        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
       },
       {
-        "type": "p",
-        "runs": [
-          {
-            "text": "He also said agents will keep investigating fraud allegations as well as the anti-immigration enforcement protest that disrupted a service at a church service.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "“We already removed well over 1,000 people, and as of Monday, Tuesday, we’ll remove several hundred more,” Homan said. “We’ll get back to the original footprint.”",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Thousands of officers were sent to the Minneapolis and St. Paul area for U.S. Immigration and Customs Enforcement’s “Operation Metro Surge.” The Department of Homeland Security said it was its largest immigration enforcement operation ever and proved successful. But the crackdown came under increasing criticism as the situation grew more volatile and two U.S. citizens were killed.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Protests became common. A network of residents worked to help immigrants, warn of approaching agents or film immigration officers’ actions. The shooting deaths of Renee Good and Alex Pretti by federal officers drew condemnation and raised questions over officers’ conduct, prompting changes to the operation.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Homan announced last week that 700 federal officers would leave Minnesota immediately, but that still left more than 2,000 in the state. He said Thursday that a “significant drawdown” was already underway and would continue through this week.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Homan said enforcement would not stop in the Twin Cities and that mass deportations will continue across the country. Officers leaving Minnesota will report back to their stations or be assigned elsewhere.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "When asked if future deployments could match the scale of the Twin Cities operation, Homan said “it depends on the situation.”",
-            "bold": false
-          }
-        ]
+        "name": "Reuters",
+        "url": "https://www.reuters.com/legal/government/trump-vetoes-amendment-infrastructure-bill-democrats-ready-control-congress-2026-12-31/"
       }
     ],
-    "editorial": {
-      "type": "Syndicated report",
-      "originalPublished": "2026-02-15",
-      "readTimeMinutes": 2,
-      "keyPoints": [
-        "White House border czar Tom Homan said Sunday that more than 1,000 immigration agents have left Minnesota’s Twin Cities area and hundreds more will depart in the days ahead as part of the Trump administration’s drawdown of its immigration enforcement surge.",
-        "Homan announced last week that 700 federal officers would leave Minnesota immediately, but that still left more than 2,000 in the state.",
-        "“We already removed well over 1,000 people, and as of Monday, Tuesday, we’ll remove several hundred more,” Homan said."
-      ],
-      "archiveWarning": "Archive context: This post refers to reporting dated February 15, 2026. The exact original edition and reuse rights still require confirmation.",
-      "source": {
-        "name": "Associated Press",
-        "url": "https://apnews.com/article/5a7940eb9b5100d46efc33a97f524da0",
-        "note": "Direct reference: Associated Press. Earlier source attribution: The Associated Press. The reference relates to the dated reporting; original edition, complete factual accuracy and reuse rights still require editorial confirmation.",
-        "previousAttribution": "The Associated Press",
-        "referenceRole": "direct matching reporting or source document; original source edition and byline not established"
-      },
-      "originalPublishedDisplay": "February 15, 2026"
-    },
-    "seoTitle": "Border Czar Says Small Force Will Stay in Minnesota",
-    "seoDescription": "White House border czar Tom Homan said more than 1,000 federal immigration agents had left the Twin Cities and that a smaller force would remain."
+    "verified": false,
+    "publicationDateVerified": false,
+    "newsSitemapEligible": false,
+    "status": "review",
+    "noindex": true
   },
+  "dateAudit": {
+    "status": "content_repair_pending_editor",
+    "publicationDateVerified": false,
+    "recommendNoindex": true,
+    "eligibleForNewsSitemap": false,
+    "verifiedContentDate": "2026-12-30"
+  },
+  "seoTitle": "Trump Vetoes Infrastructure Permitting Changes",
+  "seoDescription": "Trump vetoed bipartisan changes to infrastructure permitting legislation that would have expanded tribal and landowner protections."
+},
   {
     "id": 109,
     "slug": "democrats-challenge-trump-contractor-order",
