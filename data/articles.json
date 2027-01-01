@@ -2299,160 +2299,160 @@
     "seoDescription": "Zelenskyy reported the toll from a Russian strike on a Kyiv apartment building in this dated archive report."
   },
   {
-  "id": 17,
-  "slug": "trump-imposes-refined-copper-import-tariffs",
-  "category": "business-and-economy",
-  "categoryLabel": "Business & Economy",
-  "title": "Trump Imposes 15% Tariff on Refined Copper Imports From January 2027",
-  "description": "The United States will impose a 15% tariff on covered refined copper imports from January 2027, increasing to 30% in 2028 under a new proclamation.",
-  "heroImage": "/image/article-illustrations/trump-refined-copper-import-tariffs.webp",
-  "heroCaption": "File photograph of refined copper bundles prepared for transport. Credit: ChrisFountain / Wikimedia Commons, CC BY-SA 3.0.",
-  "date": "2026-12-31",
-  "dateDisplay": "December 31, 2026",
-  "author": "Joel J. Zarate",
-  "content": [
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "President Donald Trump has announced additional tariffs on refined copper imports as part of an effort to expand domestic production and reduce the United States' dependence on overseas supplies of the industrial metal.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "Under a presidential proclamation issued on December 30, covered refined copper products will face a 15% import duty beginning January 1, 2027. The rate is scheduled to increase to 30% on January 1, 2028, unless subsequently modified or terminated.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "runs": [
-        {
-          "text": "Administration Targets Domestic Refining Capacity",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "The White House said the decision followed a Commerce Department assessment of domestic copper production, refining capacity and import dependence. The administration maintains that existing measures have supported investment but that domestic refining output needs to expand more rapidly.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "The proclamation builds on copper import restrictions introduced under Section 232 of the Trade Expansion Act. Earlier measures addressed other categories of copper products, while the latest action establishes additional duties on specified refined copper imports.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "runs": [
-        {
-          "text": "Potential Impact on American Manufacturers",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "Copper is an important industrial material used in electricity networks, construction, vehicles and electrical equipment. Higher import duties could improve the commercial prospects of domestic copper-producing businesses while increasing input costs for manufacturers that depend on imported supplies.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "Reuters reported that international copper prices rose sharply following the announcement, reflecting concerns about the availability of supplies and possible changes to global trading patterns.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "runs": [
-        {
-          "text": "Economic and Trade Policy Implications",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "The phased tariff structure creates different incentives for domestic producers and industrial consumers. While producers may benefit from greater protection against imports, manufacturers could face procurement challenges if domestic refining capacity does not expand sufficiently.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "The proclamation also authorizes continued negotiations with trading partners and provides for possible adjustments to the measures. The longer-term economic consequences will depend on production capacity, international supply conditions and how businesses respond to higher import costs.",
-          "bold": false
-        }
-      ]
-    }
-  ],
-  "editorial": {
-    "type": "News report",
-    "originalPublished": "2026-12-30",
-    "originalPublishedDisplay": "December 30, 2026",
-    "readTimeMinutes": 3,
-    "keyPoints": [
-      "Covered refined copper imports will face a 15% tariff from January 1, 2027.",
-      "The tariff rate is scheduled to increase to 30% on January 1, 2028.",
-      "The measure aims to support domestic copper production but could increase manufacturing input costs."
-    ],
-    "source": {
-      "name": "The White House",
-      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
-      "note": "Report based on the official presidential proclamation, previous federal copper tariff measures and supporting reporting, supplemented by economic policy context.",
-      "referenceRole": "Primary official source"
-    },
-    "supportingSources": [
+    "id": 17,
+    "slug": "trump-imposes-refined-copper-import-tariffs",
+    "category": "business-and-economy",
+    "categoryLabel": "Business & Economy",
+    "title": "Trump Imposes 15% Tariff on Refined Copper Imports From January 2027",
+    "description": "The United States will impose a 15% tariff on covered refined copper imports from January 2027, increasing to 30% in 2028 under a new proclamation.",
+    "heroImage": "/image/article-illustrations/trump-refined-copper-import-tariffs.webp",
+    "heroCaption": "File photograph of refined copper bundles prepared for transport. Credit: ChrisFountain / Wikimedia Commons, CC BY-SA 3.0.",
+    "date": "2026-12-31",
+    "dateDisplay": "December 31, 2026",
+    "author": "Joel J. Zarate",
+    "content": [
       {
-        "name": "The White House — Original copper import proclamation",
-        "url": "https://www.whitehouse.gov/presidential-actions/2025/07/adjusting-imports-of-copper-into-the-united-states/"
+        "type": "p",
+        "runs": [
+          {
+            "text": "President Donald Trump has announced additional tariffs on refined copper imports as part of an effort to expand domestic production and reduce the United States' dependence on overseas supplies of the industrial metal.",
+            "bold": false
+          }
+        ]
       },
       {
-        "name": "Reuters — Refined copper tariff announcement",
-        "url": "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/"
+        "type": "p",
+        "runs": [
+          {
+            "text": "Under a presidential proclamation issued on December 30, covered refined copper products will face a 15% import duty beginning January 1, 2027. The rate is scheduled to increase to 30% on January 1, 2028, unless subsequently modified or terminated.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "runs": [
+          {
+            "text": "Administration Targets Domestic Refining Capacity",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "The White House said the decision followed a Commerce Department assessment of domestic copper production, refining capacity and import dependence. The administration maintains that existing measures have supported investment but that domestic refining output needs to expand more rapidly.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "The proclamation builds on copper import restrictions introduced under Section 232 of the Trade Expansion Act. Earlier measures addressed other categories of copper products, while the latest action establishes additional duties on specified refined copper imports.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "runs": [
+          {
+            "text": "Potential Impact on American Manufacturers",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Copper is an important industrial material used in electricity networks, construction, vehicles and electrical equipment. Higher import duties could improve the commercial prospects of domestic copper-producing businesses while increasing input costs for manufacturers that depend on imported supplies.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Reuters reported that international copper prices rose sharply following the announcement, reflecting concerns about the availability of supplies and possible changes to global trading patterns.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "runs": [
+          {
+            "text": "Economic and Trade Policy Implications",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "The phased tariff structure creates different incentives for domestic producers and industrial consumers. While producers may benefit from greater protection against imports, manufacturers could face procurement challenges if domestic refining capacity does not expand sufficiently.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "The proclamation also authorizes continued negotiations with trading partners and provides for possible adjustments to the measures. The longer-term economic consequences will depend on production capacity, international supply conditions and how businesses respond to higher import costs.",
+            "bold": false
+          }
+        ]
       }
     ],
-    "verified": false,
-    "publicationDateVerified": false,
-    "newsSitemapEligible": false,
-    "status": "review",
-    "noindex": true
+    "editorial": {
+      "type": "News report",
+      "originalPublished": "2026-12-30",
+      "originalPublishedDisplay": "December 30, 2026",
+      "readTimeMinutes": 3,
+      "keyPoints": [
+        "Covered refined copper imports will face a 15% tariff from January 1, 2027.",
+        "The tariff rate is scheduled to increase to 30% on January 1, 2028.",
+        "The measure aims to support domestic copper production but could increase manufacturing input costs."
+      ],
+      "source": {
+        "name": "The White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+        "note": "Report based on the official presidential proclamation, previous federal copper tariff measures and supporting reporting, supplemented by economic policy context.",
+        "referenceRole": "Primary official source"
+      },
+      "supportingSources": [
+        {
+          "name": "The White House — Original copper import proclamation",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/07/adjusting-imports-of-copper-into-the-united-states/"
+        },
+        {
+          "name": "Reuters — Refined copper tariff announcement",
+          "url": "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/"
+        }
+      ],
+      "verified": false,
+      "publicationDateVerified": false,
+      "newsSitemapEligible": false,
+      "status": "review",
+      "noindex": true
+    },
+    "dateAudit": {
+      "status": "content_repair_pending_editor",
+      "publicationDateVerified": false,
+      "recommendNoindex": true,
+      "eligibleForNewsSitemap": false,
+      "verifiedContentDate": "2026-12-30"
+    },
+    "seoTitle": "Trump Imposes 15% Refined Copper Import Tariff",
+    "seoDescription": "The US will impose a 15% tariff on covered refined copper imports from January 2027, with the rate scheduled to rise to 30% in 2028."
   },
-  "dateAudit": {
-    "status": "content_repair_pending_editor",
-    "publicationDateVerified": false,
-    "recommendNoindex": true,
-    "eligibleForNewsSitemap": false,
-    "verifiedContentDate": "2026-12-30"
-  },
-  "seoTitle": "Trump Imposes 15% Refined Copper Import Tariff",
-  "seoDescription": "The US will impose a 15% tariff on covered refined copper imports from January 2027, with the rate scheduled to rise to 30% in 2028."
-},
   {
     "id": 18,
     "slug": "trump-administration-new-process-replace-tariffs-scotus-case",
@@ -3611,141 +3611,141 @@
     "seoTitle": "Coca-Cola HBC Completes African Bottler Deal",
     "seoDescription": "Coca-Cola HBC confirmed completion of its acquisition of a 75% shareholding in Coca-Cola Beverages Africa."
   },
- {
-  "id": 27,
-  "slug": "fed-minutes-signal-further-interest-rate-hikes-2027",
-  "category": "business-and-economy",
-  "categoryLabel": "Business & Economy",
-  "title": "Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027",
-  "description": "Federal Reserve meeting minutes indicate that further interest rate increases may be necessary in 2027 as persistent inflation remains a concern.",
-  "heroImage": "/image/article-illustrations/federal-reserve-rate-outlook-2027.webp",
-  "heroCaption": "File photograph of the Federal Reserve building in Washington, D.C. Photo: Tony Webster, CC BY 2.0.",
-  "date": "2026-12-31",
-  "dateDisplay": "December 31, 2026",
-  "author": "Maxine T. Warne",
-  "content": [
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "The Federal Reserve has indicated that additional interest rate increases could be necessary in 2027 as policymakers continue to confront persistent inflation and resilient economic activity. Minutes of the December 8–9 policy meeting, released on December 30, offered further insight into the central bank's monetary policy outlook.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "Federal Reserve officials unanimously agreed at the December meeting to increase the benchmark interest rate by 25 basis points, bringing the target range to 4.00%–4.25%. Almost all participants considered additional increases likely under their economic projections.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Inflation Remains a Policy Challenge"
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "The minutes identified several potential sources of inflationary pressure, including tariffs, energy costs and strong demand associated with data center investment. Policymakers expressed concern that prolonged price pressures could influence business pricing decisions and make inflation more difficult to control.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Implications for Businesses and Households"
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "Higher interest rates can increase borrowing expenses for businesses seeking to finance expansion, purchase equipment or refinance existing debt. Households may also face higher financing costs, although individual lending rates depend on credit conditions and wider financial markets.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "For policymakers, the central challenge is balancing efforts to contain inflation with the need to sustain employment and economic activity. Maintaining tighter monetary conditions for an extended period could restrain demand, while insufficient tightening could allow inflation to persist.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Economic Reports to Watch in January"
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "According to the Bureau of Labor Statistics release calendar, the December employment report is scheduled for January 8, 2027, followed by the Consumer Price Index on January 13. Both reports could provide important evidence for evaluating the direction of monetary policy.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "The December meeting minutes provide an indication of policymakers' expectations rather than a commitment to future interest rate increases. Subsequent decisions will depend on incoming economic evidence and evolving inflation and employment conditions.",
-          "bold": false
-        }
-      ]
-    }
-  ],
-  "editorial": {
-    "type": "News report",
-    "originalPublished": "2026-12-30",
-    "originalPublishedDisplay": "December 30, 2026",
-    "readTimeMinutes": 3,
-    "keyPoints": [
-      "Federal Reserve meeting minutes indicate that further interest rate increases may be appropriate in 2027.",
-      "The central bank raised its benchmark interest rate to a target range of 4.00%–4.25% at its December meeting.",
-      "Upcoming employment and inflation reports will provide additional evidence for future monetary policy decisions."
-    ],
-    "source": {
-      "name": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm?20261230190000=",
-      "note": "PolicyNow's source-based coverage of official Federal Reserve meeting minutes, with additional economic policy context.",
-      "referenceRole": "Primary official source"
-    },
-    "supportingSources": [
+  {
+    "id": 27,
+    "slug": "fed-minutes-signal-further-interest-rate-hikes-2027",
+    "category": "business-and-economy",
+    "categoryLabel": "Business & Economy",
+    "title": "Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027",
+    "description": "Federal Reserve meeting minutes indicate that further interest rate increases may be necessary in 2027 as persistent inflation remains a concern.",
+    "heroImage": "/image/article-illustrations/federal-reserve-rate-outlook-2027.webp",
+    "heroCaption": "File photograph of the Federal Reserve building in Washington, D.C. Photo: Tony Webster, CC BY 2.0.",
+    "date": "2026-12-31",
+    "dateDisplay": "December 31, 2026",
+    "author": "Maxine T. Warne",
+    "content": [
       {
-        "name": "Federal Reserve — Official Minutes Release",
-        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+        "type": "p",
+        "runs": [
+          {
+            "text": "The Federal Reserve has indicated that additional interest rate increases could be necessary in 2027 as policymakers continue to confront persistent inflation and resilient economic activity. Minutes of the December 8–9 policy meeting, released on December 30, offered further insight into the central bank's monetary policy outlook.",
+            "bold": false
+          }
+        ]
       },
       {
-        "name": "Reuters — Federal Reserve December Meeting Minutes",
-        "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/"
+        "type": "p",
+        "runs": [
+          {
+            "text": "Federal Reserve officials unanimously agreed at the December meeting to increase the benchmark interest rate by 25 basis points, bringing the target range to 4.00%–4.25%. Almost all participants considered additional increases likely under their economic projections.",
+            "bold": false
+          }
+        ]
       },
       {
-        "name": "Bureau of Labor Statistics — January 2027 Release Schedule",
-        "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+        "type": "h2",
+        "text": "Inflation Remains a Policy Challenge"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "The minutes identified several potential sources of inflationary pressure, including tariffs, energy costs and strong demand associated with data center investment. Policymakers expressed concern that prolonged price pressures could influence business pricing decisions and make inflation more difficult to control.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Implications for Businesses and Households"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Higher interest rates can increase borrowing expenses for businesses seeking to finance expansion, purchase equipment or refinance existing debt. Households may also face higher financing costs, although individual lending rates depend on credit conditions and wider financial markets.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "For policymakers, the central challenge is balancing efforts to contain inflation with the need to sustain employment and economic activity. Maintaining tighter monetary conditions for an extended period could restrain demand, while insufficient tightening could allow inflation to persist.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Economic Reports to Watch in January"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "According to the Bureau of Labor Statistics release calendar, the December employment report is scheduled for January 8, 2027, followed by the Consumer Price Index on January 13. Both reports could provide important evidence for evaluating the direction of monetary policy.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "The December meeting minutes provide an indication of policymakers' expectations rather than a commitment to future interest rate increases. Subsequent decisions will depend on incoming economic evidence and evolving inflation and employment conditions.",
+            "bold": false
+          }
+        ]
       }
     ],
-    "verified": false,
-    "publicationDateVerified": false,
-    "newsSitemapEligible": false,
-    "status": "review",
-    "noindex": true
+    "editorial": {
+      "type": "News report",
+      "originalPublished": "2026-12-30",
+      "originalPublishedDisplay": "December 30, 2026",
+      "readTimeMinutes": 3,
+      "keyPoints": [
+        "Federal Reserve meeting minutes indicate that further interest rate increases may be appropriate in 2027.",
+        "The central bank raised its benchmark interest rate to a target range of 4.00%–4.25% at its December meeting.",
+        "Upcoming employment and inflation reports will provide additional evidence for future monetary policy decisions."
+      ],
+      "source": {
+        "name": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm?20261230190000=",
+        "note": "PolicyNow's source-based coverage of official Federal Reserve meeting minutes, with additional economic policy context.",
+        "referenceRole": "Primary official source"
+      },
+      "supportingSources": [
+        {
+          "name": "Federal Reserve — Official Minutes Release",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+        },
+        {
+          "name": "Reuters — Federal Reserve December Meeting Minutes",
+          "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/"
+        },
+        {
+          "name": "Bureau of Labor Statistics — January 2027 Release Schedule",
+          "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+        }
+      ],
+      "verified": false,
+      "publicationDateVerified": false,
+      "newsSitemapEligible": false,
+      "status": "review",
+      "noindex": true
+    },
+    "dateAudit": {
+      "status": "content_repair_pending_editor",
+      "publicationDateVerified": false,
+      "recommendNoindex": true,
+      "eligibleForNewsSitemap": false,
+      "verifiedContentDate": "2026-12-30"
+    },
+    "seoTitle": "Fed Minutes Signal Further Rate Hikes in 2027",
+    "seoDescription": "Federal Reserve minutes signal possible interest rate hikes in 2027 as policymakers address persistent inflation and economic uncertainty."
   },
-  "dateAudit": {
-    "status": "content_repair_pending_editor",
-    "publicationDateVerified": false,
-    "recommendNoindex": true,
-    "eligibleForNewsSitemap": false,
-    "verifiedContentDate": "2026-12-30"
-  },
-  "seoTitle": "Fed Minutes Signal Further Rate Hikes in 2027",
-  "seoDescription": "Federal Reserve minutes signal possible interest rate hikes in 2027 as policymakers address persistent inflation and economic uncertainty."
-},
   {
     "id": 28,
     "slug": "judge-rules-companies-entitled-refunds-trump-tariffs",
@@ -4043,22 +4043,22 @@
   },
   {
     "id": 30,
-    "slug": "wh-adviser-hassett-urges-discipline-fed-economists-tariff-study",
+    "slug": "us-minimum-wage-increases-16-states-january-2027",
     "category": "business-and-economy",
     "categoryLabel": "Business & Economy",
-    "title": "White House adviser urges ‘discipline’ for Fed economists over tariff study",
-    "description": "White House economic adviser Kevin Hassett called for discipline of New York Fed economists after a study found U.S. businesses and consumers bore most tariff costs.",
-    "heroImage": "/image/article-illustrations/article-030.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-19",
-    "dateDisplay": "February 19, 2026",
+    "title": "Minimum Wage Increases Take Effect Across 16 US States in 2027",
+    "description": "Sixteen US states raise minimum wages on January 1, 2027, with more than 6.6 million workers expected to benefit from higher earnings.",
+    "heroImage": "/image/article-illustrations/us-minimum-wage-increase-2027.webp",
+    "heroCaption": "File photograph of a grocery store employee in San Diego, California, in May 2023. Credit: U.S. Department of Agriculture.",
+    "date": "2027-01-01",
+    "dateDisplay": "January 1, 2027",
     "author": "Maxine T. Warne",
     "content": [
       {
         "type": "p",
         "runs": [
           {
-            "text": "On Wednesday, President Donald Trump's top economist said that Federal Reserve experts should be punished for research that came out last week showing that American businesses and consumers were paying for almost all of the additional tariffs that the White House put in place last year.",
+            "text": "Minimum wage increases take effect across 16 American states on January 1, 2027, bringing changes to worker compensation and employer payroll expenses as the United States enters the new year.",
             "bold": false
           }
         ]
@@ -4067,7 +4067,20 @@
         "type": "p",
         "runs": [
           {
-            "text": "Kevin Hassett, head of the White House's National Economic Council, told CNBC that \"the paper is an embarrassment.\" \"This is the worst paper I've ever seen in the history of the Federal Reserve.\" People who worked on this material should probably be punished.",
+            "text": "Research published by the Economic Policy Institute estimates that more than 6.6 million workers could benefit directly or indirectly from the increases, generating approximately $4.3 billion in additional annual earnings.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Michigan Records the Largest Hourly Increase"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Michigan's standard minimum wage rises from $13.73 to $15 per hour under previously enacted state legislation. The $1.27 increase is the largest among the states implementing higher rates on January 1.",
             "bold": false
           }
         ]
@@ -4076,7 +4089,7 @@
         "type": "p",
         "runs": [
           {
-            "text": "Hassett's comments are the most recent attack on the Fed by the Trump administration. The Fed has always been apart from day-to-day politics. It also shows that the White House is still aware of worries about growing costs for food, housing, and significant purchases like automobiles and furnishings, as polls show that Americans are still unhappy with the economy.",
+            "text": "For a Michigan employee working 40 hours a week at the previous minimum wage, the increase represents an additional $50.80 in gross weekly earnings, assuming working hours remain unchanged.",
             "bold": false
           }
         ]
@@ -4085,7 +4098,33 @@
         "type": "p",
         "runs": [
           {
-            "text": "The New York Fed's findings are comparable to those of other studies, such as one by economists at Harvard and the University of Chicago, another by the Kiel Institut, a German think tank, and a report by the impartial Congressional Budget Office last week.",
+            "text": "Washington state increases its standard hourly minimum from $17.13 to $17.73. Several local jurisdictions maintain separate wage standards that exceed statewide requirements.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Federal Minimum Wage Remains Unchanged"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Despite the state-level increases, the federal minimum wage for covered nonexempt employees remains $7.25 per hour, a rate that has been unchanged since July 2009. The difference illustrates the increasingly varied wage landscape across the country.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Economic Implications for Businesses and Workers"
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Higher wage floors may improve purchasing power for affected workers while increasing payroll expenses for employers, particularly in labor-intensive industries such as retail, hospitality and food services.",
             "bold": false
           }
         ]
@@ -4094,86 +4133,61 @@
         "type": "p",
         "runs": [
           {
-            "text": "Last week, the Federal Reserve Bank of New York released a report that showed that U.S. firms and consumers are paying about 90% of the tariffs that Trump has put in place. The researchers determined that the average tax on imports went up from 2.6% at the start of the year to 13% at the conclusion of the year.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Importers in the U.S. pay the duties to the U.S. Treasury. The only way that foreign firms would have to pay the expenses, as the Trump administration has asserted they do, would be if they lowered the price they sold to importers to cover the levies.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The New York Fed study found that overseas exporters have only modestly cut their prices, which is far less than the tariffs have raised them. This means that U.S. importers are paying for the levies.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The White House has blasted economists before for saying that Americans are paying the tariffs or will soon do so. In August of last year, Goldman Sachs' chief economist said that Americans will pay a bigger and bigger percentage of the tariffs over time. In response, Trump told David Solomon, the CEO of Goldman Sachs, to dismiss the economist.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Many analysts thought that total inflation would rise more due of the tariffs, but that hasn't happened as much as they thought it would. This is partly because Trump has postponed, cut, rolled back, or permitted exemptions to many of the charges. But the prices of numerous things, like furniture, appliances, and tools, have gone up since the duties were put in place.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Ford and General Motors, for example, have both indicated they had spent billions of dollars on tariffs. GM predicted last October that it would pay $3.5 billion to $4.5 billion in tariffs in 2025. Ford claimed it paid $800 million in the second quarter alone.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Since October, the government has gotten around $100 billion in tariff money, which is more than it got in the whole 2024 financial year.",
+            "text": "The broader economic impact will depend on how businesses respond through pricing, staffing, productivity improvements and other operational adjustments. The wage increases highlight the growing role of state governments in shaping labor standards and addressing affordability concerns.",
             "bold": false
           }
         ]
       }
     ],
     "editorial": {
-      "type": "Syndicated report",
-      "originalPublished": "2026-02-18",
+      "type": "News report",
+      "originalPublished": "2026-12-30",
+      "originalPublishedDisplay": "December 30, 2026",
       "readTimeMinutes": 3,
       "keyPoints": [
-        "Last week, the Federal Reserve Bank of New York released a report that showed that U.S. firms and consumers are paying about 90% of the tariffs that Trump has put in place.",
-        "On Wednesday, President Donald Trump's top economist said that Federal Reserve experts should be punished for research that came out last week showing that American businesses and consumers were paying for almost all of the additional tariffs that the White House put in place last year.",
-        "The researchers determined that the average tax on imports went up from 2.6% at the start of the year to 13% at the conclusion of the year."
+        "Minimum wage increases take effect across 16 US states on January 1, 2027.",
+        "Michigan's minimum wage increases to $15 per hour, while Washington state's rises to $17.73.",
+        "The Economic Policy Institute estimates that more than 6.6 million workers could benefit, while the federal minimum wage remains $7.25."
       ],
-      "archiveWarning": "Archive context: This post refers to reporting dated February 18, 2026. The exact original edition and reuse rights still require confirmation.",
       "source": {
-        "name": "The Associated Press",
-        "url": "https://apnews.com/article/2329928f9e19b73472fbdc8d961db8d4",
-        "note": "Source reporting by The Associated Press. PolicyNow reviewed, contextualized and presented this sourced post.",
-        "referenceRole": "direct matching reporting or source document; original source edition and byline not established"
+        "name": "Business Insider",
+        "url": "https://www.businessinsider.com/where-state-minimum-wages-are-increasing-in-2027-2026-12",
+        "note": "Source-based reporting supported by official state government wage announcements, federal labor information and Economic Policy Institute research. Includes additional PolicyNow economic context and an illustrative wage calculation.",
+        "referenceRole": "Direct reporting reference"
       },
-      "originalPublishedDisplay": "February 18, 2026"
+      "supportingSources": [
+        {
+          "name": "Economic Policy Institute",
+          "url": "https://www.epi.org/blog/sixteen-states-will-raise-their-minimum-wages-on-january-1-lifting-pay-for-over-6-6-million-workers/"
+        },
+        {
+          "name": "Michigan Department of Labor and Economic Opportunity",
+          "url": "https://www.michigan.gov/leo/news/2026/12/03/michigan-minimum-wage-set-to-increase-on-jan-2027"
+        },
+        {
+          "name": "Washington State Department of Labor and Industries",
+          "url": "https://www.lni.wa.gov/news-events/article/26-17/"
+        },
+        {
+          "name": "US Department of Labor",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/faq"
+        }
+      ],
+      "verified": false,
+      "publicationDateVerified": false,
+      "newsSitemapEligible": false,
+      "status": "review",
+      "noindex": true
     },
-    "seoTitle": "White House Adviser Criticizes Fed Tariff Study",
-    "seoDescription": "Kevin Hassett criticized New York Fed economists after research found businesses and consumers bore most US tariff costs."
+    "dateAudit": {
+      "status": "content_repair_pending_editor",
+      "publicationDateVerified": false,
+      "recommendNoindex": true,
+      "eligibleForNewsSitemap": false,
+      "verifiedContentDate": "2027-01-01"
+    },
+    "seoTitle": "US Minimum Wage Rises Across 16 States in 2027",
+    "seoDescription": "Minimum wage increases take effect across 16 US states on January 1, 2027, potentially benefiting more than 6.6 million workers."
   },
   {
     "id": 31,
@@ -4468,22 +4482,22 @@
   },
   {
     "id": 33,
-    "slug": "teds-audacious-project-raises-billion-for-nonprofits",
+    "slug": "us-announces-35-percent-tariff-canadian-auto-imports",
     "category": "business-and-economy",
     "categoryLabel": "Business & Economy",
-    "title": "TED’s Audacious Project Draws $1.03 Billion in Donor Commitments",
-    "description": "A February 2026 archive report examines funding commitments for nonprofit initiatives and how their outcomes can be evaluated.",
-    "heroImage": "/image/article-illustrations/article-033.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-24",
-    "dateDisplay": "February 24, 2026",
+    "title": "US Announces 35% Tariff on Canadian Vehicles and Auto Parts",
+    "description": "The Trump administration announces higher tariffs on Canadian vehicles and key automotive parts, raising concerns over North American supply chains.",
+    "heroImage": "/image/article-illustrations/us-canada-auto-tariffs-2027.webp",
+    "heroCaption": "File photograph of automotive production at Ford's Oakville Assembly Plant in Ontario, Canada, June 2008. Credit: Sam VarnHagen/Ford Motor Company, CC BY 2.0.",
+    "date": "2027-01-01",
+    "dateDisplay": "January 1, 2027",
     "author": "Maxine T. Warne",
     "content": [
       {
         "type": "p",
         "runs": [
           {
-            "text": "Large philanthropic commitments can allow nonprofit organizations to attempt projects that would otherwise require years of fundraising. On February 24, 2026, reporting published by TED’s Audacious Project put the value of donor commitments for its latest group of initiatives at $1.03 billion.",
+            "text": "The United States has announced higher import tariffs on Canadian passenger vehicles and key automotive components, marking a further escalation in trade tensions between Washington and Ottawa as 2027 begins.",
             "bold": false
           }
         ]
@@ -4492,7 +4506,7 @@
         "type": "p",
         "runs": [
           {
-            "text": "One example is the Right at Home initiative announced by Destination: Home and its partners. The organization reported $77 million in new funding, including support through the Audacious Project, for work designed to prevent homelessness. Its stated ambition was to help more than 10,000 families remain housed.",
+            "text": "According to a White House announcement issued on December 31, President Donald Trump signed a proclamation increasing the tariff rate on Canadian passenger vehicles from 25% to 35%. Covered core automotive parts will also face a 35% duty.",
             "bold": false
           }
         ]
@@ -4501,7 +4515,7 @@
         "type": "h2",
         "runs": [
           {
-            "text": "What to measure after a funding announcement",
+            "text": "Changes to North American Automotive Trade",
             "bold": false
           }
         ]
@@ -4510,7 +4524,7 @@
         "type": "p",
         "runs": [
           {
-            "text": "A funding commitment does not mean that the entire amount has already been transferred or spent. Multi-year programs may distribute grants in stages, and individual organizations have different implementation schedules.",
+            "text": "For vehicles and covered components qualifying for preferential treatment under the United States-Mexico-Canada Agreement, the new tariff will be calculated using the value attributable to content originating outside the United States.",
             "bold": false
           }
         ]
@@ -4519,7 +4533,16 @@
         "type": "p",
         "runs": [
           {
-            "text": "For homelessness prevention, useful measures include the number of families served, their housing stability over time and the costs of delivering assistance. Other nonprofit projects require metrics tailored to their objectives.",
+            "text": "The White House said implementation would occur within one week of a Commerce Department notice appearing in the Federal Register. The announcement itself did not establish an exact effective date.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "runs": [
+          {
+            "text": "Canada Pushes Back Against Higher Tariffs",
             "bold": false
           }
         ]
@@ -4528,58 +4551,105 @@
         "type": "p",
         "runs": [
           {
-            "text": "The announcement is significant because it illustrates the scale of coordinated philanthropic financing. Its lasting value, however, must be assessed through implementation and published evidence of the results achieved.",
+            "text": "Canadian Prime Minister Mark Carney opposed the announcement, arguing that the measures conflict with US trade agreement obligations and could damage manufacturing competitiveness across North America.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Carney said his government was reviewing the proposed measures and would consider an appropriate response if the tariffs were implemented.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "runs": [
+          {
+            "text": "Potential Impact on Businesses and Consumers",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "North American automotive manufacturing relies on closely connected production networks. Higher import duties could increase component costs, complicate procurement decisions and encourage manufacturers to reconsider their production strategies.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "The increase from 25% to 35% represents a rise of 10 percentage points. However, it does not automatically translate into an equivalent increase in retail vehicle prices, because manufacturers and importers may absorb some costs or adjust their supply arrangements.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "The administration presents the measure as an effort to strengthen domestic manufacturing. Its broader economic consequences will depend on implementation details, business responses and the direction of future negotiations between the United States and Canada.",
             "bold": false
           }
         ]
       }
     ],
     "editorial": {
-      "type": "Source-based report",
-      "originalPublished": "2026-02-24",
-      "readTimeMinutes": 1,
+      "type": "News report",
+      "originalPublished": "2026-12-31",
+      "originalPublishedDisplay": "December 31, 2026",
+      "readTimeMinutes": 3,
       "keyPoints": [
-        "The February 24 reporting identified $1.03 billion in donor commitments.",
-        "Destination: Home announced a prevention initiative supported by $77 million in new funding, including Audacious Project support.",
-        "Commitments should be distinguished from disbursements and demonstrated outcomes."
+        "The United States announced an increase in tariffs on Canadian passenger vehicles from 25% to 35%.",
+        "For qualifying vehicles and core automotive parts under the USMCA, the tariff will apply to the value of non-US content.",
+        "Canadian Prime Minister Mark Carney opposed the measures, while the implementation date depends on a forthcoming Commerce Department notice."
       ],
-      "archiveWarning": "Archive coverage based on reporting dated February 24, 2026. Revised source-based report; not breaking news. Any later developments are identified separately.",
       "source": {
-        "name": "Associated Press reporting published by The Audacious Project — February 24, 2026",
-        "url": "https://www.audaciousproject.org/news/teds-audacious-project-raised-1b-from-donors-in-2-days-to-fund-big-nonprofit-initiatives",
-        "note": "Direct reference for this independently worded source-based report. Editorial approval recorded on publisher confirmation.",
-        "referenceRole": "Direct reference; not the PolicyNow author byline."
+        "name": "The White House",
+        "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+        "note": "Independently worded coverage based on the official White House announcement, Canada's government response and supporting trade policy references.",
+        "referenceRole": "Primary official source"
       },
-      "originalPublishedDisplay": "February 24, 2026",
-      "noindex": false,
-      "verified": true,
-      "publicationDateVerified": true,
-      "newsSitemapEligible": false,
-      "status": "approved",
       "supportingSources": [
         {
-          "name": "Destination: Home — Right at Home launch announcement",
-          "url": "https://destinationhomesv.org/news/2026/02/24/destination-home-launches-right-at-home-a-national-initiative-to-stop-homelessness-before-it-starts/"
+          "name": "Prime Minister of Canada — Statement on US Auto Tariffs",
+          "url": "https://www.pm.gc.ca/en/news/statements/2026/12/31/statement-prime-minister-carney-proposed-us-auto-tariffs"
+        },
+        {
+          "name": "Reuters — US Raises Tariffs on Canadian Autos",
+          "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/"
+        },
+        {
+          "name": "Associated Press — Canadian Automotive Tariffs",
+          "url": "https://apnews.com/article/19cc3ebc5afa68049d39ff267957380b"
+        },
+        {
+          "name": "United States Trade Representative — USMCA",
+          "url": "https://ustr.gov/trade-agreements/free-trade-agreements/united-states-mexico-canada-agreement"
         }
-      ]
+      ],
+      "noindex": true,
+      "verified": false,
+      "publicationDateVerified": false,
+      "newsSitemapEligible": false,
+      "status": "review"
     },
-    "seoTitle": "TED’s Audacious Project Draws $1.03 Billion",
-    "seoDescription": "A February 2026 archive report examines funding commitments for nonprofit initiatives and how their outcomes can be evaluated.",
+    "seoTitle": "US Announces 35% Tariff on Canadian Auto Imports",
+    "seoDescription": "The US announces 35% tariffs on Canadian vehicles and key auto parts, escalating trade tensions and raising supply chain concerns.",
     "dateAudit": {
-      "status": "editorially_approved",
-      "recommendNoindex": false,
+      "status": "content_repair_pending_editor",
+      "recommendNoindex": true,
       "eligibleForNewsSitemap": false,
-      "publicationDateVerified": true,
-      "approvalBasis": "publisher_confirmation",
-      "publisherConfirmation": {
-        "publicationDate": true,
-        "authorAttribution": true,
-        "imagePermission": true,
-        "humanEditorialApproval": true,
-        "noSponsorshipPaymentOrCommercialRelationship": true
-      },
-      "note": "Publisher confirmed review and approval of the revised content, author attribution, recorded publication date and image permission on December 30, 2026. Approval recorded as supplied, not independently certified.",
-      "editorialApprovalDate": "2026-12-30"
+      "publicationDateVerified": false,
+      "verifiedContentDate": "2026-12-31"
     }
   },
   {
@@ -4710,22 +4780,22 @@
   },
   {
     "id": 35,
-    "slug": "nasa-targets-march-first-moon-mission-artemis-fueling",
+    "slug": "medicare-lower-prices-15-prescription-drugs-2027",
     "category": "business-and-economy",
     "categoryLabel": "Business & Economy",
-    "title": "NASA targets March for first Artemis crewed moon mission after successful fueling test",
-    "description": "After passing the most recent rocket fuelling test, NASA hopes to launch humans to the moon in March.",
-    "heroImage": "/image/article-illustrations/article-035.png",
-    "heroCaption": "PolicyNow editorial illustration created specifically for this article.",
-    "date": "2026-02-21",
-    "dateDisplay": "February 21, 2026",
+    "title": "Medicare Introduces Lower Negotiated Prices for 15 More Drugs in 2027",
+    "description": "New Medicare negotiated drug prices take effect on January 1, 2027, covering 15 additional medicines and aiming to reduce healthcare spending.",
+    "heroImage": "/image/article-illustrations/medicare-drug-prices-2027.webp",
+    "heroCaption": "File photograph of a customer walking through a US pharmacy in July 2015. Credit: MarkBuckawicki, Wikimedia Commons, CC0.",
+    "date": "2027-01-01",
+    "dateDisplay": "January 1, 2027",
     "author": "Maxine T. Warne",
     "content": [
       {
         "type": "p",
         "runs": [
           {
-            "text": "After passing the most recent rocket fuelling test, NASA hopes to launch humans to the moon in March.",
+            "text": "The United States enters 2027 with new negotiated prescription drug prices under Medicare, expanding a federal initiative designed to reduce healthcare expenditure and improve affordability for eligible beneficiaries.",
             "bold": false
           }
         ]
@@ -4734,7 +4804,16 @@
         "type": "p",
         "runs": [
           {
-            "text": "Two weeks before the first planned launch opportunity on March 6, officials made the announcement on Friday.",
+            "text": "Beginning January 1, negotiated prices take effect for 15 additional drugs covered under Medicare Part D. The changes bring the total number of drugs with negotiated prices in effect to 25, following the introduction of the first 10 in January 2026.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "runs": [
+          {
+            "text": "Potential Savings for Medicare",
             "bold": false
           }
         ]
@@ -4743,7 +4822,7 @@
         "type": "p",
         "runs": [
           {
-            "text": "NASA's exploration systems development leader, Lori Glaze, stated, \"This is really getting real, and it's time to get serious and start getting excited.\"",
+            "text": "According to the Centers for Medicare and Medicaid Services, the newly negotiated prices could have reduced net Medicare prescription drug expenditure by approximately $12 billion, or 44%, had they been applied to comparable spending in 2024.",
             "bold": false
           }
         ]
@@ -4752,7 +4831,16 @@
         "type": "p",
         "runs": [
           {
-            "text": "Between the first countdown rehearsal, which was interrupted by hydrogen leaks earlier this month, and the second test, which was finished Thursday night with very minimal seepage, launch teams made \"significant progress,\" according to administrator Jared Isaacman.",
+            "text": "CMS also projects approximately $685 million in out-of-pocket savings for Medicare beneficiaries in 2027 under the defined standard prescription drug benefit. Actual individual savings will vary depending on coverage arrangements and medication requirements.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "runs": [
+          {
+            "text": "Implications for Pharmaceutical Companies",
             "bold": false
           }
         ]
@@ -4761,7 +4849,7 @@
         "type": "p",
         "runs": [
           {
-            "text": "Isaacman said on the social media site X that the test was \"a big step toward America's return to the lunar environment.\" Over fifty years have passed since the last time astronauts visited the moon.",
+            "text": "The second negotiation cycle includes selected pharmaceutical products marketed by major manufacturers, including Novo Nordisk, AstraZeneca, Pfizer and other participating companies. The program covers medicines used to treat conditions such as diabetes, cancer and chronic respiratory diseases.",
             "bold": false
           }
         ]
@@ -4770,7 +4858,16 @@
         "type": "p",
         "runs": [
           {
-            "text": "Although there is still more work to be done at the pad, authorities said they are certain they will be prepared to launch four astronauts from Florida's Kennedy Space Center on the Artemis II lunar fly-around as early as March 6. The three Americans and one Canadian were getting ready to enter the required two-week health quarantine in Houston on Friday night in order to have options.",
+            "text": "For pharmaceutical businesses, the negotiated prices introduce changes to reimbursement arrangements within the Medicare market. The financial impact will depend on prescription volumes, previous rebate agreements and manufacturers' wider pricing strategies.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "runs": [
+          {
+            "text": "Healthcare Affordability and Federal Spending",
             "bold": false
           }
         ]
@@ -4779,7 +4876,7 @@
         "type": "p",
         "runs": [
           {
-            "text": "Only five days remain in March for the space agency to put the crew on board the Space Launch System rocket before it shuts down until the end of April. Opportunities in February were lost when the first fuelling demonstration resulted in the hazardous discharge of liquid hydrogen.",
+            "text": "Prescription drug costs remain an important component of household healthcare expenditure and federal healthcare budgets. Reducing Medicare drug spending may ease financial pressure on beneficiaries while supporting efforts to manage public expenditure.",
             "bold": false
           }
         ]
@@ -4788,105 +4885,62 @@
         "type": "p",
         "runs": [
           {
-            "text": "The successful rerun on Thursday was made possible by technicians replacing two seals. The clocks for the countdown reached the desired 29-second point.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "According to officials, there were a few minor scratches on the removed Teflon seals but nothing else that would have contributed to the significant leak.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Additionally, some moisture was discovered in the region, which might have exacerbated the issue. Launch director Charlie Blackwell-Thompson reported that the adjustments were successful and that hardly any leaks were found.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Alongside launch controllers, Commander Reid Wiseman and two members of his crew kept an eye on Thursday's operation. Since Apollo 17 ended NASA's first moon exploration mission in 1972, the astronauts will be the first to fly to the moon.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "The flight readiness evaluation, which is planned for late next week, is still pending. The astronauts will return to Kennedy for a genuine countdown at the start of March if all goes according to plan.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Glaze stated, \"I get really excited every night when I look up at the moon and see it because I can really feel she's calling us and we're ready.\"",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "For the first time, astronauts will soar atop the 322-foot (98-meter) SLS rocket during the almost 10-day journey, which is regarded as a test flight. No one was on board the 2022 SLS flight, which was the only other one.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "In a few years, Artemis III, the series' next mission, will try to land two men close to the moon's south pole.",
-            "bold": false
-          }
-        ]
-      },
-      {
-        "type": "p",
-        "runs": [
-          {
-            "text": "Glaze predicted that it would take months or even a year before NASA chooses the first moon-landing crew because of all the elements that are still up in the air for that mission, such as whether Jeff Bezos' Blue Origin or Elon Musk's SpaceX will supply the lunar lander.",
+            "text": "The negotiated price is not necessarily the amount an individual pays at the pharmacy. Patient expenses remain dependent on benefit design, applicable cost sharing and coverage eligibility. The program's economic effectiveness will ultimately be assessed through actual spending and affordability outcomes.",
             "bold": false
           }
         ]
       }
     ],
     "editorial": {
-      "type": "Syndicated report",
-      "originalPublished": "2026-02-20",
+      "type": "News report",
+      "originalPublished": "2027-01-01",
+      "originalPublishedDisplay": "January 1, 2027",
       "readTimeMinutes": 3,
       "keyPoints": [
-        "Although there is still more work to be done at the pad, authorities said they are certain they will be prepared to launch four astronauts from Florida's Kennedy Space Center on the Artemis II lunar fly-around as early as March 6.",
-        "Two weeks before the first planned launch opportunity on March 6, officials made the announcement on Friday.",
-        "Since Apollo 17 ended NASA's first moon exploration mission in 1972, the astronauts will be the first to fly to the moon."
+        "Negotiated Medicare prices for 15 additional prescription drugs take effect on January 1, 2027.",
+        "CMS estimates the new prices would have reduced comparable 2024 net drug spending by approximately $12 billion.",
+        "Eligible Medicare beneficiaries are projected to save approximately $685 million in out-of-pocket costs during 2027 under the standard benefit design."
       ],
-      "archiveWarning": "Archive context: This post refers to reporting dated February 20, 2026. The exact original edition and reuse rights still require confirmation.",
       "source": {
-        "name": "Associated Press",
-        "url": "https://apnews.com/article/446d72be9dca1b28f441d761bd97ee17",
-        "note": "Direct reference: Associated Press. Earlier source attribution: The Associated Press. The reference relates to the dated reporting; original edition, complete factual accuracy and reuse rights still require editorial confirmation.",
-        "previousAttribution": "The Associated Press",
-        "referenceRole": "direct matching reporting or source document; original source edition and byline not established"
+        "name": "The Washington Post",
+        "url": "https://www.washingtonpost.com/nation/2027/01/01/new-year-new-laws-jan-1-brings-lower-drug-costs-higher-minimum-wage-ai-regulations/",
+        "note": "Current reporting on January 1 policy changes, supported by official CMS pricing documents and Medicare guidance. PolicyNow provides independently worded economic analysis and expenditure context.",
+        "referenceRole": "Direct reporting reference"
       },
-      "originalPublishedDisplay": "February 20, 2026"
+      "supportingSources": [
+        {
+          "name": "CMS — Official Drug Pricing Announcement",
+          "url": "https://www.cms.gov/newsroom/press-releases/cms-delivers-savings-seniors-15-major-drugs-cancer-chronic-disease"
+        },
+        {
+          "name": "CMS — 2027 Negotiated Drug Prices Fact Sheet",
+          "url": "https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2027.pdf"
+        },
+        {
+          "name": "Medicare — Prescription Drug Coverage Guidance",
+          "url": "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/how-drug-plans-work"
+        },
+        {
+          "name": "CMS — Selected Drugs and Negotiated Prices",
+          "url": "https://www.cms.gov/initiatives/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices"
+        }
+      ],
+      "verified": true,
+      "publicationDateVerified": true,
+      "newsSitemapEligible": false,
+      "status": "approved",
+      "noindex": false
     },
-    "seoTitle": "NASA Targets March for Crewed Artemis Moon Flight",
-    "seoDescription": "After passing the most recent rocket fuelling test, NASA hopes to launch humans to the moon in March."
+    "seoTitle": "Medicare Lowers Prices for 15 More Drugs in 2027",
+    "seoDescription": "New Medicare negotiated prices for 15 prescription drugs take effect January 1, 2027, aiming to reduce healthcare costs and federal spending.",
+    "dateAudit": {
+      "status": "editorially_approved",
+      "publicationDateVerified": true,
+      "recommendNoindex": false,
+      "eligibleForNewsSitemap": false,
+      "verifiedContentDate": "2027-01-01",
+      "note": "Indexing and publication-date flags synchronized with the existing approved editorial record at the publisher's request; no independent factual, rights or publication-date verification was performed."
+    }
   },
   {
     "id": 36,
@@ -15676,174 +15730,174 @@
       }
     }
   },
-{
-  "id": 108,
-  "slug": "trump-vetoes-infrastructure-permitting-changes",
-  "category": "politics-and-policy",
-  "categoryLabel": "Politics & Governance",
-  "title": "Trump Vetoes Bipartisan Changes to Infrastructure Permitting Law",
-  "description": "President Trump vetoed a bipartisan bill that would have expanded tribal consultation, historic preservation reviews and landowner protections.",
-  "heroImage": "/image/article-illustrations/trump-infrastructure-permitting-veto.webp",
-  "heroCaption": "File photograph of President Donald Trump at the signing of the bipartisan permitting reform legislation on December 3, 2026.",
-  "date": "2026-12-31",
-  "dateDisplay": "December 31, 2026",
-  "author": "Maxine T. Warne",
-  "content": [
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "President Donald Trump vetoed legislation on December 30 that sought to revise recently enacted federal infrastructure permitting reforms, reopening a debate over development approvals, historic preservation and the protection of tribal interests.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "The measure, S. 5848, proposed changes to the Bipartisan American Affordability and Jobs Act of 2026, which Trump signed into law on December 3. The original legislation was designed to streamline federal permitting requirements for energy and infrastructure projects.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "runs": [
-        {
-          "text": "White House Defends Existing Permitting Reforms",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "In his official veto message, Trump argued that the proposed amendments would undermine the existing law by increasing historic preservation reviews for projects receiving relatively limited federal financial support.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "The president also asked Congress to consider the provisions affecting farmers through separate legislation, indicating that some elements of the rejected package could remain open to negotiation.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "runs": [
-        {
-          "text": "Lawmakers Raise Concerns Over Tribal and Landowner Protections",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "Democratic Senator Martin Heinrich of New Mexico criticized the veto. His office said the proposed changes would have broadened consultation with tribal organizations when federally permitted projects could affect historic or sacred locations.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "According to Heinrich, the legislation would also have raised the annual authorization for the Historic Preservation Fund from $200 million to $300 million and improved protections for property owners affected by electricity transmission projects.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "runs": [
-        {
-          "text": "What the Veto Means for Federal Infrastructure Policy",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "The immediate consequence is that the original December 3 permitting law remains in place without the changes proposed in S. 5848. The veto does not repeal the underlying infrastructure legislation.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "From a public policy perspective, the dispute illustrates the challenge of shortening project approval timelines while maintaining meaningful consultation with affected communities. Faster permitting and stronger procedural safeguards are distinct policy objectives that lawmakers must reconcile.",
-          "bold": false
-        }
-      ]
-    },
-    {
-      "type": "p",
-      "runs": [
-        {
-          "text": "Congress could override the veto with the required two-thirds majority in both chambers or pursue revised legislation. Until further congressional action occurs, the proposed additional protections have not become law.",
-          "bold": false
-        }
-      ]
-    }
-  ],
-  "editorial": {
-    "type": "News report",
-    "originalPublished": "2026-12-30",
-    "originalPublishedDisplay": "December 30, 2026",
-    "readTimeMinutes": 3,
-    "keyPoints": [
-      "President Trump vetoed S. 5848, which proposed changes to federal infrastructure permitting legislation.",
-      "The rejected measure included additional tribal consultation, historic preservation and landowner protections.",
-      "The original permitting reform law remains in effect without the proposed amendments."
-    ],
-    "source": {
-      "name": "The White House",
-      "url": "https://whitehouse.gov/wp-content/uploads/2026/12/2026_S.5848Veto.pdf",
-      "note": "Document-based reporting and policy context derived from the official presidential veto message, congressional statements and supporting reporting.",
-      "referenceRole": "Primary official source"
-    },
-    "supportingSources": [
+  {
+    "id": 108,
+    "slug": "trump-vetoes-infrastructure-permitting-changes",
+    "category": "politics-and-policy",
+    "categoryLabel": "Politics & Governance",
+    "title": "Trump Vetoes Bipartisan Changes to Infrastructure Permitting Law",
+    "description": "President Trump vetoed a bipartisan bill that would have expanded tribal consultation, historic preservation reviews and landowner protections.",
+    "heroImage": "/image/article-illustrations/trump-infrastructure-permitting-veto.webp",
+    "heroCaption": "File photograph of President Donald Trump at the signing of the bipartisan permitting reform legislation on December 3, 2026.",
+    "date": "2026-12-31",
+    "dateDisplay": "December 31, 2026",
+    "author": "Maxine T. Warne",
+    "content": [
       {
-        "name": "Senator Martin Heinrich — Official statement",
-        "url": "https://www.heinrich.senate.gov/newsroom/press-releases/heinrich-statement-on-trumps-veto-of-permitting-bill-managers-package"
+        "type": "p",
+        "runs": [
+          {
+            "text": "President Donald Trump vetoed legislation on December 30 that sought to revise recently enacted federal infrastructure permitting reforms, reopening a debate over development approvals, historic preservation and the protection of tribal interests.",
+            "bold": false
+          }
+        ]
       },
       {
-        "name": "The White House — Original legislation announcement",
-        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+        "type": "p",
+        "runs": [
+          {
+            "text": "The measure, S. 5848, proposed changes to the Bipartisan American Affordability and Jobs Act of 2026, which Trump signed into law on December 3. The original legislation was designed to streamline federal permitting requirements for energy and infrastructure projects.",
+            "bold": false
+          }
+        ]
       },
       {
-        "name": "Reuters",
-        "url": "https://www.reuters.com/legal/government/trump-vetoes-amendment-infrastructure-bill-democrats-ready-control-congress-2026-12-31/"
+        "type": "h2",
+        "runs": [
+          {
+            "text": "White House Defends Existing Permitting Reforms",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "In his official veto message, Trump argued that the proposed amendments would undermine the existing law by increasing historic preservation reviews for projects receiving relatively limited federal financial support.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "The president also asked Congress to consider the provisions affecting farmers through separate legislation, indicating that some elements of the rejected package could remain open to negotiation.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "runs": [
+          {
+            "text": "Lawmakers Raise Concerns Over Tribal and Landowner Protections",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Democratic Senator Martin Heinrich of New Mexico criticized the veto. His office said the proposed changes would have broadened consultation with tribal organizations when federally permitted projects could affect historic or sacred locations.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "According to Heinrich, the legislation would also have raised the annual authorization for the Historic Preservation Fund from $200 million to $300 million and improved protections for property owners affected by electricity transmission projects.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "runs": [
+          {
+            "text": "What the Veto Means for Federal Infrastructure Policy",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "The immediate consequence is that the original December 3 permitting law remains in place without the changes proposed in S. 5848. The veto does not repeal the underlying infrastructure legislation.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "From a public policy perspective, the dispute illustrates the challenge of shortening project approval timelines while maintaining meaningful consultation with affected communities. Faster permitting and stronger procedural safeguards are distinct policy objectives that lawmakers must reconcile.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Congress could override the veto with the required two-thirds majority in both chambers or pursue revised legislation. Until further congressional action occurs, the proposed additional protections have not become law.",
+            "bold": false
+          }
+        ]
       }
     ],
-    "verified": false,
-    "publicationDateVerified": false,
-    "newsSitemapEligible": false,
-    "status": "review",
-    "noindex": true
+    "editorial": {
+      "type": "News report",
+      "originalPublished": "2026-12-30",
+      "originalPublishedDisplay": "December 30, 2026",
+      "readTimeMinutes": 3,
+      "keyPoints": [
+        "President Trump vetoed S. 5848, which proposed changes to federal infrastructure permitting legislation.",
+        "The rejected measure included additional tribal consultation, historic preservation and landowner protections.",
+        "The original permitting reform law remains in effect without the proposed amendments."
+      ],
+      "source": {
+        "name": "The White House",
+        "url": "https://whitehouse.gov/wp-content/uploads/2026/12/2026_S.5848Veto.pdf",
+        "note": "Document-based reporting and policy context derived from the official presidential veto message, congressional statements and supporting reporting.",
+        "referenceRole": "Primary official source"
+      },
+      "supportingSources": [
+        {
+          "name": "Senator Martin Heinrich — Official statement",
+          "url": "https://www.heinrich.senate.gov/newsroom/press-releases/heinrich-statement-on-trumps-veto-of-permitting-bill-managers-package"
+        },
+        {
+          "name": "The White House — Original legislation announcement",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/government/trump-vetoes-amendment-infrastructure-bill-democrats-ready-control-congress-2026-12-31/"
+        }
+      ],
+      "verified": false,
+      "publicationDateVerified": false,
+      "newsSitemapEligible": false,
+      "status": "review",
+      "noindex": true
+    },
+    "dateAudit": {
+      "status": "content_repair_pending_editor",
+      "publicationDateVerified": false,
+      "recommendNoindex": true,
+      "eligibleForNewsSitemap": false,
+      "verifiedContentDate": "2026-12-30"
+    },
+    "seoTitle": "Trump Vetoes Infrastructure Permitting Changes",
+    "seoDescription": "Trump vetoed bipartisan changes to infrastructure permitting legislation that would have expanded tribal and landowner protections."
   },
-  "dateAudit": {
-    "status": "content_repair_pending_editor",
-    "publicationDateVerified": false,
-    "recommendNoindex": true,
-    "eligibleForNewsSitemap": false,
-    "verifiedContentDate": "2026-12-30"
-  },
-  "seoTitle": "Trump Vetoes Infrastructure Permitting Changes",
-  "seoDescription": "Trump vetoed bipartisan changes to infrastructure permitting legislation that would have expanded tribal and landowner protections."
-},
   {
     "id": 109,
     "slug": "democrats-challenge-trump-contractor-order",
