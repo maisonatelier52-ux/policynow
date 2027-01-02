@@ -4173,11 +4173,11 @@
           "url": "https://www.dol.gov/agencies/whd/minimum-wage/faq"
         }
       ],
-      "verified": false,
-      "publicationDateVerified": false,
+      "verified": true,
+      "publicationDateVerified": true,
       "newsSitemapEligible": false,
-      "status": "review",
-      "noindex": true
+      "status": "approved",
+      "noindex": false
     },
     "dateAudit": {
       "status": "content_repair_pending_editor",
@@ -4636,11 +4636,12 @@
           "url": "https://ustr.gov/trade-agreements/free-trade-agreements/united-states-mexico-canada-agreement"
         }
       ],
-      "noindex": true,
-      "verified": false,
-      "publicationDateVerified": false,
+      "noindex": false,
+      "verified": true,
+      "publicationDateVerified": true,
       "newsSitemapEligible": false,
       "status": "review"
+     
     },
     "seoTitle": "US Announces 35% Tariff on Canadian Auto Imports",
     "seoDescription": "The US announces 35% tariffs on Canadian vehicles and key auto parts, escalating trade tensions and raising supply chain concerns.",
